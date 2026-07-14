@@ -1,0 +1,276 @@
+2026-07-10 11:51:59 | WARNING  | [GLPI_Errors] Ticket 7175: Título inválido, vacío o por defecto ('Ticket sin título').
+2026-07-10 11:51:59 | WARNING  | [GLPI_Errors] Ticket 7175: Campo estructurado 'Grupo' vacío.
+2026-07-10 11:51:59 | WARNING  | [GLPI_Errors] Ticket 7175: Campo estructurado 'Técnico' vacío.
+2026-07-10 11:51:59 | WARNING  | [GLPI_Errors] Ticket 7175: Fecha de apertura ausente.
+2026-07-10 11:51:59 | WARNING  | [GLPI_Errors] Ticket 7175: Fecha de modificación ausente.
+2026-07-10 11:51:59 | WARNING  | [GLPI_Errors] Ticket 7175: Fecha de vencimiento ausente.
+2026-07-10 12:34:29 | WARNING  | [GLPI_Errors] Ticket 7463: Título inválido, vacío o por defecto ('Ticket sin título').
+2026-07-10 12:34:29 | WARNING  | [GLPI_Errors] Ticket 7463: Campo estructurado 'Grupo' vacío.
+2026-07-10 12:34:29 | WARNING  | [GLPI_Errors] Ticket 7463: Campo estructurado 'Técnico' vacío.
+2026-07-10 12:34:29 | WARNING  | [GLPI_Errors] Ticket 7463: Fecha de apertura ausente.
+2026-07-10 12:34:29 | WARNING  | [GLPI_Errors] Ticket 7463: Fecha de modificación ausente.
+2026-07-10 12:34:29 | WARNING  | [GLPI_Errors] Ticket 7463: Fecha de vencimiento ausente.
+2026-07-10 12:34:32 | WARNING  | [GLPI_Errors] Ticket 7461: Título inválido, vacío o por defecto ('Ticket sin título').
+2026-07-10 12:34:32 | WARNING  | [GLPI_Errors] Ticket 7461: Campo estructurado 'Grupo' vacío.
+2026-07-10 12:34:32 | WARNING  | [GLPI_Errors] Ticket 7461: Campo estructurado 'Técnico' vacío.
+2026-07-10 12:34:32 | WARNING  | [GLPI_Errors] Ticket 7461: Fecha de apertura ausente.
+2026-07-10 12:34:32 | WARNING  | [GLPI_Errors] Ticket 7461: Fecha de modificación ausente.
+2026-07-10 12:34:32 | WARNING  | [GLPI_Errors] Ticket 7461: Fecha de vencimiento ausente.
+2026-07-10 12:34:34 | WARNING  | [GLPI_Errors] Ticket 7460: Título inválido, vacío o por defecto ('Ticket sin título').
+2026-07-10 12:34:34 | WARNING  | [GLPI_Errors] Ticket 7460: Campo estructurado 'Grupo' vacío.
+2026-07-10 12:34:34 | WARNING  | [GLPI_Errors] Ticket 7460: Campo estructurado 'Técnico' vacío.
+2026-07-10 12:34:34 | WARNING  | [GLPI_Errors] Ticket 7460: Fecha de apertura ausente.
+2026-07-10 12:34:34 | WARNING  | [GLPI_Errors] Ticket 7460: Fecha de modificación ausente.
+2026-07-10 12:34:34 | WARNING  | [GLPI_Errors] Ticket 7460: Fecha de vencimiento ausente.
+2026-07-10 12:38:45 | WARNING  | [GLPI_Errors] Ticket 7175: Título inválido, vacío o por defecto ('Ticket sin título').
+2026-07-10 12:38:45 | WARNING  | [GLPI_Errors] Ticket 7175: Campo estructurado 'Grupo' vacío.
+2026-07-10 12:38:45 | WARNING  | [GLPI_Errors] Ticket 7175: Campo estructurado 'Técnico' vacío.
+2026-07-10 12:38:45 | WARNING  | [GLPI_Errors] Ticket 7175: Fecha de apertura ausente.
+2026-07-10 12:38:45 | WARNING  | [GLPI_Errors] Ticket 7175: Fecha de modificación ausente.
+2026-07-10 12:38:45 | WARNING  | [GLPI_Errors] Ticket 7175: Fecha de vencimiento ausente.
+2026-07-13 11:37:43 | WARNING  | [GLPI_Errors] Ticket 7506: Título inválido, vacío o por defecto ('Ticket sin título').
+2026-07-13 11:37:43 | WARNING  | [GLPI_Errors] Ticket 7506: Campo estructurado 'Grupo' vacío.
+2026-07-13 11:37:43 | WARNING  | [GLPI_Errors] Ticket 7506: Campo estructurado 'Técnico' vacío.
+2026-07-13 11:37:43 | WARNING  | [GLPI_Errors] Ticket 7506: Fecha de apertura ausente.
+2026-07-13 11:37:43 | WARNING  | [GLPI_Errors] Ticket 7506: Fecha de modificación ausente.
+2026-07-13 11:37:43 | WARNING  | [GLPI_Errors] Ticket 7506: Fecha de vencimiento ausente.
+2026-07-13 11:37:45 | WARNING  | [GLPI_Errors] Ticket 7505: Título inválido, vacío o por defecto ('Ticket sin título').
+2026-07-13 11:37:45 | WARNING  | [GLPI_Errors] Ticket 7505: Campo estructurado 'Grupo' vacío.
+2026-07-13 11:37:45 | WARNING  | [GLPI_Errors] Ticket 7505: Campo estructurado 'Técnico' vacío.
+2026-07-13 11:37:45 | WARNING  | [GLPI_Errors] Ticket 7505: Fecha de apertura ausente.
+2026-07-13 11:37:45 | WARNING  | [GLPI_Errors] Ticket 7505: Fecha de modificación ausente.
+2026-07-13 11:37:45 | WARNING  | [GLPI_Errors] Ticket 7505: Fecha de vencimiento ausente.
+2026-07-13 11:37:48 | WARNING  | [GLPI_Errors] Ticket 7504: Título inválido, vacío o por defecto ('Ticket sin título').
+2026-07-13 11:37:48 | WARNING  | [GLPI_Errors] Ticket 7504: Campo estructurado 'Grupo' vacío.
+2026-07-13 11:37:48 | WARNING  | [GLPI_Errors] Ticket 7504: Campo estructurado 'Técnico' vacío.
+2026-07-13 11:37:48 | WARNING  | [GLPI_Errors] Ticket 7504: Fecha de apertura ausente.
+2026-07-13 11:37:48 | WARNING  | [GLPI_Errors] Ticket 7504: Fecha de modificación ausente.
+2026-07-13 11:37:48 | WARNING  | [GLPI_Errors] Ticket 7504: Fecha de vencimiento ausente.
+2026-07-13 11:37:50 | WARNING  | [GLPI_Errors] Ticket 7503: Título inválido, vacío o por defecto ('Ticket sin título').
+2026-07-13 11:37:50 | WARNING  | [GLPI_Errors] Ticket 7503: Campo estructurado 'Grupo' vacío.
+2026-07-13 11:37:50 | WARNING  | [GLPI_Errors] Ticket 7503: Campo estructurado 'Técnico' vacío.
+2026-07-13 11:37:50 | WARNING  | [GLPI_Errors] Ticket 7503: Fecha de apertura ausente.
+2026-07-13 11:37:50 | WARNING  | [GLPI_Errors] Ticket 7503: Fecha de modificación ausente.
+2026-07-13 11:37:50 | WARNING  | [GLPI_Errors] Ticket 7503: Fecha de vencimiento ausente.
+2026-07-13 11:37:52 | WARNING  | [GLPI_Errors] Ticket 7497: Título inválido, vacío o por defecto ('Ticket sin título').
+2026-07-13 11:37:52 | WARNING  | [GLPI_Errors] Ticket 7497: Campo estructurado 'Grupo' vacío.
+2026-07-13 11:37:52 | WARNING  | [GLPI_Errors] Ticket 7497: Campo estructurado 'Técnico' vacío.
+2026-07-13 11:37:52 | WARNING  | [GLPI_Errors] Ticket 7497: Fecha de apertura ausente.
+2026-07-13 11:37:52 | WARNING  | [GLPI_Errors] Ticket 7497: Fecha de modificación ausente.
+2026-07-13 11:37:52 | WARNING  | [GLPI_Errors] Ticket 7497: Fecha de vencimiento ausente.
+2026-07-13 11:37:55 | WARNING  | [GLPI_Errors] Ticket 7495: Título inválido, vacío o por defecto ('Ticket sin título').
+2026-07-13 11:37:55 | WARNING  | [GLPI_Errors] Ticket 7495: Campo estructurado 'Grupo' vacío.
+2026-07-13 11:37:55 | WARNING  | [GLPI_Errors] Ticket 7495: Campo estructurado 'Técnico' vacío.
+2026-07-13 11:37:55 | WARNING  | [GLPI_Errors] Ticket 7495: Fecha de apertura ausente.
+2026-07-13 11:37:55 | WARNING  | [GLPI_Errors] Ticket 7495: Fecha de modificación ausente.
+2026-07-13 11:37:55 | WARNING  | [GLPI_Errors] Ticket 7495: Fecha de vencimiento ausente.
+2026-07-13 12:01:15 | WARNING  | [GLPI_Errors] Ticket 7505: Título inválido, vacío o por defecto ('Ticket sin título').
+2026-07-13 12:01:15 | WARNING  | [GLPI_Errors] Ticket 7505: Campo estructurado 'Grupo' vacío.
+2026-07-13 12:01:15 | WARNING  | [GLPI_Errors] Ticket 7505: Campo estructurado 'Técnico' vacío.
+2026-07-13 12:01:15 | WARNING  | [GLPI_Errors] Ticket 7505: Fecha de apertura ausente.
+2026-07-13 12:01:15 | WARNING  | [GLPI_Errors] Ticket 7505: Fecha de modificación ausente.
+2026-07-13 12:01:15 | WARNING  | [GLPI_Errors] Ticket 7505: Fecha de vencimiento ausente.
+2026-07-13 12:01:17 | WARNING  | [GLPI_Errors] Ticket 7504: Título inválido, vacío o por defecto ('Ticket sin título').
+2026-07-13 12:01:17 | WARNING  | [GLPI_Errors] Ticket 7504: Campo estructurado 'Grupo' vacío.
+2026-07-13 12:01:17 | WARNING  | [GLPI_Errors] Ticket 7504: Campo estructurado 'Técnico' vacío.
+2026-07-13 12:01:17 | WARNING  | [GLPI_Errors] Ticket 7504: Fecha de apertura ausente.
+2026-07-13 12:01:17 | WARNING  | [GLPI_Errors] Ticket 7504: Fecha de modificación ausente.
+2026-07-13 12:01:17 | WARNING  | [GLPI_Errors] Ticket 7504: Fecha de vencimiento ausente.
+2026-07-13 12:01:20 | WARNING  | [GLPI_Errors] Ticket 7503: Título inválido, vacío o por defecto ('Ticket sin título').
+2026-07-13 12:01:20 | WARNING  | [GLPI_Errors] Ticket 7503: Campo estructurado 'Grupo' vacío.
+2026-07-13 12:01:20 | WARNING  | [GLPI_Errors] Ticket 7503: Campo estructurado 'Técnico' vacío.
+2026-07-13 12:01:20 | WARNING  | [GLPI_Errors] Ticket 7503: Fecha de apertura ausente.
+2026-07-13 12:01:20 | WARNING  | [GLPI_Errors] Ticket 7503: Fecha de modificación ausente.
+2026-07-13 12:01:20 | WARNING  | [GLPI_Errors] Ticket 7503: Fecha de vencimiento ausente.
+2026-07-13 12:01:22 | WARNING  | [GLPI_Errors] Ticket 7497: Título inválido, vacío o por defecto ('Ticket sin título').
+2026-07-13 12:01:22 | WARNING  | [GLPI_Errors] Ticket 7497: Campo estructurado 'Grupo' vacío.
+2026-07-13 12:01:22 | WARNING  | [GLPI_Errors] Ticket 7497: Campo estructurado 'Técnico' vacío.
+2026-07-13 12:01:22 | WARNING  | [GLPI_Errors] Ticket 7497: Fecha de apertura ausente.
+2026-07-13 12:01:22 | WARNING  | [GLPI_Errors] Ticket 7497: Fecha de modificación ausente.
+2026-07-13 12:01:22 | WARNING  | [GLPI_Errors] Ticket 7497: Fecha de vencimiento ausente.
+2026-07-13 12:01:25 | WARNING  | [GLPI_Errors] Ticket 7495: Título inválido, vacío o por defecto ('Ticket sin título').
+2026-07-13 12:01:25 | WARNING  | [GLPI_Errors] Ticket 7495: Campo estructurado 'Grupo' vacío.
+2026-07-13 12:01:25 | WARNING  | [GLPI_Errors] Ticket 7495: Campo estructurado 'Técnico' vacío.
+2026-07-13 12:01:25 | WARNING  | [GLPI_Errors] Ticket 7495: Fecha de apertura ausente.
+2026-07-13 12:01:25 | WARNING  | [GLPI_Errors] Ticket 7495: Fecha de modificación ausente.
+2026-07-13 12:01:25 | WARNING  | [GLPI_Errors] Ticket 7495: Fecha de vencimiento ausente.
+2026-07-13 12:37:23 | WARNING  | [GLPI_Errors] Ticket 7508: Título inválido, vacío o por defecto ('Ticket sin título').
+2026-07-13 12:37:23 | WARNING  | [GLPI_Errors] Ticket 7508: Campo estructurado 'Grupo' vacío.
+2026-07-13 12:37:23 | WARNING  | [GLPI_Errors] Ticket 7508: Campo estructurado 'Técnico' vacío.
+2026-07-13 12:37:23 | WARNING  | [GLPI_Errors] Ticket 7508: Fecha de apertura ausente.
+2026-07-13 12:37:23 | WARNING  | [GLPI_Errors] Ticket 7508: Fecha de modificación ausente.
+2026-07-13 12:37:23 | WARNING  | [GLPI_Errors] Ticket 7508: Fecha de vencimiento ausente.
+2026-07-13 12:37:25 | WARNING  | [GLPI_Errors] Ticket 7505: Título inválido, vacío o por defecto ('Ticket sin título').
+2026-07-13 12:37:25 | WARNING  | [GLPI_Errors] Ticket 7505: Campo estructurado 'Grupo' vacío.
+2026-07-13 12:37:25 | WARNING  | [GLPI_Errors] Ticket 7505: Campo estructurado 'Técnico' vacío.
+2026-07-13 12:37:25 | WARNING  | [GLPI_Errors] Ticket 7505: Fecha de apertura ausente.
+2026-07-13 12:37:25 | WARNING  | [GLPI_Errors] Ticket 7505: Fecha de modificación ausente.
+2026-07-13 12:37:25 | WARNING  | [GLPI_Errors] Ticket 7505: Fecha de vencimiento ausente.
+2026-07-13 12:37:28 | WARNING  | [GLPI_Errors] Ticket 7504: Título inválido, vacío o por defecto ('Ticket sin título').
+2026-07-13 12:37:28 | WARNING  | [GLPI_Errors] Ticket 7504: Campo estructurado 'Grupo' vacío.
+2026-07-13 12:37:28 | WARNING  | [GLPI_Errors] Ticket 7504: Campo estructurado 'Técnico' vacío.
+2026-07-13 12:37:28 | WARNING  | [GLPI_Errors] Ticket 7504: Fecha de apertura ausente.
+2026-07-13 12:37:28 | WARNING  | [GLPI_Errors] Ticket 7504: Fecha de modificación ausente.
+2026-07-13 12:37:28 | WARNING  | [GLPI_Errors] Ticket 7504: Fecha de vencimiento ausente.
+2026-07-13 12:37:31 | WARNING  | [GLPI_Errors] Ticket 7503: Título inválido, vacío o por defecto ('Ticket sin título').
+2026-07-13 12:37:31 | WARNING  | [GLPI_Errors] Ticket 7503: Campo estructurado 'Grupo' vacío.
+2026-07-13 12:37:31 | WARNING  | [GLPI_Errors] Ticket 7503: Campo estructurado 'Técnico' vacío.
+2026-07-13 12:37:31 | WARNING  | [GLPI_Errors] Ticket 7503: Fecha de apertura ausente.
+2026-07-13 12:37:31 | WARNING  | [GLPI_Errors] Ticket 7503: Fecha de modificación ausente.
+2026-07-13 12:37:31 | WARNING  | [GLPI_Errors] Ticket 7503: Fecha de vencimiento ausente.
+2026-07-13 12:37:33 | WARNING  | [GLPI_Errors] Ticket 7497: Título inválido, vacío o por defecto ('Ticket sin título').
+2026-07-13 12:37:33 | WARNING  | [GLPI_Errors] Ticket 7497: Campo estructurado 'Grupo' vacío.
+2026-07-13 12:37:33 | WARNING  | [GLPI_Errors] Ticket 7497: Campo estructurado 'Técnico' vacío.
+2026-07-13 12:37:33 | WARNING  | [GLPI_Errors] Ticket 7497: Fecha de apertura ausente.
+2026-07-13 12:37:33 | WARNING  | [GLPI_Errors] Ticket 7497: Fecha de modificación ausente.
+2026-07-13 12:37:33 | WARNING  | [GLPI_Errors] Ticket 7497: Fecha de vencimiento ausente.
+2026-07-13 12:37:35 | WARNING  | [GLPI_Errors] Ticket 7495: Título inválido, vacío o por defecto ('Ticket sin título').
+2026-07-13 12:37:35 | WARNING  | [GLPI_Errors] Ticket 7495: Campo estructurado 'Grupo' vacío.
+2026-07-13 12:37:35 | WARNING  | [GLPI_Errors] Ticket 7495: Campo estructurado 'Técnico' vacío.
+2026-07-13 12:37:35 | WARNING  | [GLPI_Errors] Ticket 7495: Fecha de apertura ausente.
+2026-07-13 12:37:35 | WARNING  | [GLPI_Errors] Ticket 7495: Fecha de modificación ausente.
+2026-07-13 12:37:35 | WARNING  | [GLPI_Errors] Ticket 7495: Fecha de vencimiento ausente.
+2026-07-13 12:51:21 | WARNING  | [GLPI_Errors] Ticket 7514: Título inválido, vacío o por defecto ('Ticket sin título').
+2026-07-13 12:51:21 | WARNING  | [GLPI_Errors] Ticket 7514: Campo estructurado 'Grupo' vacío.
+2026-07-13 12:51:21 | WARNING  | [GLPI_Errors] Ticket 7514: Campo estructurado 'Técnico' vacío.
+2026-07-13 12:51:21 | WARNING  | [GLPI_Errors] Ticket 7514: Fecha de apertura ausente.
+2026-07-13 12:51:21 | WARNING  | [GLPI_Errors] Ticket 7514: Fecha de modificación ausente.
+2026-07-13 12:51:21 | WARNING  | [GLPI_Errors] Ticket 7514: Fecha de vencimiento ausente.
+2026-07-13 12:51:27 | WARNING  | [GLPI_Errors] Ticket 7513: Título inválido, vacío o por defecto ('Ticket sin título').
+2026-07-13 12:51:27 | WARNING  | [GLPI_Errors] Ticket 7513: Campo estructurado 'Grupo' vacío.
+2026-07-13 12:51:27 | WARNING  | [GLPI_Errors] Ticket 7513: Campo estructurado 'Técnico' vacío.
+2026-07-13 12:51:27 | WARNING  | [GLPI_Errors] Ticket 7513: Fecha de apertura ausente.
+2026-07-13 12:51:27 | WARNING  | [GLPI_Errors] Ticket 7513: Fecha de modificación ausente.
+2026-07-13 12:51:27 | WARNING  | [GLPI_Errors] Ticket 7513: Fecha de vencimiento ausente.
+2026-07-13 12:51:29 | WARNING  | [GLPI_Errors] Ticket 7512: Título inválido, vacío o por defecto ('Ticket sin título').
+2026-07-13 12:51:29 | WARNING  | [GLPI_Errors] Ticket 7512: Campo estructurado 'Grupo' vacío.
+2026-07-13 12:51:29 | WARNING  | [GLPI_Errors] Ticket 7512: Campo estructurado 'Técnico' vacío.
+2026-07-13 12:51:29 | WARNING  | [GLPI_Errors] Ticket 7512: Fecha de apertura ausente.
+2026-07-13 12:51:29 | WARNING  | [GLPI_Errors] Ticket 7512: Fecha de modificación ausente.
+2026-07-13 12:51:29 | WARNING  | [GLPI_Errors] Ticket 7512: Fecha de vencimiento ausente.
+2026-07-13 12:51:32 | WARNING  | [GLPI_Errors] Ticket 7511: Título inválido, vacío o por defecto ('Ticket sin título').
+2026-07-13 12:51:32 | WARNING  | [GLPI_Errors] Ticket 7511: Campo estructurado 'Grupo' vacío.
+2026-07-13 12:51:32 | WARNING  | [GLPI_Errors] Ticket 7511: Campo estructurado 'Técnico' vacío.
+2026-07-13 12:51:32 | WARNING  | [GLPI_Errors] Ticket 7511: Fecha de apertura ausente.
+2026-07-13 12:51:32 | WARNING  | [GLPI_Errors] Ticket 7511: Fecha de modificación ausente.
+2026-07-13 12:51:32 | WARNING  | [GLPI_Errors] Ticket 7511: Fecha de vencimiento ausente.
+2026-07-13 12:51:35 | WARNING  | [GLPI_Errors] Ticket 7505: Título inválido, vacío o por defecto ('Ticket sin título').
+2026-07-13 12:51:35 | WARNING  | [GLPI_Errors] Ticket 7505: Campo estructurado 'Grupo' vacío.
+2026-07-13 12:51:35 | WARNING  | [GLPI_Errors] Ticket 7505: Campo estructurado 'Técnico' vacío.
+2026-07-13 12:51:35 | WARNING  | [GLPI_Errors] Ticket 7505: Fecha de apertura ausente.
+2026-07-13 12:51:35 | WARNING  | [GLPI_Errors] Ticket 7505: Fecha de modificación ausente.
+2026-07-13 12:51:35 | WARNING  | [GLPI_Errors] Ticket 7505: Fecha de vencimiento ausente.
+2026-07-13 12:51:38 | WARNING  | [GLPI_Errors] Ticket 7504: Título inválido, vacío o por defecto ('Ticket sin título').
+2026-07-13 12:51:38 | WARNING  | [GLPI_Errors] Ticket 7504: Campo estructurado 'Grupo' vacío.
+2026-07-13 12:51:38 | WARNING  | [GLPI_Errors] Ticket 7504: Campo estructurado 'Técnico' vacío.
+2026-07-13 12:51:38 | WARNING  | [GLPI_Errors] Ticket 7504: Fecha de apertura ausente.
+2026-07-13 12:51:38 | WARNING  | [GLPI_Errors] Ticket 7504: Fecha de modificación ausente.
+2026-07-13 12:51:38 | WARNING  | [GLPI_Errors] Ticket 7504: Fecha de vencimiento ausente.
+2026-07-13 12:51:41 | WARNING  | [GLPI_Errors] Ticket 7503: Título inválido, vacío o por defecto ('Ticket sin título').
+2026-07-13 12:51:41 | WARNING  | [GLPI_Errors] Ticket 7503: Campo estructurado 'Grupo' vacío.
+2026-07-13 12:51:41 | WARNING  | [GLPI_Errors] Ticket 7503: Campo estructurado 'Técnico' vacío.
+2026-07-13 12:51:41 | WARNING  | [GLPI_Errors] Ticket 7503: Fecha de apertura ausente.
+2026-07-13 12:51:41 | WARNING  | [GLPI_Errors] Ticket 7503: Fecha de modificación ausente.
+2026-07-13 12:51:41 | WARNING  | [GLPI_Errors] Ticket 7503: Fecha de vencimiento ausente.
+2026-07-13 12:51:45 | WARNING  | [GLPI_Errors] Ticket 7497: Título inválido, vacío o por defecto ('Ticket sin título').
+2026-07-13 12:51:45 | WARNING  | [GLPI_Errors] Ticket 7497: Campo estructurado 'Grupo' vacío.
+2026-07-13 12:51:45 | WARNING  | [GLPI_Errors] Ticket 7497: Campo estructurado 'Técnico' vacío.
+2026-07-13 12:51:45 | WARNING  | [GLPI_Errors] Ticket 7497: Fecha de apertura ausente.
+2026-07-13 12:51:45 | WARNING  | [GLPI_Errors] Ticket 7497: Fecha de modificación ausente.
+2026-07-13 12:51:45 | WARNING  | [GLPI_Errors] Ticket 7497: Fecha de vencimiento ausente.
+2026-07-13 12:51:48 | WARNING  | [GLPI_Errors] Ticket 7495: Título inválido, vacío o por defecto ('Ticket sin título').
+2026-07-13 12:51:48 | WARNING  | [GLPI_Errors] Ticket 7495: Campo estructurado 'Grupo' vacío.
+2026-07-13 12:51:48 | WARNING  | [GLPI_Errors] Ticket 7495: Campo estructurado 'Técnico' vacío.
+2026-07-13 12:51:48 | WARNING  | [GLPI_Errors] Ticket 7495: Fecha de apertura ausente.
+2026-07-13 12:51:48 | WARNING  | [GLPI_Errors] Ticket 7495: Fecha de modificación ausente.
+2026-07-13 12:51:48 | WARNING  | [GLPI_Errors] Ticket 7495: Fecha de vencimiento ausente.
+2026-07-13 13:06:30 | ERROR    | [GLPI_Errors] Falla al procesar el ticket 7514: name 'GLPISelectors' is not defined
+2026-07-13 13:06:30 | ERROR    | [GLPI_Errors] Error al procesar el ticket 7514: name 'GLPISelectors' is not defined
+2026-07-13 13:06:32 | ERROR    | [GLPI_Errors] Falla al procesar el ticket 7513: name 'GLPISelectors' is not defined
+2026-07-13 13:06:32 | ERROR    | [GLPI_Errors] Error al procesar el ticket 7513: name 'GLPISelectors' is not defined
+2026-07-13 13:06:34 | ERROR    | [GLPI_Errors] Falla al procesar el ticket 7512: name 'GLPISelectors' is not defined
+2026-07-13 13:06:34 | ERROR    | [GLPI_Errors] Error al procesar el ticket 7512: name 'GLPISelectors' is not defined
+2026-07-13 13:06:36 | ERROR    | [GLPI_Errors] Falla al procesar el ticket 7511: name 'GLPISelectors' is not defined
+2026-07-13 13:06:36 | ERROR    | [GLPI_Errors] Error al procesar el ticket 7511: name 'GLPISelectors' is not defined
+2026-07-13 13:06:38 | ERROR    | [GLPI_Errors] Falla al procesar el ticket 7505: name 'GLPISelectors' is not defined
+2026-07-13 13:06:38 | ERROR    | [GLPI_Errors] Error al procesar el ticket 7505: name 'GLPISelectors' is not defined
+2026-07-13 13:06:40 | ERROR    | [GLPI_Errors] Falla al procesar el ticket 7504: name 'GLPISelectors' is not defined
+2026-07-13 13:06:40 | ERROR    | [GLPI_Errors] Error al procesar el ticket 7504: name 'GLPISelectors' is not defined
+2026-07-13 13:06:42 | ERROR    | [GLPI_Errors] Falla al procesar el ticket 7503: name 'GLPISelectors' is not defined
+2026-07-13 13:06:42 | ERROR    | [GLPI_Errors] Error al procesar el ticket 7503: name 'GLPISelectors' is not defined
+2026-07-13 13:06:44 | ERROR    | [GLPI_Errors] Falla al procesar el ticket 7497: name 'GLPISelectors' is not defined
+2026-07-13 13:06:44 | ERROR    | [GLPI_Errors] Error al procesar el ticket 7497: name 'GLPISelectors' is not defined
+2026-07-13 13:06:46 | ERROR    | [GLPI_Errors] Falla al procesar el ticket 7495: name 'GLPISelectors' is not defined
+2026-07-13 13:06:46 | ERROR    | [GLPI_Errors] Error al procesar el ticket 7495: name 'GLPISelectors' is not defined
+2026-07-13 13:21:59 | WARNING  | [GLPI_Errors] Ticket 7514: Campo estructurado 'Grupo' vacío.
+2026-07-13 13:21:59 | WARNING  | [GLPI_Errors] Ticket 7514: Campo estructurado 'Técnico' vacío.
+2026-07-13 13:21:59 | WARNING  | [GLPI_Errors] Ticket 7514: Fecha de vencimiento ausente.
+2026-07-13 13:22:01 | WARNING  | [GLPI_Errors] Ticket 7513: Campo estructurado 'Grupo' vacío.
+2026-07-13 13:22:01 | WARNING  | [GLPI_Errors] Ticket 7513: Campo estructurado 'Técnico' vacío.
+2026-07-13 13:22:01 | WARNING  | [GLPI_Errors] Ticket 7513: Fecha de vencimiento ausente.
+2026-07-13 13:22:03 | WARNING  | [GLPI_Errors] Ticket 7512: Campo estructurado 'Grupo' vacío.
+2026-07-13 13:22:03 | WARNING  | [GLPI_Errors] Ticket 7512: Campo estructurado 'Técnico' vacío.
+2026-07-13 13:22:03 | WARNING  | [GLPI_Errors] Ticket 7512: Fecha de vencimiento ausente.
+2026-07-13 13:22:05 | WARNING  | [GLPI_Errors] Ticket 7511: Campo estructurado 'Grupo' vacío.
+2026-07-13 13:22:05 | WARNING  | [GLPI_Errors] Ticket 7511: Campo estructurado 'Técnico' vacío.
+2026-07-13 13:22:05 | WARNING  | [GLPI_Errors] Ticket 7511: Fecha de vencimiento ausente.
+2026-07-13 13:22:07 | WARNING  | [GLPI_Errors] Ticket 7497: Campo estructurado 'Grupo' vacío.
+2026-07-13 13:22:07 | WARNING  | [GLPI_Errors] Ticket 7497: Campo estructurado 'Técnico' vacío.
+2026-07-13 13:22:07 | WARNING  | [GLPI_Errors] Ticket 7497: Fecha de vencimiento ausente.
+2026-07-13 13:22:40 | WARNING  | [GLPI_Errors] Ticket 7514: Campo estructurado 'Grupo' vacío.
+2026-07-13 13:22:40 | WARNING  | [GLPI_Errors] Ticket 7514: Campo estructurado 'Técnico' vacío.
+2026-07-13 13:22:40 | WARNING  | [GLPI_Errors] Ticket 7514: Fecha de vencimiento ausente.
+2026-07-13 13:22:42 | WARNING  | [GLPI_Errors] Ticket 7513: Campo estructurado 'Grupo' vacío.
+2026-07-13 13:22:42 | WARNING  | [GLPI_Errors] Ticket 7513: Campo estructurado 'Técnico' vacío.
+2026-07-13 13:22:42 | WARNING  | [GLPI_Errors] Ticket 7513: Fecha de vencimiento ausente.
+2026-07-13 13:22:44 | WARNING  | [GLPI_Errors] Ticket 7512: Campo estructurado 'Grupo' vacío.
+2026-07-13 13:22:44 | WARNING  | [GLPI_Errors] Ticket 7512: Campo estructurado 'Técnico' vacío.
+2026-07-13 13:22:44 | WARNING  | [GLPI_Errors] Ticket 7512: Fecha de vencimiento ausente.
+2026-07-13 13:22:46 | WARNING  | [GLPI_Errors] Ticket 7511: Campo estructurado 'Grupo' vacío.
+2026-07-13 13:22:46 | WARNING  | [GLPI_Errors] Ticket 7511: Campo estructurado 'Técnico' vacío.
+2026-07-13 13:22:46 | WARNING  | [GLPI_Errors] Ticket 7511: Fecha de vencimiento ausente.
+2026-07-13 13:22:49 | WARNING  | [GLPI_Errors] Ticket 7497: Campo estructurado 'Grupo' vacío.
+2026-07-13 13:22:49 | WARNING  | [GLPI_Errors] Ticket 7497: Campo estructurado 'Técnico' vacío.
+2026-07-13 13:22:49 | WARNING  | [GLPI_Errors] Ticket 7497: Fecha de vencimiento ausente.
+2026-07-13 13:57:35 | WARNING  | [GLPI_Errors] Ticket 7516: Campo estructurado 'Grupo' vacío.
+2026-07-13 13:57:35 | WARNING  | [GLPI_Errors] Ticket 7516: Campo estructurado 'Técnico' vacío.
+2026-07-13 13:57:35 | WARNING  | [GLPI_Errors] Ticket 7516: Fecha de vencimiento ausente.
+2026-07-13 13:57:38 | WARNING  | [GLPI_Errors] Ticket 7514: Campo estructurado 'Grupo' vacío.
+2026-07-13 13:57:39 | WARNING  | [GLPI_Errors] Ticket 7514: Campo estructurado 'Técnico' vacío.
+2026-07-13 13:57:39 | WARNING  | [GLPI_Errors] Ticket 7514: Fecha de vencimiento ausente.
+2026-07-13 13:57:42 | WARNING  | [GLPI_Errors] Ticket 7513: Campo estructurado 'Grupo' vacío.
+2026-07-13 13:57:42 | WARNING  | [GLPI_Errors] Ticket 7513: Campo estructurado 'Técnico' vacío.
+2026-07-13 13:57:42 | WARNING  | [GLPI_Errors] Ticket 7513: Fecha de vencimiento ausente.
+2026-07-13 13:57:44 | WARNING  | [GLPI_Errors] Ticket 7512: Campo estructurado 'Grupo' vacío.
+2026-07-13 13:57:44 | WARNING  | [GLPI_Errors] Ticket 7512: Campo estructurado 'Técnico' vacío.
+2026-07-13 13:57:44 | WARNING  | [GLPI_Errors] Ticket 7512: Fecha de vencimiento ausente.
+2026-07-13 13:57:46 | WARNING  | [GLPI_Errors] Ticket 7511: Campo estructurado 'Grupo' vacío.
+2026-07-13 13:57:46 | WARNING  | [GLPI_Errors] Ticket 7511: Campo estructurado 'Técnico' vacío.
+2026-07-13 13:57:46 | WARNING  | [GLPI_Errors] Ticket 7511: Fecha de vencimiento ausente.
+2026-07-13 13:57:48 | WARNING  | [GLPI_Errors] Ticket 7497: Campo estructurado 'Grupo' vacío.
+2026-07-13 13:57:48 | WARNING  | [GLPI_Errors] Ticket 7497: Campo estructurado 'Técnico' vacío.
+2026-07-13 13:57:48 | WARNING  | [GLPI_Errors] Ticket 7497: Fecha de vencimiento ausente.
+2026-07-13 14:25:56 | WARNING  | [GLPI_Errors] Ticket 7514: Campo estructurado 'Grupo' vacío.
+2026-07-13 14:25:56 | WARNING  | [GLPI_Errors] Ticket 7514: Campo estructurado 'Técnico' vacío.
+2026-07-13 14:25:56 | WARNING  | [GLPI_Errors] Ticket 7514: Fecha de vencimiento ausente.
+2026-07-13 14:25:57 | WARNING  | [GLPI_Errors] Ticket 7513: Campo estructurado 'Grupo' vacío.
+2026-07-13 14:25:57 | WARNING  | [GLPI_Errors] Ticket 7513: Campo estructurado 'Técnico' vacío.
+2026-07-13 14:25:57 | WARNING  | [GLPI_Errors] Ticket 7513: Fecha de vencimiento ausente.
+2026-07-13 14:26:00 | WARNING  | [GLPI_Errors] Ticket 7511: Campo estructurado 'Grupo' vacío.
+2026-07-13 14:26:00 | WARNING  | [GLPI_Errors] Ticket 7511: Campo estructurado 'Técnico' vacío.
+2026-07-13 14:26:00 | WARNING  | [GLPI_Errors] Ticket 7511: Fecha de vencimiento ausente.
+2026-07-13 14:26:02 | WARNING  | [GLPI_Errors] Ticket 7497: Campo estructurado 'Grupo' vacío.
+2026-07-13 14:26:02 | WARNING  | [GLPI_Errors] Ticket 7497: Campo estructurado 'Técnico' vacío.
+2026-07-13 14:26:02 | WARNING  | [GLPI_Errors] Ticket 7497: Fecha de vencimiento ausente.
+2026-07-13 14:56:20 | WARNING  | [GLPI_Errors] Ticket 7514: Campo estructurado 'Grupo' vacío.
+2026-07-13 14:56:20 | WARNING  | [GLPI_Errors] Ticket 7514: Campo estructurado 'Técnico' vacío.
+2026-07-13 14:56:20 | WARNING  | [GLPI_Errors] Ticket 7514: Fecha de vencimiento ausente.
+2026-07-13 14:56:25 | WARNING  | [GLPI_Errors] Ticket 7513: Campo estructurado 'Grupo' vacío.
+2026-07-13 14:56:25 | WARNING  | [GLPI_Errors] Ticket 7513: Campo estructurado 'Técnico' vacío.
+2026-07-13 14:56:25 | WARNING  | [GLPI_Errors] Ticket 7513: Fecha de vencimiento ausente.
+2026-07-13 14:56:27 | WARNING  | [GLPI_Errors] Ticket 7497: Campo estructurado 'Grupo' vacío.
+2026-07-13 14:56:27 | WARNING  | [GLPI_Errors] Ticket 7497: Campo estructurado 'Técnico' vacío.
+2026-07-13 14:56:27 | WARNING  | [GLPI_Errors] Ticket 7497: Fecha de vencimiento ausente.
+2026-07-14 08:54:47 | WARNING  | [GLPI_Errors] Ticket 7541: Campo estructurado 'Grupo' vacío.
+2026-07-14 08:54:47 | WARNING  | [GLPI_Errors] Ticket 7541: Campo estructurado 'Técnico' vacío.
+2026-07-14 08:54:47 | WARNING  | [GLPI_Errors] Ticket 7541: Fecha de vencimiento ausente.

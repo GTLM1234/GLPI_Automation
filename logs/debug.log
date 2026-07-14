@@ -1,0 +1,677 @@
+2026-07-10 11:04:14 | INFO     | [GLPI_Debug] === INICIO DE GLPI AUTOMATION ENGINE (V1.0) ===
+2026-07-10 11:04:14 | INFO     | [GLPI_Debug] Iniciando instancia de Playwright (headless=False)
+2026-07-10 11:04:16 | INFO     | [GLPI_Debug] Navegador iniciado y página abierta correctamente
+2026-07-10 11:04:27 | DEBUG    | [GLPI_Debug] Título extraído de selector '.card-header': Búsquedas guardadas
+2026-07-10 11:04:28 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos: {'estado': 'Nuevos', 'categoria': 'Carga de IVR', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-10 11:04:28 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'ivrVERICANCE_load_09.07-2026.csv' -> URL: /glpi/front/document.send.php?docid=10496&tickets_id=7464
+2026-07-10 11:04:30 | DEBUG    | [GLPI_Debug] Título extraído de selector '.card-header': Búsquedas guardadas
+2026-07-10 11:04:30 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos: {'estado': 'Nuevos', 'categoria': 'Carga de Pagos', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-10 11:04:30 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'PAGOS AVAL AL 0907.xlsx' -> URL: /glpi/front/document.send.php?docid=10495&tickets_id=7463
+2026-07-10 11:04:34 | DEBUG    | [GLPI_Debug] Título extraído de selector '.card-header': Búsquedas guardadas
+2026-07-10 11:04:34 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos: {'estado': 'Nuevos', 'categoria': 'Carga de Base', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-10 11:04:34 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'CARTERA SEMANAL AVAL 09.07.26.xlsx' -> URL: /glpi/front/document.send.php?docid=10490&tickets_id=7461
+2026-07-10 11:04:34 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Pagos Aval 10.07.26.xlsx' -> URL: /glpi/front/document.send.php?docid=10491&tickets_id=7461
+2026-07-10 11:04:36 | DEBUG    | [GLPI_Debug] Título extraído de selector '.card-header': Búsquedas guardadas
+2026-07-10 11:04:37 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos: {'estado': 'Nuevos', 'categoria': 'Carga de Base', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-10 11:04:38 | DEBUG    | [GLPI_Debug] Título extraído de selector '.card-header': Búsquedas guardadas
+2026-07-10 11:04:39 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos: {'estado': 'Nuevos', 'categoria': 'Carga de Pagos', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-10 11:04:39 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'PAGOS_ACT_AVALPERU_202607010.xlsx' -> URL: /glpi/front/document.send.php?docid=10485&tickets_id=7456
+2026-07-10 11:04:39 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'SALDOS_ACT_AVALPERU_202607010.xlsx' -> URL: /glpi/front/document.send.php?docid=10486&tickets_id=7456
+2026-07-10 11:04:42 | DEBUG    | [GLPI_Debug] Título extraído de selector '.card-header': Búsquedas guardadas
+2026-07-10 11:04:42 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos: {'estado': 'En curso (asignada)', 'categoria': 'Carga de Pagos', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-10 11:04:42 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'ReportePagos_AVAL_20260710.xlsx' -> URL: /glpi/front/document.send.php?docid=10483&tickets_id=7454
+2026-07-10 11:04:44 | INFO     | [GLPI_Debug] Cerrando recursos del navegador
+2026-07-10 11:51:23 | INFO     | [GLPI_Debug] === INICIO DE GLPI AUTOMATION ENGINE (V1.1) ===
+2026-07-10 11:51:23 | INFO     | [GLPI_Debug] Filtro solicitado - Cartera: MAF | Fecha: 2026-06-30
+2026-07-10 11:51:23 | INFO     | [GLPI_Debug] Iniciando instancia de Playwright (headless=False)
+2026-07-10 11:51:24 | INFO     | [GLPI_Debug] Navegador iniciado y página abierta correctamente
+2026-07-10 11:51:31 | INFO     | [GLPI_Debug] Filtro configurado: fecha_apertura = 2026-06-30
+2026-07-10 11:51:35 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-10 11:51:35 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Resuelto', 'categoria': 'Reporte de gestiones', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': 'Huayhuameza Mauricio\n×Huayhuameza Mauricio\n2', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-10 11:51:35 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Retirar de gestiones terceros - AVAL.xlsx' -> URL: /glpi/front/document.send.php?docid=9970&tickets_id=7169
+2026-07-10 11:51:35 | INFO     | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7169
+2026-07-10 11:51:35 | INFO     | [GLPI_Debug] Cartera detectada: UNKNOWN | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-10 11:51:37 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-10 11:51:38 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Resuelto', 'categoria': 'Carga de IVR', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': 'GASTELU PONTE MATIAS FERNANDO\n×GASTELU PONTE MATIAS FERNANDO \n0', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-10 11:51:38 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'IVR_EstilosDscto_load_28.csv' -> URL: /glpi/front/document.send.php?docid=9994&tickets_id=7181
+2026-07-10 11:51:38 | INFO     | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7181
+2026-07-10 11:51:38 | INFO     | [GLPI_Debug] Cartera detectada: UNKNOWN | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-10 11:51:40 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-10 11:51:40 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Resuelto', 'categoria': 'Carga de IVR', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': 'Fernandez Eduardo\n×Fernandez Eduardo\n4', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-10 11:51:40 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'IVR_BACKUS_COBRANZA_26_06_2026.csv' -> URL: /glpi/front/document.send.php?docid=9992&tickets_id=7180
+2026-07-10 11:51:40 | INFO     | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7180
+2026-07-10 11:51:40 | INFO     | [GLPI_Debug] Cartera detectada: UNKNOWN | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-10 11:51:43 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-10 11:51:43 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Resuelto', 'categoria': 'Carga de IVR', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': 'Fernandez Eduardo\n×Fernandez Eduardo\n4', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-10 11:51:43 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'ivr_ACTIVA_load_30.06.2026.csv' -> URL: /glpi/front/document.send.php?docid=9989&tickets_id=7179
+2026-07-10 11:51:43 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'ivrINACTIVA_load_30.06.2026.csv' -> URL: /glpi/front/document.send.php?docid=9990&tickets_id=7179
+2026-07-10 11:51:43 | INFO     | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7179
+2026-07-10 11:51:43 | INFO     | [GLPI_Debug] Cartera detectada: UNKNOWN | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-10 11:51:45 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-10 11:51:46 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Resuelto', 'categoria': 'Carga de Base', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': 'Fernandez Eduardo\n×Fernandez Eduardo\n4', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-10 11:51:46 | INFO     | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7178
+2026-07-10 11:51:46 | INFO     | [GLPI_Debug] Cartera detectada: UNKNOWN | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-10 11:51:48 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-10 11:51:48 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Resuelto', 'categoria': 'Carga de IVR', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': 'GASTELU PONTE MATIAS FERNANDO\n×GASTELU PONTE MATIAS FERNANDO \n0', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-10 11:51:48 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'IVR_ELEDE_Día_26_27_06_2026.csv' -> URL: /glpi/front/document.send.php?docid=9984&tickets_id=7177
+2026-07-10 11:51:48 | INFO     | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7177
+2026-07-10 11:51:48 | INFO     | [GLPI_Debug] Cartera detectada: UNKNOWN | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-10 11:51:50 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-10 11:51:50 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Resuelto', 'categoria': 'Carga de IVR', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': 'GASTELU PONTE MATIAS FERNANDO\n×GASTELU PONTE MATIAS FERNANDO \n0', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-10 11:51:50 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'HEINEKEN ENVIO DE IVR 22_AL_26_05_2026.csv' -> URL: /glpi/front/document.send.php?docid=9983&tickets_id=7176
+2026-07-10 11:51:50 | INFO     | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7176
+2026-07-10 11:51:50 | INFO     | [GLPI_Debug] Cartera detectada: UNKNOWN | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-10 11:51:52 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-10 11:51:53 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Resuelto', 'categoria': 'Carga de Pagos', 'tipo': 'Incidente', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': 'Fernandez Eduardo\n×Fernandez Eduardo\n4', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-10 11:51:53 | INFO     | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7172
+2026-07-10 11:51:53 | INFO     | [GLPI_Debug] Cartera detectada: UNKNOWN | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-10 11:51:55 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-10 11:51:55 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Base', 'tipo': 'Incidente', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-10 11:51:55 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'REPORTE 1071 T1.xlsx' -> URL: /glpi/front/document.send.php?docid=9980&tickets_id=7175
+2026-07-10 11:51:55 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'REPORTE 1071 PREV.xlsx' -> URL: /glpi/front/document.send.php?docid=9981&tickets_id=7175
+2026-07-10 11:51:55 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'REPORTE 640 (Prev + T1).xlsx' -> URL: /glpi/front/document.send.php?docid=9982&tickets_id=7175
+2026-07-10 11:51:55 | INFO     | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7175
+2026-07-10 11:51:55 | INFO     | [GLPI_Debug] Cartera detectada (Nivel 2): MAF | Motivo: Encontrado en descripción (Valor: 'maf')
+2026-07-10 11:51:59 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7175
+2026-07-10 11:52:01 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-10 11:52:01 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Resuelto', 'categoria': 'Carga de Pagos', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': 'Fernandez Eduardo\n×Fernandez Eduardo\n4', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-10 11:52:01 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'PAGOS AL 29.06.xlsx' -> URL: /glpi/front/document.send.php?docid=9978&tickets_id=7174
+2026-07-10 11:52:01 | INFO     | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7174
+2026-07-10 11:52:01 | INFO     | [GLPI_Debug] Cartera detectada: UNKNOWN | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-10 11:52:03 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-10 11:52:04 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Resuelto', 'categoria': 'Mejora de Reporte', 'tipo': 'Incidente', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': 'Fernandez Eduardo\n×Fernandez Eduardo\n4', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-10 11:52:04 | INFO     | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7168
+2026-07-10 11:52:04 | INFO     | [GLPI_Debug] Cartera detectada: UNKNOWN | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-10 11:52:06 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-10 11:52:06 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Cerrado\nReabrir', 'categoria': 'Carga de IVR', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': 'Fernandez Eduardo\nFernandez Eduardo4', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-10 11:52:06 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'IVR_ADELANTADA_2606.csv' -> URL: /glpi/front/document.send.php?docid=9946&tickets_id=7162
+2026-07-10 11:52:06 | INFO     | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7162
+2026-07-10 11:52:06 | INFO     | [GLPI_Debug] Cartera detectada: UNKNOWN | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-10 11:52:08 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-10 11:52:09 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Cerrado\nReabrir', 'categoria': 'Carga de IVR', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': 'Fernandez Eduardo\nFernandez Eduardo4', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-10 11:52:09 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'IVR_C7_2706.csv' -> URL: /glpi/front/document.send.php?docid=9939&tickets_id=7159
+2026-07-10 11:52:09 | INFO     | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7159
+2026-07-10 11:52:09 | INFO     | [GLPI_Debug] Cartera detectada: UNKNOWN | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-10 11:52:11 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-10 11:52:12 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Resuelto', 'categoria': 'Carga de Pagos', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': 'Fernandez Eduardo\n×Fernandez Eduardo\n4', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-10 11:52:12 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'PAGOS_EXTERNO_JUNIO_30.06.xlsx' -> URL: /glpi/front/document.send.php?docid=9971&tickets_id=7170
+2026-07-10 11:52:12 | INFO     | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7170
+2026-07-10 11:52:12 | INFO     | [GLPI_Debug] Cartera detectada: UNKNOWN | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-10 11:52:14 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-10 11:52:14 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Cerrado\nReabrir', 'categoria': 'Carga de Base', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': 'GASTELU PONTE MATIAS FERNANDO\nGASTELU PONTE MATIAS FERNANDO 0', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-10 11:52:14 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Pagos Aval 30.06.26.xlsx' -> URL: /glpi/front/document.send.php?docid=9972&tickets_id=7171
+2026-07-10 11:52:14 | INFO     | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7171
+2026-07-10 11:52:14 | INFO     | [GLPI_Debug] Cartera detectada: UNKNOWN | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-10 11:52:14 | INFO     | [GLPI_Debug] Cerrando recursos del navegador
+2026-07-10 11:52:15 | INFO     | [GLPI_Debug] Recursos de Playwright liberados
+2026-07-10 11:52:15 | INFO     | [GLPI_Debug] === FIN DE GLPI AUTOMATION ENGINE ===
+2026-07-10 12:34:16 | INFO     | [GLPI_Debug] === INICIO DE GLPI AUTOMATION ENGINE (V1.1) ===
+2026-07-10 12:34:16 | INFO     | [GLPI_Debug] Filtro solicitado - Cartera: ESTILOS | Fecha: 2026-07-10
+2026-07-10 12:34:16 | INFO     | [GLPI_Debug] Iniciando instancia de Playwright (headless=False)
+2026-07-10 12:34:17 | INFO     | [GLPI_Debug] Navegador iniciado y página abierta correctamente
+2026-07-10 12:34:24 | INFO     | [GLPI_Debug] Filtro configurado: estado = 1
+2026-07-10 12:34:24 | INFO     | [GLPI_Debug] Filtro configurado: fecha_apertura = 2026-07-10
+2026-07-10 12:34:28 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-10 12:34:28 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Pagos', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-10 12:34:28 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'PAGOS AVAL AL 0907.xlsx' -> URL: /glpi/front/document.send.php?docid=10495&tickets_id=7463
+2026-07-10 12:34:28 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7463
+2026-07-10 12:34:28 | DEBUG    | [GLPI_Debug] Cartera detectada (Nivel 2): ESTILOS | Motivo: Encontrado en descripción (Valor: 'estilos')
+2026-07-10 12:34:29 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7463
+2026-07-10 12:34:31 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-10 12:34:32 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Base', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-10 12:34:32 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'CARTERA SEMANAL AVAL 09.07.26.xlsx' -> URL: /glpi/front/document.send.php?docid=10490&tickets_id=7461
+2026-07-10 12:34:32 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Pagos Aval 10.07.26.xlsx' -> URL: /glpi/front/document.send.php?docid=10491&tickets_id=7461
+2026-07-10 12:34:32 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7461
+2026-07-10 12:34:32 | DEBUG    | [GLPI_Debug] Cartera detectada (Nivel 3): AVAL | Motivo: Encontrado en nombre de archivos adjuntos (Valor: 'aval')
+2026-07-10 12:34:32 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7461
+2026-07-10 12:34:32 | INFO     | [GLPI_Debug] Ticket 7461: No se registraron archivos adjuntos descargados.
+2026-07-10 12:34:33 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-10 12:34:34 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Base', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-10 12:34:34 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7460
+2026-07-10 12:34:34 | DEBUG    | [GLPI_Debug] Cartera detectada (Nivel 2): CLARO | Motivo: Encontrado en descripción (Valor: 'claro')
+2026-07-10 12:34:34 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7460
+2026-07-10 12:34:34 | INFO     | [GLPI_Debug] Ticket 7460: No se registraron archivos adjuntos descargados.
+2026-07-10 12:34:34 | INFO     | [GLPI_Debug] Cerrando recursos del navegador
+2026-07-10 12:34:34 | INFO     | [GLPI_Debug] Recursos de Playwright liberados
+2026-07-10 12:34:34 | INFO     | [GLPI_Debug] === FIN DE GLPI AUTOMATION ENGINE ===
+2026-07-10 12:38:32 | INFO     | [GLPI_Debug] === INICIO DE GLPI AUTOMATION ENGINE (V1.1) ===
+2026-07-10 12:38:32 | INFO     | [GLPI_Debug] Filtro solicitado - Cartera: MAF | Fecha: 2026-06-30
+2026-07-10 12:38:32 | INFO     | [GLPI_Debug] Iniciando instancia de Playwright (headless=False)
+2026-07-10 12:38:33 | INFO     | [GLPI_Debug] Navegador iniciado y página abierta correctamente
+2026-07-10 12:38:39 | INFO     | [GLPI_Debug] Filtro configurado: estado = 1
+2026-07-10 12:38:39 | INFO     | [GLPI_Debug] Filtro configurado: fecha_apertura = 2026-06-30
+2026-07-10 12:38:43 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-10 12:38:43 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Base', 'tipo': 'Incidente', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-10 12:38:43 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'REPORTE 1071 T1.xlsx' -> URL: /glpi/front/document.send.php?docid=9980&tickets_id=7175
+2026-07-10 12:38:43 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'REPORTE 1071 PREV.xlsx' -> URL: /glpi/front/document.send.php?docid=9981&tickets_id=7175
+2026-07-10 12:38:43 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'REPORTE 640 (Prev + T1).xlsx' -> URL: /glpi/front/document.send.php?docid=9982&tickets_id=7175
+2026-07-10 12:38:43 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7175
+2026-07-10 12:38:43 | DEBUG    | [GLPI_Debug] Cartera detectada (Nivel 2): MAF | Motivo: Encontrado en descripción (Valor: 'maf')
+2026-07-10 12:38:45 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7175
+2026-07-10 12:38:45 | INFO     | [GLPI_Debug] Cerrando recursos del navegador
+2026-07-10 12:38:46 | INFO     | [GLPI_Debug] Recursos de Playwright liberados
+2026-07-10 12:38:46 | INFO     | [GLPI_Debug] === FIN DE GLPI AUTOMATION ENGINE ===
+2026-07-13 11:37:31 | INFO     | [GLPI_Debug] === INICIO DE GLPI AUTOMATION ENGINE (V1.1) ===
+2026-07-13 11:37:31 | INFO     | [GLPI_Debug] Filtro solicitado - Cartera: MAF | Fecha: 2026-07-13
+2026-07-13 11:37:31 | INFO     | [GLPI_Debug] Iniciando instancia de Playwright (headless=False)
+2026-07-13 11:37:32 | INFO     | [GLPI_Debug] Navegador iniciado y página abierta correctamente
+2026-07-13 11:37:39 | INFO     | [GLPI_Debug] Filtro configurado: estado = 1
+2026-07-13 11:37:39 | INFO     | [GLPI_Debug] Filtro configurado: fecha_apertura = 2026-07-13
+2026-07-13 11:37:42 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 11:37:43 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Base', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-13 11:37:43 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'MARCA CONDONACION ADELANTADA.xlsx' -> URL: /glpi/front/document.send.php?docid=10568&tickets_id=7506
+2026-07-13 11:37:43 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'MARCA CONDONACION 41 A MAS JULIO.xlsx' -> URL: /glpi/front/document.send.php?docid=10569&tickets_id=7506
+2026-07-13 11:37:43 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7506
+2026-07-13 11:37:43 | DEBUG    | [GLPI_Debug] Cartera detectada: UNKNOWN | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 11:37:43 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7506
+2026-07-13 11:37:43 | INFO     | [GLPI_Debug] Ticket 7506: No se registraron archivos adjuntos descargados.
+2026-07-13 11:37:45 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 11:37:45 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Base', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-13 11:37:45 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Asignacion T2-T3 AVAL Act. 13.07.2026 ciclo 11 julio.xlsx' -> URL: /glpi/front/document.send.php?docid=10567&tickets_id=7505
+2026-07-13 11:37:45 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7505
+2026-07-13 11:37:45 | DEBUG    | [GLPI_Debug] Cartera detectada (Nivel 2): AVAL | Motivo: Encontrado en descripción (Valor: 'aval')
+2026-07-13 11:37:45 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7505
+2026-07-13 11:37:45 | INFO     | [GLPI_Debug] Ticket 7505: No se registraron archivos adjuntos descargados.
+2026-07-13 11:37:47 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 11:37:48 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Base', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-13 11:37:48 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Asignacion T2 AVAL Act. 13.07.2026 ciclo 4 de julio.xlsx' -> URL: /glpi/front/document.send.php?docid=10566&tickets_id=7504
+2026-07-13 11:37:48 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7504
+2026-07-13 11:37:48 | DEBUG    | [GLPI_Debug] Cartera detectada (Nivel 2): AVAL | Motivo: Encontrado en descripción (Valor: 'aval')
+2026-07-13 11:37:48 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7504
+2026-07-13 11:37:48 | INFO     | [GLPI_Debug] Ticket 7504: No se registraron archivos adjuntos descargados.
+2026-07-13 11:37:50 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 11:37:50 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Base', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-13 11:37:50 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Nuevos AVAL T1 13.07.2026 ciclo 11 de julio.xlsx' -> URL: /glpi/front/document.send.php?docid=10565&tickets_id=7503
+2026-07-13 11:37:50 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7503
+2026-07-13 11:37:50 | DEBUG    | [GLPI_Debug] Cartera detectada (Nivel 2): AVAL | Motivo: Encontrado en descripción (Valor: 'aval')
+2026-07-13 11:37:50 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7503
+2026-07-13 11:37:50 | INFO     | [GLPI_Debug] Ticket 7503: No se registraron archivos adjuntos descargados.
+2026-07-13 11:37:52 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 11:37:52 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Pagos', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-13 11:37:52 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'PAGOS_ACT_AVALPERU_20260713.xlsx' -> URL: /glpi/front/document.send.php?docid=10551&tickets_id=7497
+2026-07-13 11:37:52 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'SALDOS_ACT_AVALPERU_20260713.xlsx' -> URL: /glpi/front/document.send.php?docid=10552&tickets_id=7497
+2026-07-13 11:37:52 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7497
+2026-07-13 11:37:52 | DEBUG    | [GLPI_Debug] Cartera detectada (Nivel 2): DERRAMA | Motivo: Encontrado en descripción (Valor: 'derrama')
+2026-07-13 11:37:52 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7497
+2026-07-13 11:37:52 | INFO     | [GLPI_Debug] Ticket 7497: No se registraron archivos adjuntos descargados.
+2026-07-13 11:37:54 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 11:37:55 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Base', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-13 11:37:55 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Nuevos AVAL 10.07.2026 ciclo 18 de julio.xlsx' -> URL: /glpi/front/document.send.php?docid=10545&tickets_id=7495
+2026-07-13 11:37:55 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7495
+2026-07-13 11:37:55 | DEBUG    | [GLPI_Debug] Cartera detectada (Nivel 2): AVAL | Motivo: Encontrado en descripción (Valor: 'aval')
+2026-07-13 11:37:55 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7495
+2026-07-13 11:37:55 | INFO     | [GLPI_Debug] Ticket 7495: No se registraron archivos adjuntos descargados.
+2026-07-13 11:37:55 | INFO     | [GLPI_Debug] Cerrando recursos del navegador
+2026-07-13 11:37:55 | INFO     | [GLPI_Debug] Recursos de Playwright liberados
+2026-07-13 11:37:55 | INFO     | [GLPI_Debug] === FIN DE GLPI AUTOMATION ENGINE ===
+2026-07-13 12:01:00 | INFO     | [GLPI_Debug] === INICIO DE GLPI AUTOMATION ENGINE (V1.1) ===
+2026-07-13 12:01:00 | INFO     | [GLPI_Debug] Filtro solicitado - Cartera: MAF | Fecha: 2026-07-13
+2026-07-13 12:01:00 | INFO     | [GLPI_Debug] Iniciando instancia de Playwright (headless=False)
+2026-07-13 12:01:01 | INFO     | [GLPI_Debug] Navegador iniciado y página abierta correctamente
+2026-07-13 12:01:09 | INFO     | [GLPI_Debug] Filtro configurado: estado = 1
+2026-07-13 12:01:09 | INFO     | [GLPI_Debug] Filtro configurado: fecha_apertura = 2026-07-13
+2026-07-13 12:01:14 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 12:01:15 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Base', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-13 12:01:15 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Asignacion T2-T3 AVAL Act. 13.07.2026 ciclo 11 julio.xlsx' -> URL: /glpi/front/document.send.php?docid=10567&tickets_id=7505
+2026-07-13 12:01:15 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7505
+2026-07-13 12:01:15 | DEBUG    | [GLPI_Debug] Cartera detectada (Nivel 2): AVAL | Motivo: Encontrado en descripción (Valor: 'aval')
+2026-07-13 12:01:15 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7505
+2026-07-13 12:01:15 | INFO     | [GLPI_Debug] Ticket 7505: No se registraron archivos adjuntos descargados.
+2026-07-13 12:01:17 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 12:01:17 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Base', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-13 12:01:17 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Asignacion T2 AVAL Act. 13.07.2026 ciclo 4 de julio.xlsx' -> URL: /glpi/front/document.send.php?docid=10566&tickets_id=7504
+2026-07-13 12:01:17 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7504
+2026-07-13 12:01:17 | DEBUG    | [GLPI_Debug] Cartera detectada (Nivel 2): AVAL | Motivo: Encontrado en descripción (Valor: 'aval')
+2026-07-13 12:01:17 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7504
+2026-07-13 12:01:17 | INFO     | [GLPI_Debug] Ticket 7504: No se registraron archivos adjuntos descargados.
+2026-07-13 12:01:20 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 12:01:20 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Base', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-13 12:01:20 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Nuevos AVAL T1 13.07.2026 ciclo 11 de julio.xlsx' -> URL: /glpi/front/document.send.php?docid=10565&tickets_id=7503
+2026-07-13 12:01:20 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7503
+2026-07-13 12:01:20 | DEBUG    | [GLPI_Debug] Cartera detectada (Nivel 2): AVAL | Motivo: Encontrado en descripción (Valor: 'aval')
+2026-07-13 12:01:20 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7503
+2026-07-13 12:01:20 | INFO     | [GLPI_Debug] Ticket 7503: No se registraron archivos adjuntos descargados.
+2026-07-13 12:01:22 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 12:01:22 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Pagos', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-13 12:01:22 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'PAGOS_ACT_AVALPERU_20260713.xlsx' -> URL: /glpi/front/document.send.php?docid=10551&tickets_id=7497
+2026-07-13 12:01:22 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'SALDOS_ACT_AVALPERU_20260713.xlsx' -> URL: /glpi/front/document.send.php?docid=10552&tickets_id=7497
+2026-07-13 12:01:22 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7497
+2026-07-13 12:01:22 | DEBUG    | [GLPI_Debug] Cartera detectada (Nivel 2): DERRAMA | Motivo: Encontrado en descripción (Valor: 'derrama')
+2026-07-13 12:01:22 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7497
+2026-07-13 12:01:22 | INFO     | [GLPI_Debug] Ticket 7497: No se registraron archivos adjuntos descargados.
+2026-07-13 12:01:25 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 12:01:25 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Base', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-13 12:01:25 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Nuevos AVAL 10.07.2026 ciclo 18 de julio.xlsx' -> URL: /glpi/front/document.send.php?docid=10545&tickets_id=7495
+2026-07-13 12:01:25 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7495
+2026-07-13 12:01:25 | DEBUG    | [GLPI_Debug] Cartera detectada (Nivel 2): AVAL | Motivo: Encontrado en descripción (Valor: 'aval')
+2026-07-13 12:01:25 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7495
+2026-07-13 12:01:25 | INFO     | [GLPI_Debug] Ticket 7495: No se registraron archivos adjuntos descargados.
+2026-07-13 12:01:25 | INFO     | [GLPI_Debug] Cerrando recursos del navegador
+2026-07-13 12:01:25 | INFO     | [GLPI_Debug] Recursos de Playwright liberados
+2026-07-13 12:01:25 | INFO     | [GLPI_Debug] === FIN DE GLPI AUTOMATION ENGINE ===
+2026-07-13 12:37:11 | INFO     | [GLPI_Debug] === INICIO DE GLPI AUTOMATION ENGINE (V1.1) ===
+2026-07-13 12:37:11 | INFO     | [GLPI_Debug] Filtro solicitado - Cartera: MAF | Fecha: 2026-07-13
+2026-07-13 12:37:11 | INFO     | [GLPI_Debug] Iniciando instancia de Playwright (headless=False)
+2026-07-13 12:37:12 | INFO     | [GLPI_Debug] Navegador iniciado y página abierta correctamente
+2026-07-13 12:37:19 | INFO     | [GLPI_Debug] Filtro configurado: estado = 1
+2026-07-13 12:37:19 | INFO     | [GLPI_Debug] Filtro configurado: fecha_apertura = 2026-07-13
+2026-07-13 12:37:22 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 12:37:23 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Base', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-13 12:37:23 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'ASIGNACIÓN EXTERNO_JUNIO_13.07.xlsx' -> URL: /glpi/front/document.send.php?docid=10571&tickets_id=7508
+2026-07-13 12:37:23 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7508
+2026-07-13 12:37:23 | DEBUG    | [GLPI_Debug] Cartera detectada: UNKNOWN | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 12:37:23 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7508
+2026-07-13 12:37:23 | INFO     | [GLPI_Debug] Ticket 7508: No se registraron archivos adjuntos descargados.
+2026-07-13 12:37:25 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 12:37:25 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Base', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-13 12:37:25 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Asignacion T2-T3 AVAL Act. 13.07.2026 ciclo 11 julio.xlsx' -> URL: /glpi/front/document.send.php?docid=10567&tickets_id=7505
+2026-07-13 12:37:25 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7505
+2026-07-13 12:37:25 | DEBUG    | [GLPI_Debug] Cartera detectada (Nivel 2): AVAL | Motivo: Encontrado en descripción (Valor: 'aval')
+2026-07-13 12:37:25 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7505
+2026-07-13 12:37:25 | INFO     | [GLPI_Debug] Ticket 7505: No se registraron archivos adjuntos descargados.
+2026-07-13 12:37:28 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 12:37:28 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Base', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-13 12:37:28 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Asignacion T2 AVAL Act. 13.07.2026 ciclo 4 de julio.xlsx' -> URL: /glpi/front/document.send.php?docid=10566&tickets_id=7504
+2026-07-13 12:37:28 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7504
+2026-07-13 12:37:28 | DEBUG    | [GLPI_Debug] Cartera detectada (Nivel 2): AVAL | Motivo: Encontrado en descripción (Valor: 'aval')
+2026-07-13 12:37:28 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7504
+2026-07-13 12:37:28 | INFO     | [GLPI_Debug] Ticket 7504: No se registraron archivos adjuntos descargados.
+2026-07-13 12:37:30 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 12:37:31 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Base', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-13 12:37:31 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Nuevos AVAL T1 13.07.2026 ciclo 11 de julio.xlsx' -> URL: /glpi/front/document.send.php?docid=10565&tickets_id=7503
+2026-07-13 12:37:31 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7503
+2026-07-13 12:37:31 | DEBUG    | [GLPI_Debug] Cartera detectada (Nivel 2): AVAL | Motivo: Encontrado en descripción (Valor: 'aval')
+2026-07-13 12:37:31 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7503
+2026-07-13 12:37:31 | INFO     | [GLPI_Debug] Ticket 7503: No se registraron archivos adjuntos descargados.
+2026-07-13 12:37:32 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 12:37:33 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Pagos', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-13 12:37:33 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'PAGOS_ACT_AVALPERU_20260713.xlsx' -> URL: /glpi/front/document.send.php?docid=10551&tickets_id=7497
+2026-07-13 12:37:33 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'SALDOS_ACT_AVALPERU_20260713.xlsx' -> URL: /glpi/front/document.send.php?docid=10552&tickets_id=7497
+2026-07-13 12:37:33 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7497
+2026-07-13 12:37:33 | DEBUG    | [GLPI_Debug] Cartera detectada (Nivel 2): DERRAMA | Motivo: Encontrado en descripción (Valor: 'derrama')
+2026-07-13 12:37:33 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7497
+2026-07-13 12:37:33 | INFO     | [GLPI_Debug] Ticket 7497: No se registraron archivos adjuntos descargados.
+2026-07-13 12:37:35 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 12:37:35 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Base', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-13 12:37:35 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Nuevos AVAL 10.07.2026 ciclo 18 de julio.xlsx' -> URL: /glpi/front/document.send.php?docid=10545&tickets_id=7495
+2026-07-13 12:37:35 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7495
+2026-07-13 12:37:35 | DEBUG    | [GLPI_Debug] Cartera detectada (Nivel 2): AVAL | Motivo: Encontrado en descripción (Valor: 'aval')
+2026-07-13 12:37:35 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7495
+2026-07-13 12:37:35 | INFO     | [GLPI_Debug] Ticket 7495: No se registraron archivos adjuntos descargados.
+2026-07-13 12:37:35 | INFO     | [GLPI_Debug] Cerrando recursos del navegador
+2026-07-13 12:37:36 | INFO     | [GLPI_Debug] Recursos de Playwright liberados
+2026-07-13 12:37:36 | INFO     | [GLPI_Debug] === FIN DE GLPI AUTOMATION ENGINE ===
+2026-07-13 12:51:06 | INFO     | [GLPI_Debug] === INICIO DE GLPI AUTOMATION ENGINE (V1.1) ===
+2026-07-13 12:51:06 | INFO     | [GLPI_Debug] Filtro solicitado - Cartera: MAF | Fecha: 2026-07-13
+2026-07-13 12:51:06 | INFO     | [GLPI_Debug] Iniciando instancia de Playwright (headless=False)
+2026-07-13 12:51:07 | INFO     | [GLPI_Debug] Navegador iniciado y página abierta correctamente
+2026-07-13 12:51:14 | INFO     | [GLPI_Debug] Filtro configurado: estado = 1
+2026-07-13 12:51:14 | INFO     | [GLPI_Debug] Filtro configurado: fecha_apertura = 2026-07-13
+2026-07-13 12:51:18 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 12:51:18 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Enriquecimiento de search', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-13 12:51:18 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Equivalencia DNI buscado a RUC10.xlsx' -> URL: /glpi/front/document.send.php?docid=10577&tickets_id=7514
+2026-07-13 12:51:18 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Search Dupree Regular (09.07.2026) (RUC10) (Resultado).xlsx' -> URL: /glpi/front/document.send.php?docid=10578&tickets_id=7514
+2026-07-13 12:51:18 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Search Dupree Regular (09.07.2026) (Resultado).xlsx' -> URL: /glpi/front/document.send.php?docid=10579&tickets_id=7514
+2026-07-13 12:51:18 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7514
+2026-07-13 12:51:18 | DEBUG    | [GLPI_Debug] Cartera detectada: None | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 12:51:21 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7514
+2026-07-13 12:51:22 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 12:51:23 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Enriquecimiento de search', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-13 12:51:23 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Equivalencia de RUC10 a DNI Buscado.xlsx' -> URL: /glpi/front/document.send.php?docid=10574&tickets_id=7513
+2026-07-13 12:51:23 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Search Dupree Pesada (08.07.2026) (RUC10) (Resultado).xlsx' -> URL: /glpi/front/document.send.php?docid=10575&tickets_id=7513
+2026-07-13 12:51:23 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Search Dupree Pesada (08.07.2026) (Resultado).xlsx' -> URL: /glpi/front/document.send.php?docid=10576&tickets_id=7513
+2026-07-13 12:51:23 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7513
+2026-07-13 12:51:23 | DEBUG    | [GLPI_Debug] Cartera detectada: None | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 12:51:27 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7513
+2026-07-13 12:51:29 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 12:51:29 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Migración de Bases', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-13 12:51:29 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7512
+2026-07-13 12:51:29 | DEBUG    | [GLPI_Debug] Cartera detectada: None | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 12:51:29 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7512
+2026-07-13 12:51:29 | INFO     | [GLPI_Debug] Ticket 7512: No se registraron archivos adjuntos descargados.
+2026-07-13 12:51:31 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 12:51:31 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Base', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-13 12:51:31 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'NUMEROS BLOQUEADOS.xlsx' -> URL: /glpi/front/document.send.php?docid=10573&tickets_id=7511
+2026-07-13 12:51:31 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7511
+2026-07-13 12:51:31 | DEBUG    | [GLPI_Debug] Cartera detectada: None | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 12:51:32 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7511
+2026-07-13 12:51:34 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 12:51:34 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Base', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-13 12:51:34 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Asignacion T2-T3 AVAL Act. 13.07.2026 ciclo 11 julio.xlsx' -> URL: /glpi/front/document.send.php?docid=10567&tickets_id=7505
+2026-07-13 12:51:34 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7505
+2026-07-13 12:51:34 | DEBUG    | [GLPI_Debug] Cartera detectada: None | Motivo: Coincidencia encontrada con 'aval', pero no corresponde a una cartera válida
+2026-07-13 12:51:35 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7505
+2026-07-13 12:51:37 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 12:51:37 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Base', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-13 12:51:37 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Asignacion T2 AVAL Act. 13.07.2026 ciclo 4 de julio.xlsx' -> URL: /glpi/front/document.send.php?docid=10566&tickets_id=7504
+2026-07-13 12:51:37 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7504
+2026-07-13 12:51:37 | DEBUG    | [GLPI_Debug] Cartera detectada: None | Motivo: Coincidencia encontrada con 'aval', pero no corresponde a una cartera válida
+2026-07-13 12:51:38 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7504
+2026-07-13 12:51:40 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 12:51:41 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Base', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-13 12:51:41 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Nuevos AVAL T1 13.07.2026 ciclo 11 de julio.xlsx' -> URL: /glpi/front/document.send.php?docid=10565&tickets_id=7503
+2026-07-13 12:51:41 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7503
+2026-07-13 12:51:41 | DEBUG    | [GLPI_Debug] Cartera detectada: None | Motivo: Coincidencia encontrada con 'aval', pero no corresponde a una cartera válida
+2026-07-13 12:51:41 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7503
+2026-07-13 12:51:42 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 12:51:43 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Pagos', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-13 12:51:43 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'PAGOS_ACT_AVALPERU_20260713.xlsx' -> URL: /glpi/front/document.send.php?docid=10551&tickets_id=7497
+2026-07-13 12:51:43 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'SALDOS_ACT_AVALPERU_20260713.xlsx' -> URL: /glpi/front/document.send.php?docid=10552&tickets_id=7497
+2026-07-13 12:51:43 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7497
+2026-07-13 12:51:43 | DEBUG    | [GLPI_Debug] Cartera detectada (Nivel 2): DERRAMA | Motivo: Encontrado en descripción (Valor: 'derrama')
+2026-07-13 12:51:45 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7497
+2026-07-13 12:51:47 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 12:51:47 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Base', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'GASTELU PONTE MATIAS FERNANDO', 'fecha_apertura': '', 'fecha_modificacion': '', 'fecha_vencimiento': ''}
+2026-07-13 12:51:47 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Nuevos AVAL 10.07.2026 ciclo 18 de julio.xlsx' -> URL: /glpi/front/document.send.php?docid=10545&tickets_id=7495
+2026-07-13 12:51:47 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7495
+2026-07-13 12:51:47 | DEBUG    | [GLPI_Debug] Cartera detectada: None | Motivo: Coincidencia encontrada con 'aval', pero no corresponde a una cartera válida
+2026-07-13 12:51:48 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7495
+2026-07-13 12:51:48 | INFO     | [GLPI_Debug] Cerrando recursos del navegador
+2026-07-13 12:51:48 | INFO     | [GLPI_Debug] Recursos de Playwright liberados
+2026-07-13 12:51:48 | INFO     | [GLPI_Debug] === FIN DE GLPI AUTOMATION ENGINE ===
+2026-07-13 13:06:20 | INFO     | [GLPI_Debug] === INICIO DE GLPI AUTOMATION ENGINE (V1.1) ===
+2026-07-13 13:06:20 | INFO     | [GLPI_Debug] Filtro solicitado - Cartera: MAF | Fecha: 2026-07-13
+2026-07-13 13:06:20 | INFO     | [GLPI_Debug] Iniciando instancia de Playwright (headless=False)
+2026-07-13 13:06:21 | INFO     | [GLPI_Debug] Navegador iniciado y página abierta correctamente
+2026-07-13 13:06:27 | INFO     | [GLPI_Debug] Filtro configurado: estado = 1
+2026-07-13 13:06:27 | INFO     | [GLPI_Debug] Filtro configurado: fecha_apertura = 2026-07-13
+2026-07-13 13:06:30 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: SEARCH DUPREE
+2026-07-13 13:06:30 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 13:06:31 | INFO     | [GLPI_Debug] Captura de diagnóstico guardada en logs\ticket_error_7514.png
+2026-07-13 13:06:31 | INFO     | [GLPI_Debug] HTML de diagnóstico guardado en logs\ticket_error_7514.html
+2026-07-13 13:06:32 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: SEARCH PESADA DUPREE
+2026-07-13 13:06:32 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 13:06:32 | INFO     | [GLPI_Debug] Captura de diagnóstico guardada en logs\ticket_error_7513.png
+2026-07-13 13:06:32 | INFO     | [GLPI_Debug] HTML de diagnóstico guardado en logs\ticket_error_7513.html
+2026-07-13 13:06:34 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: MIGRAR GESTIONES - BACKUS COBRANZA JULIO
+2026-07-13 13:06:34 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 13:06:34 | INFO     | [GLPI_Debug] Captura de diagnóstico guardada en logs\ticket_error_7512.png
+2026-07-13 13:06:34 | INFO     | [GLPI_Debug] HTML de diagnóstico guardado en logs\ticket_error_7512.html
+2026-07-13 13:06:35 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: CALIFICAR MOVILES DE  ALFIN JULIO
+2026-07-13 13:06:36 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 13:06:36 | INFO     | [GLPI_Debug] Captura de diagnóstico guardada en logs\ticket_error_7511.png
+2026-07-13 13:06:36 | INFO     | [GLPI_Debug] HTML de diagnóstico guardado en logs\ticket_error_7511.html
+2026-07-13 13:06:38 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: Asignación T2-T3 AVAL Act. 13.07.2026 ciclo 11 Julio
+2026-07-13 13:06:38 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 13:06:38 | INFO     | [GLPI_Debug] Captura de diagnóstico guardada en logs\ticket_error_7505.png
+2026-07-13 13:06:38 | INFO     | [GLPI_Debug] HTML de diagnóstico guardado en logs\ticket_error_7505.html
+2026-07-13 13:06:40 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: Asignación T2 AVAL Act. 13.07.2026 ciclo 4 de Julio
+2026-07-13 13:06:40 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 13:06:40 | INFO     | [GLPI_Debug] Captura de diagnóstico guardada en logs\ticket_error_7504.png
+2026-07-13 13:06:40 | INFO     | [GLPI_Debug] HTML de diagnóstico guardado en logs\ticket_error_7504.html
+2026-07-13 13:06:42 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: Nuevos AVAL T1 13.07.2026 ciclo 11 de Julio
+2026-07-13 13:06:42 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 13:06:42 | INFO     | [GLPI_Debug] Captura de diagnóstico guardada en logs\ticket_error_7503.png
+2026-07-13 13:06:43 | INFO     | [GLPI_Debug] HTML de diagnóstico guardado en logs\ticket_error_7503.html
+2026-07-13 13:06:44 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: CARGA DE PAGOS Y SALDOS DE DERRAMA
+2026-07-13 13:06:44 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 13:06:44 | INFO     | [GLPI_Debug] Captura de diagnóstico guardada en logs\ticket_error_7497.png
+2026-07-13 13:06:44 | INFO     | [GLPI_Debug] HTML de diagnóstico guardado en logs\ticket_error_7497.html
+2026-07-13 13:06:46 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: Nuevos AVAL 10.07.2026 ciclo 18 de Julio
+2026-07-13 13:06:46 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 13:06:46 | INFO     | [GLPI_Debug] Captura de diagnóstico guardada en logs\ticket_error_7495.png
+2026-07-13 13:06:46 | INFO     | [GLPI_Debug] HTML de diagnóstico guardado en logs\ticket_error_7495.html
+2026-07-13 13:06:46 | INFO     | [GLPI_Debug] Cerrando recursos del navegador
+2026-07-13 13:06:47 | INFO     | [GLPI_Debug] Recursos de Playwright liberados
+2026-07-13 13:06:47 | INFO     | [GLPI_Debug] === FIN DE GLPI AUTOMATION ENGINE ===
+2026-07-13 13:21:48 | INFO     | [GLPI_Debug] === INICIO DE GLPI AUTOMATION ENGINE (V1.1) ===
+2026-07-13 13:21:48 | INFO     | [GLPI_Debug] Filtro solicitado - Cartera: MAF | Fecha: 2026-07-13
+2026-07-13 13:21:48 | INFO     | [GLPI_Debug] Iniciando instancia de Playwright (headless=False)
+2026-07-13 13:21:49 | INFO     | [GLPI_Debug] Navegador iniciado y página abierta correctamente
+2026-07-13 13:21:56 | INFO     | [GLPI_Debug] Filtro configurado: estado = 1
+2026-07-13 13:21:56 | INFO     | [GLPI_Debug] Filtro configurado: fecha_apertura = 2026-07-13
+2026-07-13 13:21:59 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: SEARCH DUPREE
+2026-07-13 13:21:59 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 13:21:59 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Enriquecimiento de search', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'YUPANQUI LOME GABRIELA RUBI', 'fecha_apertura': '2026-07-13 12:46:18', 'fecha_modificacion': '2026-07-13 12:46:26', 'fecha_vencimiento': '', 'cartera': 'Dupree'}
+2026-07-13 13:21:59 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Equivalencia DNI buscado a RUC10.xlsx' -> URL: /glpi/front/document.send.php?docid=10577&tickets_id=7514
+2026-07-13 13:21:59 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Search Dupree Regular (09.07.2026) (RUC10) (Resultado).xlsx' -> URL: /glpi/front/document.send.php?docid=10578&tickets_id=7514
+2026-07-13 13:21:59 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Search Dupree Regular (09.07.2026) (Resultado).xlsx' -> URL: /glpi/front/document.send.php?docid=10579&tickets_id=7514
+2026-07-13 13:21:59 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7514
+2026-07-13 13:21:59 | DEBUG    | [GLPI_Debug] Cartera detectada: None | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 13:21:59 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7514
+2026-07-13 13:21:59 | INFO     | [GLPI_Debug] Ticket 7514: No se registraron archivos adjuntos descargados.
+2026-07-13 13:22:01 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: SEARCH PESADA DUPREE
+2026-07-13 13:22:01 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 13:22:01 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Enriquecimiento de search', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'YUPANQUI LOME GABRIELA RUBI', 'fecha_apertura': '2026-07-13 12:45:26', 'fecha_modificacion': '2026-07-13 12:45:38', 'fecha_vencimiento': '', 'cartera': 'Dupree'}
+2026-07-13 13:22:01 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Equivalencia de RUC10 a DNI Buscado.xlsx' -> URL: /glpi/front/document.send.php?docid=10574&tickets_id=7513
+2026-07-13 13:22:01 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Search Dupree Pesada (08.07.2026) (RUC10) (Resultado).xlsx' -> URL: /glpi/front/document.send.php?docid=10575&tickets_id=7513
+2026-07-13 13:22:01 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Search Dupree Pesada (08.07.2026) (Resultado).xlsx' -> URL: /glpi/front/document.send.php?docid=10576&tickets_id=7513
+2026-07-13 13:22:01 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7513
+2026-07-13 13:22:01 | DEBUG    | [GLPI_Debug] Cartera detectada: None | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 13:22:01 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7513
+2026-07-13 13:22:01 | INFO     | [GLPI_Debug] Ticket 7513: No se registraron archivos adjuntos descargados.
+2026-07-13 13:22:03 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: MIGRAR GESTIONES - BACKUS COBRANZA JULIO
+2026-07-13 13:22:03 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 13:22:03 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Migración de Bases', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'Ccorahua Campos Daniel', 'fecha_apertura': '2026-07-13 12:43:15', 'fecha_modificacion': '2026-07-13 12:43:32', 'fecha_vencimiento': '', 'cartera': 'Backus Cobranza'}
+2026-07-13 13:22:03 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7512
+2026-07-13 13:22:03 | DEBUG    | [GLPI_Debug] Cartera detectada: None | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 13:22:03 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7512
+2026-07-13 13:22:03 | INFO     | [GLPI_Debug] Ticket 7512: No se registraron archivos adjuntos descargados.
+2026-07-13 13:22:05 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: CALIFICAR MOVILES DE  ALFIN JULIO
+2026-07-13 13:22:05 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 13:22:05 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Base', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'TORRES SUAREZ GEAN CARLOS', 'fecha_apertura': '2026-07-13 12:00:00', 'fecha_modificacion': '2026-07-13 12:42:35', 'fecha_vencimiento': '', 'cartera': 'Alfin'}
+2026-07-13 13:22:05 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'NUMEROS BLOQUEADOS.xlsx' -> URL: /glpi/front/document.send.php?docid=10573&tickets_id=7511
+2026-07-13 13:22:05 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7511
+2026-07-13 13:22:05 | DEBUG    | [GLPI_Debug] Cartera detectada: None | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 13:22:05 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7511
+2026-07-13 13:22:05 | INFO     | [GLPI_Debug] Ticket 7511: No se registraron archivos adjuntos descargados.
+2026-07-13 13:22:07 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: CARGA DE PAGOS Y SALDOS DE DERRAMA
+2026-07-13 13:22:07 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 13:22:07 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Pagos', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'Luis Angel Huaman Romero', 'fecha_apertura': '2026-07-13 12:00:00', 'fecha_modificacion': '2026-07-13 09:34:05', 'fecha_vencimiento': '', 'cartera': 'Derrama Magisterial'}
+2026-07-13 13:22:07 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'PAGOS_ACT_AVALPERU_20260713.xlsx' -> URL: /glpi/front/document.send.php?docid=10551&tickets_id=7497
+2026-07-13 13:22:07 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'SALDOS_ACT_AVALPERU_20260713.xlsx' -> URL: /glpi/front/document.send.php?docid=10552&tickets_id=7497
+2026-07-13 13:22:07 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7497
+2026-07-13 13:22:07 | DEBUG    | [GLPI_Debug] Cartera detectada (Nivel 2): DERRAMA | Motivo: Encontrado en descripción (Valor: 'derrama')
+2026-07-13 13:22:07 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7497
+2026-07-13 13:22:07 | INFO     | [GLPI_Debug] Ticket 7497: No se registraron archivos adjuntos descargados.
+2026-07-13 13:22:07 | INFO     | [GLPI_Debug] Cerrando recursos del navegador
+2026-07-13 13:22:07 | INFO     | [GLPI_Debug] Recursos de Playwright liberados
+2026-07-13 13:22:07 | INFO     | [GLPI_Debug] === FIN DE GLPI AUTOMATION ENGINE ===
+2026-07-13 13:22:29 | INFO     | [GLPI_Debug] === INICIO DE GLPI AUTOMATION ENGINE (V1.1) ===
+2026-07-13 13:22:29 | INFO     | [GLPI_Debug] Filtro solicitado - Cartera: DERRAMAMAGISTERIAL | Fecha: 2026-07-13
+2026-07-13 13:22:29 | INFO     | [GLPI_Debug] Iniciando instancia de Playwright (headless=False)
+2026-07-13 13:22:30 | INFO     | [GLPI_Debug] Navegador iniciado y página abierta correctamente
+2026-07-13 13:22:36 | INFO     | [GLPI_Debug] Filtro configurado: estado = 1
+2026-07-13 13:22:36 | INFO     | [GLPI_Debug] Filtro configurado: fecha_apertura = 2026-07-13
+2026-07-13 13:22:40 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: SEARCH DUPREE
+2026-07-13 13:22:40 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 13:22:40 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Enriquecimiento de search', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'YUPANQUI LOME GABRIELA RUBI', 'fecha_apertura': '2026-07-13 12:46:18', 'fecha_modificacion': '2026-07-13 12:46:26', 'fecha_vencimiento': '', 'cartera': 'Dupree'}
+2026-07-13 13:22:40 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Equivalencia DNI buscado a RUC10.xlsx' -> URL: /glpi/front/document.send.php?docid=10577&tickets_id=7514
+2026-07-13 13:22:40 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Search Dupree Regular (09.07.2026) (RUC10) (Resultado).xlsx' -> URL: /glpi/front/document.send.php?docid=10578&tickets_id=7514
+2026-07-13 13:22:40 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Search Dupree Regular (09.07.2026) (Resultado).xlsx' -> URL: /glpi/front/document.send.php?docid=10579&tickets_id=7514
+2026-07-13 13:22:40 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7514
+2026-07-13 13:22:40 | DEBUG    | [GLPI_Debug] Cartera detectada: None | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 13:22:40 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7514
+2026-07-13 13:22:40 | INFO     | [GLPI_Debug] Ticket 7514: No se registraron archivos adjuntos descargados.
+2026-07-13 13:22:42 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: SEARCH PESADA DUPREE
+2026-07-13 13:22:42 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 13:22:42 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Enriquecimiento de search', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'YUPANQUI LOME GABRIELA RUBI', 'fecha_apertura': '2026-07-13 12:45:26', 'fecha_modificacion': '2026-07-13 12:45:38', 'fecha_vencimiento': '', 'cartera': 'Dupree'}
+2026-07-13 13:22:42 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Equivalencia de RUC10 a DNI Buscado.xlsx' -> URL: /glpi/front/document.send.php?docid=10574&tickets_id=7513
+2026-07-13 13:22:42 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Search Dupree Pesada (08.07.2026) (RUC10) (Resultado).xlsx' -> URL: /glpi/front/document.send.php?docid=10575&tickets_id=7513
+2026-07-13 13:22:42 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Search Dupree Pesada (08.07.2026) (Resultado).xlsx' -> URL: /glpi/front/document.send.php?docid=10576&tickets_id=7513
+2026-07-13 13:22:42 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7513
+2026-07-13 13:22:42 | DEBUG    | [GLPI_Debug] Cartera detectada: None | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 13:22:42 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7513
+2026-07-13 13:22:42 | INFO     | [GLPI_Debug] Ticket 7513: No se registraron archivos adjuntos descargados.
+2026-07-13 13:22:44 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: MIGRAR GESTIONES - BACKUS COBRANZA JULIO
+2026-07-13 13:22:44 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 13:22:44 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Migración de Bases', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'Ccorahua Campos Daniel', 'fecha_apertura': '2026-07-13 12:43:15', 'fecha_modificacion': '2026-07-13 12:43:32', 'fecha_vencimiento': '', 'cartera': 'Backus Cobranza'}
+2026-07-13 13:22:44 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7512
+2026-07-13 13:22:44 | DEBUG    | [GLPI_Debug] Cartera detectada: None | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 13:22:44 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7512
+2026-07-13 13:22:44 | INFO     | [GLPI_Debug] Ticket 7512: No se registraron archivos adjuntos descargados.
+2026-07-13 13:22:45 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: CALIFICAR MOVILES DE  ALFIN JULIO
+2026-07-13 13:22:45 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 13:22:46 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Base', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'TORRES SUAREZ GEAN CARLOS', 'fecha_apertura': '2026-07-13 12:00:00', 'fecha_modificacion': '2026-07-13 12:42:35', 'fecha_vencimiento': '', 'cartera': 'Alfin'}
+2026-07-13 13:22:46 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'NUMEROS BLOQUEADOS.xlsx' -> URL: /glpi/front/document.send.php?docid=10573&tickets_id=7511
+2026-07-13 13:22:46 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7511
+2026-07-13 13:22:46 | DEBUG    | [GLPI_Debug] Cartera detectada: None | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 13:22:46 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7511
+2026-07-13 13:22:46 | INFO     | [GLPI_Debug] Ticket 7511: No se registraron archivos adjuntos descargados.
+2026-07-13 13:22:47 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: CARGA DE PAGOS Y SALDOS DE DERRAMA
+2026-07-13 13:22:47 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 13:22:48 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Pagos', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'Luis Angel Huaman Romero', 'fecha_apertura': '2026-07-13 12:00:00', 'fecha_modificacion': '2026-07-13 09:34:05', 'fecha_vencimiento': '', 'cartera': 'Derrama Magisterial'}
+2026-07-13 13:22:48 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'PAGOS_ACT_AVALPERU_20260713.xlsx' -> URL: /glpi/front/document.send.php?docid=10551&tickets_id=7497
+2026-07-13 13:22:48 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'SALDOS_ACT_AVALPERU_20260713.xlsx' -> URL: /glpi/front/document.send.php?docid=10552&tickets_id=7497
+2026-07-13 13:22:48 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7497
+2026-07-13 13:22:48 | DEBUG    | [GLPI_Debug] Cartera detectada (Nivel 0): DERRAMAMAGISTERIAL | Motivo: Encontrado en campo personalizado 'Cartera' (Valor: 'Derrama Magisterial')
+2026-07-13 13:22:49 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7497
+2026-07-13 13:22:49 | INFO     | [GLPI_Debug] Cerrando recursos del navegador
+2026-07-13 13:22:49 | INFO     | [GLPI_Debug] Recursos de Playwright liberados
+2026-07-13 13:22:49 | INFO     | [GLPI_Debug] === FIN DE GLPI AUTOMATION ENGINE ===
+2026-07-13 13:57:24 | INFO     | [GLPI_Debug] === INICIO DE GLPI AUTOMATION ENGINE (V1.1) ===
+2026-07-13 13:57:24 | INFO     | [GLPI_Debug] Filtro solicitado - Cartera: DUPREE | Fecha: 2026-07-13
+2026-07-13 13:57:24 | INFO     | [GLPI_Debug] Iniciando instancia de Playwright (headless=False)
+2026-07-13 13:57:25 | INFO     | [GLPI_Debug] Navegador iniciado y página abierta correctamente
+2026-07-13 13:57:31 | INFO     | [GLPI_Debug] Filtro configurado: estado = 1
+2026-07-13 13:57:31 | INFO     | [GLPI_Debug] Filtro configurado: fecha_apertura = 2026-07-13
+2026-07-13 13:57:35 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: IVR_OCM - BACKUS COBRANZA JULIO
+2026-07-13 13:57:35 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 13:57:35 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de IVR', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'Ccorahua Campos Daniel', 'fecha_apertura': '2026-07-13 13:25:19', 'fecha_modificacion': '2026-07-13 13:25:28', 'fecha_vencimiento': '', 'cartera': 'Backus Cobranza'}
+2026-07-13 13:57:35 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'IVR_BACKUS_COBRANZA_06_AL_10_2026.csv' -> URL: /glpi/front/document.send.php?docid=10582&tickets_id=7516
+2026-07-13 13:57:35 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7516
+2026-07-13 13:57:35 | DEBUG    | [GLPI_Debug] Cartera detectada: None | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 13:57:35 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7516
+2026-07-13 13:57:35 | INFO     | [GLPI_Debug] Ticket 7516: No se registraron archivos adjuntos descargados.
+2026-07-13 13:57:37 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: SEARCH DUPREE
+2026-07-13 13:57:37 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 13:57:37 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Enriquecimiento de search', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'YUPANQUI LOME GABRIELA RUBI', 'fecha_apertura': '2026-07-13 12:46:18', 'fecha_modificacion': '2026-07-13 12:46:26', 'fecha_vencimiento': '', 'cartera': 'Dupree'}
+2026-07-13 13:57:37 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Equivalencia DNI buscado a RUC10.xlsx' -> URL: /glpi/front/document.send.php?docid=10577&tickets_id=7514
+2026-07-13 13:57:37 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Search Dupree Regular (09.07.2026) (RUC10) (Resultado).xlsx' -> URL: /glpi/front/document.send.php?docid=10578&tickets_id=7514
+2026-07-13 13:57:37 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Search Dupree Regular (09.07.2026) (Resultado).xlsx' -> URL: /glpi/front/document.send.php?docid=10579&tickets_id=7514
+2026-07-13 13:57:37 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7514
+2026-07-13 13:57:37 | DEBUG    | [GLPI_Debug] Cartera detectada (Nivel 0): DUPREE | Motivo: Encontrado en campo personalizado 'Cartera' (Valor: 'Dupree')
+2026-07-13 13:57:38 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7514
+2026-07-13 13:57:40 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: SEARCH PESADA DUPREE
+2026-07-13 13:57:40 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 13:57:40 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Enriquecimiento de search', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'YUPANQUI LOME GABRIELA RUBI', 'fecha_apertura': '2026-07-13 12:45:26', 'fecha_modificacion': '2026-07-13 12:45:38', 'fecha_vencimiento': '', 'cartera': 'Dupree'}
+2026-07-13 13:57:40 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Equivalencia de RUC10 a DNI Buscado.xlsx' -> URL: /glpi/front/document.send.php?docid=10574&tickets_id=7513
+2026-07-13 13:57:40 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Search Dupree Pesada (08.07.2026) (RUC10) (Resultado).xlsx' -> URL: /glpi/front/document.send.php?docid=10575&tickets_id=7513
+2026-07-13 13:57:40 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Search Dupree Pesada (08.07.2026) (Resultado).xlsx' -> URL: /glpi/front/document.send.php?docid=10576&tickets_id=7513
+2026-07-13 13:57:40 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7513
+2026-07-13 13:57:40 | DEBUG    | [GLPI_Debug] Cartera detectada (Nivel 0): DUPREE | Motivo: Encontrado en campo personalizado 'Cartera' (Valor: 'Dupree')
+2026-07-13 13:57:42 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7513
+2026-07-13 13:57:44 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: MIGRAR GESTIONES - BACKUS COBRANZA JULIO
+2026-07-13 13:57:44 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 13:57:44 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Migración de Bases', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'Ccorahua Campos Daniel', 'fecha_apertura': '2026-07-13 12:43:15', 'fecha_modificacion': '2026-07-13 12:43:32', 'fecha_vencimiento': '', 'cartera': 'Backus Cobranza'}
+2026-07-13 13:57:44 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7512
+2026-07-13 13:57:44 | DEBUG    | [GLPI_Debug] Cartera detectada: None | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 13:57:44 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7512
+2026-07-13 13:57:44 | INFO     | [GLPI_Debug] Ticket 7512: No se registraron archivos adjuntos descargados.
+2026-07-13 13:57:46 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: CALIFICAR MOVILES DE  ALFIN JULIO
+2026-07-13 13:57:46 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 13:57:46 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Base', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'TORRES SUAREZ GEAN CARLOS', 'fecha_apertura': '2026-07-13 12:00:00', 'fecha_modificacion': '2026-07-13 12:42:35', 'fecha_vencimiento': '', 'cartera': 'Alfin'}
+2026-07-13 13:57:46 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'NUMEROS BLOQUEADOS.xlsx' -> URL: /glpi/front/document.send.php?docid=10573&tickets_id=7511
+2026-07-13 13:57:46 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7511
+2026-07-13 13:57:46 | DEBUG    | [GLPI_Debug] Cartera detectada: None | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 13:57:46 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7511
+2026-07-13 13:57:46 | INFO     | [GLPI_Debug] Ticket 7511: No se registraron archivos adjuntos descargados.
+2026-07-13 13:57:48 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: CARGA DE PAGOS Y SALDOS DE DERRAMA
+2026-07-13 13:57:48 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 13:57:48 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Pagos', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'Luis Angel Huaman Romero', 'fecha_apertura': '2026-07-13 12:00:00', 'fecha_modificacion': '2026-07-13 09:34:05', 'fecha_vencimiento': '', 'cartera': 'Derrama Magisterial'}
+2026-07-13 13:57:48 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'PAGOS_ACT_AVALPERU_20260713.xlsx' -> URL: /glpi/front/document.send.php?docid=10551&tickets_id=7497
+2026-07-13 13:57:48 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'SALDOS_ACT_AVALPERU_20260713.xlsx' -> URL: /glpi/front/document.send.php?docid=10552&tickets_id=7497
+2026-07-13 13:57:48 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7497
+2026-07-13 13:57:48 | DEBUG    | [GLPI_Debug] Cartera detectada (Nivel 2): DERRAMA | Motivo: Encontrado en descripción (Valor: 'derrama')
+2026-07-13 13:57:48 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7497
+2026-07-13 13:57:48 | INFO     | [GLPI_Debug] Ticket 7497: No se registraron archivos adjuntos descargados.
+2026-07-13 13:57:48 | INFO     | [GLPI_Debug] Cerrando recursos del navegador
+2026-07-13 13:57:48 | INFO     | [GLPI_Debug] Recursos de Playwright liberados
+2026-07-13 13:57:48 | INFO     | [GLPI_Debug] === FIN DE GLPI AUTOMATION ENGINE ===
+2026-07-13 14:25:44 | INFO     | [GLPI_Debug] === INICIO DE GLPI AUTOMATION ENGINE (V1.1) ===
+2026-07-13 14:25:44 | INFO     | [GLPI_Debug] Filtro solicitado - Cartera: ALFIN | Fecha: 2026-07-13
+2026-07-13 14:25:44 | INFO     | [GLPI_Debug] Iniciando instancia de Playwright (headless=False)
+2026-07-13 14:25:45 | INFO     | [GLPI_Debug] Navegador iniciado y página abierta correctamente
+2026-07-13 14:25:52 | INFO     | [GLPI_Debug] Filtro configurado: estado = 1
+2026-07-13 14:25:52 | INFO     | [GLPI_Debug] Filtro configurado: fecha_apertura = 2026-07-13
+2026-07-13 14:25:55 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: SEARCH DUPREE
+2026-07-13 14:25:55 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 14:25:55 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Enriquecimiento de search', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'YUPANQUI LOME GABRIELA RUBI', 'fecha_apertura': '2026-07-13 12:46:18', 'fecha_modificacion': '2026-07-13 12:46:26', 'fecha_vencimiento': '', 'cartera': 'Dupree'}
+2026-07-13 14:25:55 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Equivalencia DNI buscado a RUC10.xlsx' -> URL: /glpi/front/document.send.php?docid=10577&tickets_id=7514
+2026-07-13 14:25:56 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Search Dupree Regular (09.07.2026) (RUC10) (Resultado).xlsx' -> URL: /glpi/front/document.send.php?docid=10578&tickets_id=7514
+2026-07-13 14:25:56 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Search Dupree Regular (09.07.2026) (Resultado).xlsx' -> URL: /glpi/front/document.send.php?docid=10579&tickets_id=7514
+2026-07-13 14:25:56 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7514
+2026-07-13 14:25:56 | DEBUG    | [GLPI_Debug] Cartera detectada: None | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 14:25:56 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7514
+2026-07-13 14:25:56 | INFO     | [GLPI_Debug] Ticket 7514: No se registraron archivos adjuntos descargados.
+2026-07-13 14:25:57 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: SEARCH PESADA DUPREE
+2026-07-13 14:25:57 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 14:25:57 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Enriquecimiento de search', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'YUPANQUI LOME GABRIELA RUBI', 'fecha_apertura': '2026-07-13 12:45:26', 'fecha_modificacion': '2026-07-13 12:45:38', 'fecha_vencimiento': '', 'cartera': 'Dupree'}
+2026-07-13 14:25:57 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Equivalencia de RUC10 a DNI Buscado.xlsx' -> URL: /glpi/front/document.send.php?docid=10574&tickets_id=7513
+2026-07-13 14:25:57 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Search Dupree Pesada (08.07.2026) (RUC10) (Resultado).xlsx' -> URL: /glpi/front/document.send.php?docid=10575&tickets_id=7513
+2026-07-13 14:25:57 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Search Dupree Pesada (08.07.2026) (Resultado).xlsx' -> URL: /glpi/front/document.send.php?docid=10576&tickets_id=7513
+2026-07-13 14:25:57 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7513
+2026-07-13 14:25:57 | DEBUG    | [GLPI_Debug] Cartera detectada: None | Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 14:25:57 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7513
+2026-07-13 14:25:57 | INFO     | [GLPI_Debug] Ticket 7513: No se registraron archivos adjuntos descargados.
+2026-07-13 14:25:59 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: CALIFICAR MOVILES DE  ALFIN JULIO
+2026-07-13 14:25:59 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 14:25:59 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Base', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'TORRES SUAREZ GEAN CARLOS', 'fecha_apertura': '2026-07-13 12:00:00', 'fecha_modificacion': '2026-07-13 12:42:35', 'fecha_vencimiento': '', 'cartera': 'Alfin'}
+2026-07-13 14:25:59 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'NUMEROS BLOQUEADOS.xlsx' -> URL: /glpi/front/document.send.php?docid=10573&tickets_id=7511
+2026-07-13 14:25:59 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7511
+2026-07-13 14:25:59 | DEBUG    | [GLPI_Debug] Cartera detectada (Nivel 0): ALFIN | Motivo: Encontrado en campo personalizado 'Cartera' (Valor: 'Alfin')
+2026-07-13 14:26:00 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7511
+2026-07-13 14:26:01 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: CARGA DE PAGOS Y SALDOS DE DERRAMA
+2026-07-13 14:26:01 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 14:26:02 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Pagos', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'Luis Angel Huaman Romero', 'fecha_apertura': '2026-07-13 12:00:00', 'fecha_modificacion': '2026-07-13 09:34:05', 'fecha_vencimiento': '', 'cartera': 'Derrama Magisterial'}
+2026-07-13 14:26:02 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'PAGOS_ACT_AVALPERU_20260713.xlsx' -> URL: /glpi/front/document.send.php?docid=10551&tickets_id=7497
+2026-07-13 14:26:02 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'SALDOS_ACT_AVALPERU_20260713.xlsx' -> URL: /glpi/front/document.send.php?docid=10552&tickets_id=7497
+2026-07-13 14:26:02 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7497
+2026-07-13 14:26:02 | DEBUG    | [GLPI_Debug] Cartera detectada (Nivel 2): DERRAMA | Motivo: Encontrado en descripción (Valor: 'derrama')
+2026-07-13 14:26:02 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7497
+2026-07-13 14:26:02 | INFO     | [GLPI_Debug] Ticket 7497: No se registraron archivos adjuntos descargados.
+2026-07-13 14:26:02 | INFO     | [GLPI_Debug] Cerrando recursos del navegador
+2026-07-13 14:26:02 | INFO     | [GLPI_Debug] Recursos de Playwright liberados
+2026-07-13 14:26:02 | INFO     | [GLPI_Debug] === FIN DE GLPI AUTOMATION ENGINE ===
+2026-07-13 14:56:06 | INFO     | [GLPI_Debug] === INICIO DE GLPI AUTOMATION ENGINE (V1.1) ===
+2026-07-13 14:56:06 | INFO     | [GLPI_Debug] Filtro solicitado - Cartera: DUPREE | Fecha: 2026-07-13
+2026-07-13 14:56:06 | INFO     | [GLPI_Debug] Iniciando instancia de Playwright (headless=False)
+2026-07-13 14:56:07 | INFO     | [GLPI_Debug] Navegador iniciado y página abierta correctamente
+2026-07-13 14:56:14 | INFO     | [GLPI_Debug] Filtro configurado: estado = 1
+2026-07-13 14:56:14 | INFO     | [GLPI_Debug] Filtro configurado: fecha_apertura = 2026-07-13
+2026-07-13 14:56:17 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: SEARCH DUPREE
+2026-07-13 14:56:17 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 14:56:18 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Enriquecimiento de search', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'YUPANQUI LOME GABRIELA RUBI', 'fecha_apertura': '2026-07-13 12:46:18', 'fecha_modificacion': '2026-07-13 12:46:26', 'fecha_vencimiento': '', 'cartera': 'Dupree'}
+2026-07-13 14:56:18 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Equivalencia DNI buscado a RUC10.xlsx' -> URL: /glpi/front/document.send.php?docid=10577&tickets_id=7514
+2026-07-13 14:56:18 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Search Dupree Regular (09.07.2026) (RUC10) (Resultado).xlsx' -> URL: /glpi/front/document.send.php?docid=10578&tickets_id=7514
+2026-07-13 14:56:18 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Search Dupree Regular (09.07.2026) (Resultado).xlsx' -> URL: /glpi/front/document.send.php?docid=10579&tickets_id=7514
+2026-07-13 14:56:18 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7514
+2026-07-13 14:56:18 | DEBUG    | [GLPI_Debug] Cartera detectada (Nivel 0): DUPREE | Motivo: Encontrado en campo personalizado 'Cartera' (Valor: 'Dupree')
+2026-07-13 14:56:20 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7514
+2026-07-13 14:56:21 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: SEARCH PESADA DUPREE
+2026-07-13 14:56:21 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 14:56:21 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Enriquecimiento de search', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'YUPANQUI LOME GABRIELA RUBI', 'fecha_apertura': '2026-07-13 12:45:26', 'fecha_modificacion': '2026-07-13 12:45:38', 'fecha_vencimiento': '', 'cartera': 'Dupree'}
+2026-07-13 14:56:21 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Equivalencia de RUC10 a DNI Buscado.xlsx' -> URL: /glpi/front/document.send.php?docid=10574&tickets_id=7513
+2026-07-13 14:56:21 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Search Dupree Pesada (08.07.2026) (RUC10) (Resultado).xlsx' -> URL: /glpi/front/document.send.php?docid=10575&tickets_id=7513
+2026-07-13 14:56:21 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Search Dupree Pesada (08.07.2026) (Resultado).xlsx' -> URL: /glpi/front/document.send.php?docid=10576&tickets_id=7513
+2026-07-13 14:56:21 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7513
+2026-07-13 14:56:21 | DEBUG    | [GLPI_Debug] Cartera detectada (Nivel 0): DUPREE | Motivo: Encontrado en campo personalizado 'Cartera' (Valor: 'Dupree')
+2026-07-13 14:56:25 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7513
+2026-07-13 14:56:26 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: CARGA DE PAGOS Y SALDOS DE DERRAMA
+2026-07-13 14:56:26 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-13 14:56:27 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Pagos', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'Luis Angel Huaman Romero', 'fecha_apertura': '2026-07-13 12:00:00', 'fecha_modificacion': '2026-07-13 09:34:05', 'fecha_vencimiento': '', 'cartera': 'Derrama Magisterial'}
+2026-07-13 14:56:27 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'PAGOS_ACT_AVALPERU_20260713.xlsx' -> URL: /glpi/front/document.send.php?docid=10551&tickets_id=7497
+2026-07-13 14:56:27 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'SALDOS_ACT_AVALPERU_20260713.xlsx' -> URL: /glpi/front/document.send.php?docid=10552&tickets_id=7497
+2026-07-13 14:56:27 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7497
+2026-07-13 14:56:27 | DEBUG    | [GLPI_Debug] Cartera detectada (Nivel 2): DERRAMA | Motivo: Encontrado en descripción (Valor: 'derrama')
+2026-07-13 14:56:27 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7497
+2026-07-13 14:56:27 | INFO     | [GLPI_Debug] Ticket 7497: No se registraron archivos adjuntos descargados.
+2026-07-13 14:56:27 | INFO     | [GLPI_Debug] Cerrando recursos del navegador
+2026-07-13 14:56:27 | INFO     | [GLPI_Debug] Recursos de Playwright liberados
+2026-07-13 14:56:27 | INFO     | [GLPI_Debug] === FIN DE GLPI AUTOMATION ENGINE ===
+2026-07-14 08:54:34 | INFO     | [GLPI_Debug] === INICIO DE GLPI AUTOMATION ENGINE (V1.1) ===
+2026-07-14 08:54:34 | INFO     | [GLPI_Debug] Filtro solicitado - Cartera: MAF | Fecha: 2026-07-14
+2026-07-14 08:54:34 | INFO     | [GLPI_Debug] Iniciando instancia de Playwright (headless=False)
+2026-07-14 08:54:35 | INFO     | [GLPI_Debug] Navegador iniciado y página abierta correctamente
+2026-07-14 08:54:42 | INFO     | [GLPI_Debug] Filtro configurado: estado = 1
+2026-07-14 08:54:42 | INFO     | [GLPI_Debug] Filtro configurado: fecha_apertura = 2026-07-14
+2026-07-14 08:54:46 | DEBUG    | [GLPI_Debug] Título extraído desde scripts JS: Nuevos AVAL 13.07.2026 ciclo 18 de Julio
+2026-07-14 08:54:46 | DEBUG    | [GLPI_Debug] Descripción extraída del selector '.timeline-content'
+2026-07-14 08:54:47 | INFO     | [GLPI_Debug] Metadatos estructurados (Nivel 1) extraídos del ticket: {'estado': 'Nuevos', 'categoria': 'Carga de Base', 'tipo': 'Solicitud', 'prioridad': 'Media', 'entidad': '2', 'grupo': '', 'tecnico': '', 'solicitante': 'CAPISTRANO LLAULLIPOMA ARMANDO DAVID', 'fecha_apertura': '2026-07-14 08:44:06', 'fecha_modificacion': '2026-07-14 08:45:36', 'fecha_vencimiento': '', 'cartera': 'MAF'}
+2026-07-14 08:54:47 | DEBUG    | [GLPI_Debug] Adjunto encontrado: 'Nuevos AVAL 13.07.2026 ciclo 18 de julio.xlsx' -> URL: /glpi/front/document.send.php?docid=10626&tickets_id=7541
+2026-07-14 08:54:47 | DEBUG    | [GLPI_Debug] Iniciando detección de cartera para el ticket ID: 7541
+2026-07-14 08:54:47 | DEBUG    | [GLPI_Debug] Cartera detectada (Nivel 0): MAF | Motivo: Encontrado en campo personalizado 'Cartera' (Valor: 'MAF')
+2026-07-14 08:54:47 | INFO     | [GLPI_Debug] Consolidando y validando metadatos para el ticket ID: 7541
+2026-07-14 08:54:47 | INFO     | [GLPI_Debug] Cerrando recursos del navegador
+2026-07-14 08:54:48 | INFO     | [GLPI_Debug] Recursos de Playwright liberados
+2026-07-14 08:54:48 | INFO     | [GLPI_Debug] === FIN DE GLPI AUTOMATION ENGINE ===

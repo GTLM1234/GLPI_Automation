@@ -1,0 +1,714 @@
+2026-07-10 11:04:23 | INFO     | [GLPI_Tickets] Navegando al listado de tickets: http://192.168.100.71/glpi/front/ticket.php?is_deleted=0
+2026-07-10 11:04:25 | INFO     | [GLPI_Tickets] Enlaces de tickets encontrados en la tabla: 15
+2026-07-10 11:04:25 | INFO     | [GLPI_Tickets] Lista unificada de IDs de tickets: ['7464', '7463', '7461', '7460', '7456', '7454', '7452', '7404', '7372', '7366', '7362', '7240', '7234', '7175', '7167']
+2026-07-10 11:04:25 | INFO     | [GLPI_Tickets] Se iniciará el procesamiento secuencial de 15 ticket(s)
+2026-07-10 11:04:25 | INFO     | [GLPI_Tickets] [1/15] Iniciando extracción de ticket ID: 7464
+2026-07-10 11:04:25 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7464 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7464
+2026-07-10 11:04:28 | INFO     | [GLPI_Tickets] Detectados 1 enlace(s) de adjuntos en el ticket
+2026-07-10 11:04:28 | INFO     | [GLPI_Tickets] Ticket procesado exitosamente: TicketInfo(ticket_id='7464', titulo='Búsquedas guardadas', descripcion='', categoria='Carga de IVR', estado='Nuevos', tipo='Solicitud', entidad='2', grupo='', tecnico='', solicitante='GASTELU PONTE MATIAS FERNANDO', prioridad='Media', fecha_apertura='', fecha_modificacion='', fecha_vencimiento='', url_ticket='http://192.168.100.71/glpi/front/ticket.form.php?id=7464', adjuntos=[Attachment(nombre='ivrVERICANCE_load_09.07-2026.csv', url='/glpi/front/document.send.php?docid=10496&tickets_id=7464', extension='.csv', tamaño=227253, ruta_local='downloads\\2026\\07\\7464\\ivrVERICANCE_load_09.07-2026.csv')])
+2026-07-10 11:04:28 | INFO     | [GLPI_Tickets] [2/15] Iniciando extracción de ticket ID: 7463
+2026-07-10 11:04:28 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7463 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7463
+2026-07-10 11:04:30 | INFO     | [GLPI_Tickets] Detectados 1 enlace(s) de adjuntos en el ticket
+2026-07-10 11:04:32 | INFO     | [GLPI_Tickets] Ticket procesado exitosamente: TicketInfo(ticket_id='7463', titulo='Búsquedas guardadas', descripcion='', categoria='Carga de Pagos', estado='Nuevos', tipo='Solicitud', entidad='2', grupo='', tecnico='', solicitante='GASTELU PONTE MATIAS FERNANDO', prioridad='Media', fecha_apertura='', fecha_modificacion='', fecha_vencimiento='', url_ticket='http://192.168.100.71/glpi/front/ticket.form.php?id=7463', adjuntos=[Attachment(nombre='PAGOS AVAL AL 0907.xlsx', url='/glpi/front/document.send.php?docid=10495&tickets_id=7463', extension='.xlsx', tamaño=9912, ruta_local='downloads\\2026\\07\\7463\\PAGOS AVAL AL 0907.xlsx')])
+2026-07-10 11:04:32 | INFO     | [GLPI_Tickets] [3/15] Iniciando extracción de ticket ID: 7461
+2026-07-10 11:04:32 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7461 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7461
+2026-07-10 11:04:34 | INFO     | [GLPI_Tickets] Detectados 2 enlace(s) de adjuntos en el ticket
+2026-07-10 11:04:35 | INFO     | [GLPI_Tickets] Ticket procesado exitosamente: TicketInfo(ticket_id='7461', titulo='Búsquedas guardadas', descripcion='', categoria='Carga de Base', estado='Nuevos', tipo='Solicitud', entidad='2', grupo='', tecnico='', solicitante='GASTELU PONTE MATIAS FERNANDO', prioridad='Media', fecha_apertura='', fecha_modificacion='', fecha_vencimiento='', url_ticket='http://192.168.100.71/glpi/front/ticket.form.php?id=7461', adjuntos=[Attachment(nombre='CARTERA SEMANAL AVAL 09.07.26.xlsx', url='/glpi/front/document.send.php?docid=10490&tickets_id=7461', extension='.xlsx', tamaño=64430, ruta_local='downloads\\2026\\07\\7461\\CARTERA SEMANAL AVAL 09.07.26.xlsx'), Attachment(nombre='Pagos Aval 10.07.26.xlsx', url='/glpi/front/document.send.php?docid=10491&tickets_id=7461', extension='.xlsx', tamaño=28926, ruta_local='downloads\\2026\\07\\7461\\Pagos Aval 10.07.26.xlsx')])
+2026-07-10 11:04:35 | INFO     | [GLPI_Tickets] [4/15] Iniciando extracción de ticket ID: 7460
+2026-07-10 11:04:35 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7460 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7460
+2026-07-10 11:04:37 | INFO     | [GLPI_Tickets] Detectados 0 enlace(s) de adjuntos en el ticket
+2026-07-10 11:04:37 | INFO     | [GLPI_Tickets] Ticket procesado exitosamente: TicketInfo(ticket_id='7460', titulo='Búsquedas guardadas', descripcion='', categoria='Carga de Base', estado='Nuevos', tipo='Solicitud', entidad='2', grupo='', tecnico='', solicitante='GASTELU PONTE MATIAS FERNANDO', prioridad='Media', fecha_apertura='', fecha_modificacion='', fecha_vencimiento='', url_ticket='http://192.168.100.71/glpi/front/ticket.form.php?id=7460', adjuntos=[])
+2026-07-10 11:04:37 | INFO     | [GLPI_Tickets] [5/15] Iniciando extracción de ticket ID: 7456
+2026-07-10 11:04:37 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7456 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7456
+2026-07-10 11:04:39 | INFO     | [GLPI_Tickets] Detectados 2 enlace(s) de adjuntos en el ticket
+2026-07-10 11:04:40 | INFO     | [GLPI_Tickets] Ticket procesado exitosamente: TicketInfo(ticket_id='7456', titulo='Búsquedas guardadas', descripcion='', categoria='Carga de Pagos', estado='Nuevos', tipo='Solicitud', entidad='2', grupo='', tecnico='', solicitante='GASTELU PONTE MATIAS FERNANDO', prioridad='Media', fecha_apertura='', fecha_modificacion='', fecha_vencimiento='', url_ticket='http://192.168.100.71/glpi/front/ticket.form.php?id=7456', adjuntos=[Attachment(nombre='PAGOS_ACT_AVALPERU_202607010.xlsx', url='/glpi/front/document.send.php?docid=10485&tickets_id=7456', extension='.xlsx', tamaño=34708, ruta_local='downloads\\2026\\07\\7456\\PAGOS_ACT_AVALPERU_202607010.xlsx'), Attachment(nombre='SALDOS_ACT_AVALPERU_202607010.xlsx', url='/glpi/front/document.send.php?docid=10486&tickets_id=7456', extension='.xlsx', tamaño=712006, ruta_local='downloads\\2026\\07\\7456\\SALDOS_ACT_AVALPERU_202607010.xlsx')])
+2026-07-10 11:04:40 | INFO     | [GLPI_Tickets] [6/15] Iniciando extracción de ticket ID: 7454
+2026-07-10 11:04:40 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7454 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7454
+2026-07-10 11:04:42 | INFO     | [GLPI_Tickets] Detectados 1 enlace(s) de adjuntos en el ticket
+2026-07-10 11:04:43 | INFO     | [GLPI_Tickets] Ticket procesado exitosamente: TicketInfo(ticket_id='7454', titulo='Búsquedas guardadas', descripcion='', categoria='Carga de Pagos', estado='En curso (asignada)', tipo='Solicitud', entidad='2', grupo='', tecnico='', solicitante='GASTELU PONTE MATIAS FERNANDO', prioridad='Media', fecha_apertura='', fecha_modificacion='', fecha_vencimiento='', url_ticket='http://192.168.100.71/glpi/front/ticket.form.php?id=7454', adjuntos=[Attachment(nombre='ReportePagos_AVAL_20260710.xlsx', url='/glpi/front/document.send.php?docid=10483&tickets_id=7454', extension='.xlsx', tamaño=315237, ruta_local='downloads\\2026\\07\\7454\\ReportePagos_AVAL_20260710.xlsx')])
+2026-07-10 11:04:43 | INFO     | [GLPI_Tickets] [7/15] Iniciando extracción de ticket ID: 7452
+2026-07-10 11:04:43 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7452 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7452
+2026-07-10 11:51:31 | INFO     | [GLPI_Tickets] Navegando al listado de tickets: http://192.168.100.71/glpi/front/ticket.php?is_deleted=0&criteria[0][field]=15&criteria[0][searchtype]=contains&criteria[0][value]=2026-06-30
+2026-07-10 11:51:33 | INFO     | [GLPI_Tickets] Enlaces de tickets encontrados en la tabla: 15
+2026-07-10 11:51:33 | INFO     | [GLPI_Tickets] Lista unificada de IDs de tickets: ['7169', '7181', '7180', '7179', '7178', '7177', '7176', '7172', '7175', '7174', '7168', '7162', '7159', '7170', '7171']
+2026-07-10 11:51:33 | INFO     | [GLPI_Tickets] Se encontraron 15 ticket(s) para procesar.
+2026-07-10 11:51:33 | INFO     | [GLPI_Tickets] [1/15] Cargando e identificando ticket ID: 7169
+2026-07-10 11:51:33 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7169 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7169
+2026-07-10 11:51:35 | INFO     | [GLPI_Tickets] Detectados 1 enlace(s) de adjuntos en el ticket
+2026-07-10 11:51:35 | INFO     | [GLPI_Tickets] Ticket 7169 clasificado. Cartera detectada: UNKNOWN (Confianza: 0.00) | Razón: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-10 11:51:35 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7169: pertenece a la cartera 'UNKNOWN' (Búsqueda solicitó 'MAF').
+2026-07-10 11:51:35 | INFO     | [GLPI_Tickets] [2/15] Cargando e identificando ticket ID: 7181
+2026-07-10 11:51:35 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7181 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7181
+2026-07-10 11:51:38 | INFO     | [GLPI_Tickets] Detectados 2 enlace(s) de adjuntos en el ticket
+2026-07-10 11:51:38 | INFO     | [GLPI_Tickets] Ticket 7181 clasificado. Cartera detectada: UNKNOWN (Confianza: 0.00) | Razón: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-10 11:51:38 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7181: pertenece a la cartera 'UNKNOWN' (Búsqueda solicitó 'MAF').
+2026-07-10 11:51:38 | INFO     | [GLPI_Tickets] [3/15] Cargando e identificando ticket ID: 7180
+2026-07-10 11:51:38 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7180 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7180
+2026-07-10 11:51:40 | INFO     | [GLPI_Tickets] Detectados 2 enlace(s) de adjuntos en el ticket
+2026-07-10 11:51:40 | INFO     | [GLPI_Tickets] Ticket 7180 clasificado. Cartera detectada: UNKNOWN (Confianza: 0.00) | Razón: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-10 11:51:40 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7180: pertenece a la cartera 'UNKNOWN' (Búsqueda solicitó 'MAF').
+2026-07-10 11:51:40 | INFO     | [GLPI_Tickets] [4/15] Cargando e identificando ticket ID: 7179
+2026-07-10 11:51:40 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7179 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7179
+2026-07-10 11:51:43 | INFO     | [GLPI_Tickets] Detectados 3 enlace(s) de adjuntos en el ticket
+2026-07-10 11:51:43 | INFO     | [GLPI_Tickets] Ticket 7179 clasificado. Cartera detectada: UNKNOWN (Confianza: 0.00) | Razón: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-10 11:51:43 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7179: pertenece a la cartera 'UNKNOWN' (Búsqueda solicitó 'MAF').
+2026-07-10 11:51:43 | INFO     | [GLPI_Tickets] [5/15] Cargando e identificando ticket ID: 7178
+2026-07-10 11:51:43 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7178 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7178
+2026-07-10 11:51:46 | INFO     | [GLPI_Tickets] Detectados 1 enlace(s) de adjuntos en el ticket
+2026-07-10 11:51:46 | INFO     | [GLPI_Tickets] Ticket 7178 clasificado. Cartera detectada: UNKNOWN (Confianza: 0.00) | Razón: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-10 11:51:46 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7178: pertenece a la cartera 'UNKNOWN' (Búsqueda solicitó 'MAF').
+2026-07-10 11:51:46 | INFO     | [GLPI_Tickets] [6/15] Cargando e identificando ticket ID: 7177
+2026-07-10 11:51:46 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7177 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7177
+2026-07-10 11:51:48 | INFO     | [GLPI_Tickets] Detectados 2 enlace(s) de adjuntos en el ticket
+2026-07-10 11:51:48 | INFO     | [GLPI_Tickets] Ticket 7177 clasificado. Cartera detectada: UNKNOWN (Confianza: 0.00) | Razón: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-10 11:51:48 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7177: pertenece a la cartera 'UNKNOWN' (Búsqueda solicitó 'MAF').
+2026-07-10 11:51:48 | INFO     | [GLPI_Tickets] [7/15] Cargando e identificando ticket ID: 7176
+2026-07-10 11:51:48 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7176 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7176
+2026-07-10 11:51:50 | INFO     | [GLPI_Tickets] Detectados 2 enlace(s) de adjuntos en el ticket
+2026-07-10 11:51:50 | INFO     | [GLPI_Tickets] Ticket 7176 clasificado. Cartera detectada: UNKNOWN (Confianza: 0.00) | Razón: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-10 11:51:50 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7176: pertenece a la cartera 'UNKNOWN' (Búsqueda solicitó 'MAF').
+2026-07-10 11:51:50 | INFO     | [GLPI_Tickets] [8/15] Cargando e identificando ticket ID: 7172
+2026-07-10 11:51:50 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7172 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7172
+2026-07-10 11:51:53 | INFO     | [GLPI_Tickets] Detectados 1 enlace(s) de adjuntos en el ticket
+2026-07-10 11:51:53 | INFO     | [GLPI_Tickets] Ticket 7172 clasificado. Cartera detectada: UNKNOWN (Confianza: 0.00) | Razón: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-10 11:51:53 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7172: pertenece a la cartera 'UNKNOWN' (Búsqueda solicitó 'MAF').
+2026-07-10 11:51:53 | INFO     | [GLPI_Tickets] [9/15] Cargando e identificando ticket ID: 7175
+2026-07-10 11:51:53 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7175 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7175
+2026-07-10 11:51:55 | INFO     | [GLPI_Tickets] Detectados 3 enlace(s) de adjuntos en el ticket
+2026-07-10 11:51:55 | INFO     | [GLPI_Tickets] Ticket 7175 clasificado. Cartera detectada: MAF (Confianza: 0.85) | Razón: Encontrado en descripción (Valor: 'maf')
+2026-07-10 11:51:59 | INFO     | [GLPI_Tickets] Ticket procesado exitosamente: TicketInfo(ticket_id='7175', titulo='Ticket sin título', descripcion='Creado:  Hace 10 días por  CAMPOS MEJIA MARCO ANTONIO\nREVISIÓN REPORTE 640 MAF - DIFERENCIAS DE OP VS OTROS REPORTES\n\nEstimados,\n\n\xa0\n\nHemos identificado que el reporte 640 de MAF tiene diferencias con la información que comparte el cliente:\n\n\xa0\n\nEn el comparativo de Reportes se tiene que el 439 está alineado con la información que comparte MAF, sin embargo, el 640 que se usa para enviar el Proyectado -10 a 30 tiene diferencia en cantidad de Operaciones.\n\n\xa0\n\n\xa0\n\n\t\n\nREPORTE 439\n\n\t\n\nREPORTE 640\n\n\t\n\nREPORTE 1071 (Prev + T1)\n\n\t\n\nMAF\n\n\n\n\nMAF_PRC CICLO 04 DE JUNIO 2026\n\n\t\n\n1664\n\n\t\n\n1662\n\n\t\n\n1666\n\n\t\n\n1664\n\n\n\n\nMAF_PRC CICLO 11 DE JUNIO 2026\n\n\t\n\n300\n\n\t\n\n300\n\n\t\n\n300\n\n\t\n\n300\n\n\n\n\nMAF_PRC CICLO 18 DE JUNIO 2026\n\n\t\n\n519\n\n\t\n\n517\n\n\t\n\n517\n\n\t\n\n519\n\n\n\n\nMAF_PRC CICLO 25 DE JUNIO 2026\n\n\t\n\n536\n\n\t\n\n534\n\n\t\n\n534\n\n\t\n\n536\n\n\n\n\n\xa0\n\n\t\n\n3019\n\n\t\n\n3013\n\n\t\n\n3017\n\n\t\n\n3019\n\n\xa0\n\nAdjunto la descarga de los reportes para su revisión.\n\n...', categoria='Carga de Base', estado='Nuevos', tipo='Incidente', entidad='2', grupo='', tecnico='', solicitante='GASTELU PONTE MATIAS FERNANDO', prioridad='Media', fecha_apertura='', fecha_modificacion='', fecha_vencimiento='', url_ticket='http://192.168.100.71/glpi/front/ticket.form.php?id=7175', adjuntos=[Attachment(nombre='REPORTE 1071 T1.xlsx', url='/glpi/front/document.send.php?docid=9980&tickets_id=7175', extension='.xlsx', tamaño=2973861, ruta_local='downloads\\2026\\06\\7175\\REPORTE 1071 T1.xlsx'), Attachment(nombre='REPORTE 1071 PREV.xlsx', url='/glpi/front/document.send.php?docid=9981&tickets_id=7175', extension='.xlsx', tamaño=1132219, ruta_local='downloads\\2026\\06\\7175\\REPORTE 1071 PREV.xlsx'), Attachment(nombre='REPORTE 640 (Prev + T1).xlsx', url='/glpi/front/document.send.php?docid=9982&tickets_id=7175', extension='.xlsx', tamaño=1616266, ruta_local='downloads\\2026\\06\\7175\\REPORTE 640 (Prev + T1).xlsx')])
+2026-07-10 11:51:59 | INFO     | [GLPI_Tickets] [10/15] Cargando e identificando ticket ID: 7174
+2026-07-10 11:51:59 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7174 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7174
+2026-07-10 11:52:01 | INFO     | [GLPI_Tickets] Detectados 2 enlace(s) de adjuntos en el ticket
+2026-07-10 11:52:01 | INFO     | [GLPI_Tickets] Ticket 7174 clasificado. Cartera detectada: UNKNOWN (Confianza: 0.00) | Razón: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-10 11:52:01 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7174: pertenece a la cartera 'UNKNOWN' (Búsqueda solicitó 'MAF').
+2026-07-10 11:52:01 | INFO     | [GLPI_Tickets] [11/15] Cargando e identificando ticket ID: 7168
+2026-07-10 11:52:01 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7168 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7168
+2026-07-10 11:52:04 | INFO     | [GLPI_Tickets] Detectados 0 enlace(s) de adjuntos en el ticket
+2026-07-10 11:52:04 | INFO     | [GLPI_Tickets] Ticket 7168 clasificado. Cartera detectada: UNKNOWN (Confianza: 0.00) | Razón: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-10 11:52:04 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7168: pertenece a la cartera 'UNKNOWN' (Búsqueda solicitó 'MAF').
+2026-07-10 11:52:04 | INFO     | [GLPI_Tickets] [12/15] Cargando e identificando ticket ID: 7162
+2026-07-10 11:52:04 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7162 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7162
+2026-07-10 11:52:06 | INFO     | [GLPI_Tickets] Detectados 2 enlace(s) de adjuntos en el ticket
+2026-07-10 11:52:06 | INFO     | [GLPI_Tickets] Ticket 7162 clasificado. Cartera detectada: UNKNOWN (Confianza: 0.00) | Razón: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-10 11:52:06 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7162: pertenece a la cartera 'UNKNOWN' (Búsqueda solicitó 'MAF').
+2026-07-10 11:52:06 | INFO     | [GLPI_Tickets] [13/15] Cargando e identificando ticket ID: 7159
+2026-07-10 11:52:06 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7159 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7159
+2026-07-10 11:52:09 | INFO     | [GLPI_Tickets] Detectados 2 enlace(s) de adjuntos en el ticket
+2026-07-10 11:52:09 | INFO     | [GLPI_Tickets] Ticket 7159 clasificado. Cartera detectada: UNKNOWN (Confianza: 0.00) | Razón: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-10 11:52:09 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7159: pertenece a la cartera 'UNKNOWN' (Búsqueda solicitó 'MAF').
+2026-07-10 11:52:09 | INFO     | [GLPI_Tickets] [14/15] Cargando e identificando ticket ID: 7170
+2026-07-10 11:52:09 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7170 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7170
+2026-07-10 11:52:12 | INFO     | [GLPI_Tickets] Detectados 3 enlace(s) de adjuntos en el ticket
+2026-07-10 11:52:12 | INFO     | [GLPI_Tickets] Ticket 7170 clasificado. Cartera detectada: UNKNOWN (Confianza: 0.00) | Razón: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-10 11:52:12 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7170: pertenece a la cartera 'UNKNOWN' (Búsqueda solicitó 'MAF').
+2026-07-10 11:52:12 | INFO     | [GLPI_Tickets] [15/15] Cargando e identificando ticket ID: 7171
+2026-07-10 11:52:12 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7171 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7171
+2026-07-10 11:52:14 | INFO     | [GLPI_Tickets] Detectados 2 enlace(s) de adjuntos en el ticket
+2026-07-10 11:52:14 | INFO     | [GLPI_Tickets] Ticket 7171 clasificado. Cartera detectada: UNKNOWN (Confianza: 0.00) | Razón: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-10 11:52:14 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7171: pertenece a la cartera 'UNKNOWN' (Búsqueda solicitó 'MAF').
+2026-07-10 11:52:15 | INFO     | [GLPI_Tickets] 
+========== RESUMEN ==========
+Tickets encontrados: 15
+Tickets procesados: 1
+Descargas exitosas: 3
+Errores:            0
+Tiempo total:       52.03 segundos
+Tamaño descargado:  5588.23 KB
+=============================
+
+2026-07-10 12:34:24 | INFO     | [GLPI_Tickets] Navegando al listado de tickets: http://192.168.100.71/glpi/front/ticket.php?is_deleted=0&criteria[0][field]=12&criteria[0][searchtype]=equals&criteria[0][value]=1&criteria[1][link]=AND&criteria[1][field]=15&criteria[1][searchtype]=contains&criteria[1][value]=2026-07-10
+2026-07-10 12:34:26 | INFO     | [GLPI_Tickets] Enlaces de tickets encontrados en la tabla: 3
+2026-07-10 12:34:26 | INFO     | [GLPI_Tickets] Lista unificada de IDs de tickets: ['7463', '7461', '7460']
+2026-07-10 12:34:26 | INFO     | [GLPI_Tickets] Se encontraron 3 ticket(s) Nuevos para procesar.
+2026-07-10 12:34:26 | INFO     | [GLPI_Tickets] [1/3] Cargando e identificando ticket ID: 7463
+2026-07-10 12:34:26 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7463 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7463
+2026-07-10 12:34:28 | INFO     | [GLPI_Tickets] Detectados 1 enlace(s) de adjuntos en el ticket
+2026-07-10 12:34:28 | INFO     | [GLPI_Tickets] Ticket 7463 clasificado. Cartera detectada: ESTILOS (Confianza: 0.85) | Razón: Encontrado en descripción (Valor: 'estilos')
+2026-07-10 12:34:29 | INFO     | [GLPI_Tickets] Ticket procesado exitosamente: TicketInfo(ticket_id='7463', titulo='Ticket sin título', descripcion='Creado:  hace 1 horas por  QUIROZ CABRERA RUBITH ELIZABETH\nCarga pagos Estilos al 09072026\n\nCarga pagos Estilos al \xa009072026', categoria='Carga de Pagos', estado='Nuevos', tipo='Solicitud', entidad='2', grupo='', tecnico='', solicitante='GASTELU PONTE MATIAS FERNANDO', prioridad='Media', fecha_apertura='', fecha_modificacion='', fecha_vencimiento='', url_ticket='http://192.168.100.71/glpi/front/ticket.form.php?id=7463', adjuntos=[Attachment(nombre='PAGOS AVAL AL 0907.xlsx', url='/glpi/front/document.send.php?docid=10495&tickets_id=7463', extension='.xlsx', tamaño=9912, ruta_local='downloads\\2026\\07\\7463\\PAGOS AVAL AL 0907.xlsx')])
+2026-07-10 12:34:29 | INFO     | [GLPI_Tickets] [2/3] Cargando e identificando ticket ID: 7461
+2026-07-10 12:34:29 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7461 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7461
+2026-07-10 12:34:32 | INFO     | [GLPI_Tickets] Detectados 2 enlace(s) de adjuntos en el ticket
+2026-07-10 12:34:32 | INFO     | [GLPI_Tickets] Ticket 7461 clasificado. Cartera detectada: AVAL (Confianza: 0.75) | Razón: Encontrado en nombre de archivos adjuntos (Valor: 'aval')
+2026-07-10 12:34:32 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7461: pertenece a la cartera 'AVAL' (Búsqueda solicitó 'ESTILOS'). Descarga omitida.
+2026-07-10 12:34:32 | INFO     | [GLPI_Tickets] [3/3] Cargando e identificando ticket ID: 7460
+2026-07-10 12:34:32 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7460 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7460
+2026-07-10 12:34:34 | INFO     | [GLPI_Tickets] Detectados 0 enlace(s) de adjuntos en el ticket
+2026-07-10 12:34:34 | INFO     | [GLPI_Tickets] Ticket 7460 clasificado. Cartera detectada: CLARO (Confianza: 0.85) | Razón: Encontrado en descripción (Valor: 'claro')
+2026-07-10 12:34:34 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7460: pertenece a la cartera 'CLARO' (Búsqueda solicitó 'ESTILOS'). Descarga omitida.
+2026-07-10 12:34:34 | INFO     | [GLPI_Tickets] 
+========== RESUMEN ==========
+Tickets encontrados: 3
+Tickets procesados: 1
+Descargas exitosas: 1
+Errores:            0
+Tiempo total:       18.49 segundos
+Tamaño descargado:  9.68 KB
+=============================
+
+2026-07-10 12:38:39 | INFO     | [GLPI_Tickets] Navegando al listado de tickets: http://192.168.100.71/glpi/front/ticket.php?is_deleted=0&criteria[0][field]=12&criteria[0][searchtype]=equals&criteria[0][value]=1&criteria[1][link]=AND&criteria[1][field]=15&criteria[1][searchtype]=contains&criteria[1][value]=2026-06-30
+2026-07-10 12:38:41 | INFO     | [GLPI_Tickets] Enlaces de tickets encontrados en la tabla: 1
+2026-07-10 12:38:41 | INFO     | [GLPI_Tickets] Lista unificada de IDs de tickets: ['7175']
+2026-07-10 12:38:41 | INFO     | [GLPI_Tickets] Se encontraron 1 ticket(s) Nuevos para procesar.
+2026-07-10 12:38:41 | INFO     | [GLPI_Tickets] [1/1] Cargando e identificando ticket ID: 7175
+2026-07-10 12:38:41 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7175 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7175
+2026-07-10 12:38:43 | INFO     | [GLPI_Tickets] Detectados 3 enlace(s) de adjuntos en el ticket
+2026-07-10 12:38:43 | INFO     | [GLPI_Tickets] Ticket 7175 clasificado. Cartera detectada: MAF (Confianza: 0.85) | Razón: Encontrado en descripción (Valor: 'maf')
+2026-07-10 12:38:45 | INFO     | [GLPI_Tickets] Ticket procesado exitosamente: TicketInfo(ticket_id='7175', titulo='Ticket sin título', descripcion='Creado:  Hace 10 días por  CAMPOS MEJIA MARCO ANTONIO\nREVISIÓN REPORTE 640 MAF - DIFERENCIAS DE OP VS OTROS REPORTES\n\nEstimados,\n\n\xa0\n\nHemos identificado que el reporte 640 de MAF tiene diferencias con la información que comparte el cliente:\n\n\xa0\n\nEn el comparativo de Reportes se tiene que el 439 está alineado con la información que comparte MAF, sin embargo, el 640 que se usa para enviar el Proyectado -10 a 30 tiene diferencia en cantidad de Operaciones.\n\n\xa0\n\n\xa0\n\n\t\n\nREPORTE 439\n\n\t\n\nREPORTE 640\n\n\t\n\nREPORTE 1071 (Prev + T1)\n\n\t\n\nMAF\n\n\n\n\nMAF_PRC CICLO 04 DE JUNIO 2026\n\n\t\n\n1664\n\n\t\n\n1662\n\n\t\n\n1666\n\n\t\n\n1664\n\n\n\n\nMAF_PRC CICLO 11 DE JUNIO 2026\n\n\t\n\n300\n\n\t\n\n300\n\n\t\n\n300\n\n\t\n\n300\n\n\n\n\nMAF_PRC CICLO 18 DE JUNIO 2026\n\n\t\n\n519\n\n\t\n\n517\n\n\t\n\n517\n\n\t\n\n519\n\n\n\n\nMAF_PRC CICLO 25 DE JUNIO 2026\n\n\t\n\n536\n\n\t\n\n534\n\n\t\n\n534\n\n\t\n\n536\n\n\n\n\n\xa0\n\n\t\n\n3019\n\n\t\n\n3013\n\n\t\n\n3017\n\n\t\n\n3019\n\n\xa0\n\nAdjunto la descarga de los reportes para su revisión.\n\n...', categoria='Carga de Base', estado='Nuevos', tipo='Incidente', entidad='2', grupo='', tecnico='', solicitante='GASTELU PONTE MATIAS FERNANDO', prioridad='Media', fecha_apertura='', fecha_modificacion='', fecha_vencimiento='', url_ticket='http://192.168.100.71/glpi/front/ticket.form.php?id=7175', adjuntos=[Attachment(nombre='REPORTE 1071 T1.xlsx', url='/glpi/front/document.send.php?docid=9980&tickets_id=7175', extension='.xlsx', tamaño=2973861, ruta_local='downloads\\2026\\06\\7175\\REPORTE 1071 T1.xlsx'), Attachment(nombre='REPORTE 1071 PREV.xlsx', url='/glpi/front/document.send.php?docid=9981&tickets_id=7175', extension='.xlsx', tamaño=1132219, ruta_local='downloads\\2026\\06\\7175\\REPORTE 1071 PREV.xlsx'), Attachment(nombre='REPORTE 640 (Prev + T1).xlsx', url='/glpi/front/document.send.php?docid=9982&tickets_id=7175', extension='.xlsx', tamaño=1616266, ruta_local='downloads\\2026\\06\\7175\\REPORTE 640 (Prev + T1).xlsx')])
+2026-07-10 12:38:46 | INFO     | [GLPI_Tickets] 
+========== RESUMEN ==========
+Tickets encontrados: 1
+Tickets procesados: 1
+Descargas exitosas: 3
+Errores:            0
+Tiempo total:       13.88 segundos
+Tamaño descargado:  5588.23 KB
+=============================
+
+2026-07-13 11:37:39 | INFO     | [GLPI_Tickets] Navegando al listado de tickets: http://192.168.100.71/glpi/front/ticket.php?is_deleted=0&criteria[0][field]=12&criteria[0][searchtype]=equals&criteria[0][value]=1&criteria[1][link]=AND&criteria[1][field]=15&criteria[1][searchtype]=contains&criteria[1][value]=2026-07-13
+2026-07-13 11:37:41 | INFO     | [GLPI_Tickets] Enlaces de tickets encontrados en la tabla: 6
+2026-07-13 11:37:41 | INFO     | [GLPI_Tickets] Lista unificada de IDs de tickets: ['7506', '7505', '7504', '7503', '7497', '7495']
+2026-07-13 11:37:41 | INFO     | [GLPI_Tickets] Se encontraron 6 ticket(s) Nuevos para procesar.
+2026-07-13 11:37:41 | INFO     | [GLPI_Tickets] [1/6] Cargando e identificando ticket ID: 7506
+2026-07-13 11:37:41 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7506 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7506
+2026-07-13 11:37:43 | INFO     | [GLPI_Tickets] Detectados 2 enlace(s) de adjuntos en el ticket
+2026-07-13 11:37:43 | INFO     | [GLPI_Tickets] Ticket 7506 clasificado. Cartera detectada: UNKNOWN (Confianza: 0.00) | Razón: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 11:37:43 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7506: pertenece a la cartera 'UNKNOWN' (Búsqueda solicitó 'MAF'). Descarga omitida.
+2026-07-13 11:37:43 | INFO     | [GLPI_Tickets] [2/6] Cargando e identificando ticket ID: 7505
+2026-07-13 11:37:43 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7505 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7505
+2026-07-13 11:37:45 | INFO     | [GLPI_Tickets] Detectados 1 enlace(s) de adjuntos en el ticket
+2026-07-13 11:37:45 | INFO     | [GLPI_Tickets] Ticket 7505 clasificado. Cartera detectada: AVAL (Confianza: 0.85) | Razón: Encontrado en descripción (Valor: 'aval')
+2026-07-13 11:37:45 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7505: pertenece a la cartera 'AVAL' (Búsqueda solicitó 'MAF'). Descarga omitida.
+2026-07-13 11:37:45 | INFO     | [GLPI_Tickets] [3/6] Cargando e identificando ticket ID: 7504
+2026-07-13 11:37:45 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7504 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7504
+2026-07-13 11:37:48 | INFO     | [GLPI_Tickets] Detectados 1 enlace(s) de adjuntos en el ticket
+2026-07-13 11:37:48 | INFO     | [GLPI_Tickets] Ticket 7504 clasificado. Cartera detectada: AVAL (Confianza: 0.85) | Razón: Encontrado en descripción (Valor: 'aval')
+2026-07-13 11:37:48 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7504: pertenece a la cartera 'AVAL' (Búsqueda solicitó 'MAF'). Descarga omitida.
+2026-07-13 11:37:48 | INFO     | [GLPI_Tickets] [4/6] Cargando e identificando ticket ID: 7503
+2026-07-13 11:37:48 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7503 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7503
+2026-07-13 11:37:50 | INFO     | [GLPI_Tickets] Detectados 1 enlace(s) de adjuntos en el ticket
+2026-07-13 11:37:50 | INFO     | [GLPI_Tickets] Ticket 7503 clasificado. Cartera detectada: AVAL (Confianza: 0.85) | Razón: Encontrado en descripción (Valor: 'aval')
+2026-07-13 11:37:50 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7503: pertenece a la cartera 'AVAL' (Búsqueda solicitó 'MAF'). Descarga omitida.
+2026-07-13 11:37:50 | INFO     | [GLPI_Tickets] [5/6] Cargando e identificando ticket ID: 7497
+2026-07-13 11:37:50 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7497 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7497
+2026-07-13 11:37:52 | INFO     | [GLPI_Tickets] Detectados 2 enlace(s) de adjuntos en el ticket
+2026-07-13 11:37:52 | INFO     | [GLPI_Tickets] Ticket 7497 clasificado. Cartera detectada: DERRAMA (Confianza: 0.85) | Razón: Encontrado en descripción (Valor: 'derrama')
+2026-07-13 11:37:52 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7497: pertenece a la cartera 'DERRAMA' (Búsqueda solicitó 'MAF'). Descarga omitida.
+2026-07-13 11:37:52 | INFO     | [GLPI_Tickets] [6/6] Cargando e identificando ticket ID: 7495
+2026-07-13 11:37:52 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7495 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7495
+2026-07-13 11:37:55 | INFO     | [GLPI_Tickets] Detectados 1 enlace(s) de adjuntos en el ticket
+2026-07-13 11:37:55 | INFO     | [GLPI_Tickets] Ticket 7495 clasificado. Cartera detectada: AVAL (Confianza: 0.85) | Razón: Encontrado en descripción (Valor: 'aval')
+2026-07-13 11:37:55 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7495: pertenece a la cartera 'AVAL' (Búsqueda solicitó 'MAF'). Descarga omitida.
+2026-07-13 11:37:55 | INFO     | [GLPI_Tickets] 
+========== RESUMEN ==========
+Tickets encontrados: 6
+Tickets procesados: 0
+Descargas exitosas: 0
+Errores:            0
+Tiempo total:       24.36 segundos
+Tamaño descargado:  0.00 KB
+=============================
+
+2026-07-13 12:01:09 | INFO     | [GLPI_Tickets] Navegando al listado de tickets: http://192.168.100.71/glpi/front/ticket.php?is_deleted=0&criteria[0][field]=12&criteria[0][searchtype]=equals&criteria[0][value]=1&criteria[1][link]=AND&criteria[1][field]=15&criteria[1][searchtype]=contains&criteria[1][value]=2026-07-13
+2026-07-13 12:01:11 | INFO     | [GLPI_Tickets] Enlaces de tickets encontrados en la tabla: 5
+2026-07-13 12:01:11 | INFO     | [GLPI_Tickets] Lista unificada de IDs de tickets: ['7505', '7504', '7503', '7497', '7495']
+2026-07-13 12:01:11 | INFO     | [GLPI_Tickets] Se encontraron 5 ticket(s) Nuevos para procesar.
+2026-07-13 12:01:11 | INFO     | [GLPI_Tickets] [1/5] Cargando e identificando ticket ID: 7505
+2026-07-13 12:01:11 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7505 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7505
+2026-07-13 12:01:15 | INFO     | [GLPI_Tickets] Detectados 1 enlace(s) de adjuntos en el ticket
+2026-07-13 12:01:15 | INFO     | [GLPI_Tickets] Ticket 7505 clasificado. Cartera detectada: AVAL (Confianza: 0.85) | Razón: Encontrado en descripción (Valor: 'aval')
+2026-07-13 12:01:15 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7505: pertenece a la cartera 'AVAL' (Búsqueda solicitó 'MAF'). Descarga omitida.
+2026-07-13 12:01:15 | INFO     | [GLPI_Tickets] [2/5] Cargando e identificando ticket ID: 7504
+2026-07-13 12:01:15 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7504 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7504
+2026-07-13 12:01:17 | INFO     | [GLPI_Tickets] Detectados 1 enlace(s) de adjuntos en el ticket
+2026-07-13 12:01:17 | INFO     | [GLPI_Tickets] Ticket 7504 clasificado. Cartera detectada: AVAL (Confianza: 0.85) | Razón: Encontrado en descripción (Valor: 'aval')
+2026-07-13 12:01:17 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7504: pertenece a la cartera 'AVAL' (Búsqueda solicitó 'MAF'). Descarga omitida.
+2026-07-13 12:01:17 | INFO     | [GLPI_Tickets] [3/5] Cargando e identificando ticket ID: 7503
+2026-07-13 12:01:17 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7503 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7503
+2026-07-13 12:01:20 | INFO     | [GLPI_Tickets] Detectados 1 enlace(s) de adjuntos en el ticket
+2026-07-13 12:01:20 | INFO     | [GLPI_Tickets] Ticket 7503 clasificado. Cartera detectada: AVAL (Confianza: 0.85) | Razón: Encontrado en descripción (Valor: 'aval')
+2026-07-13 12:01:20 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7503: pertenece a la cartera 'AVAL' (Búsqueda solicitó 'MAF'). Descarga omitida.
+2026-07-13 12:01:20 | INFO     | [GLPI_Tickets] [4/5] Cargando e identificando ticket ID: 7497
+2026-07-13 12:01:20 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7497 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7497
+2026-07-13 12:01:22 | INFO     | [GLPI_Tickets] Detectados 2 enlace(s) de adjuntos en el ticket
+2026-07-13 12:01:22 | INFO     | [GLPI_Tickets] Ticket 7497 clasificado. Cartera detectada: DERRAMA (Confianza: 0.85) | Razón: Encontrado en descripción (Valor: 'derrama')
+2026-07-13 12:01:22 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7497: pertenece a la cartera 'DERRAMA' (Búsqueda solicitó 'MAF'). Descarga omitida.
+2026-07-13 12:01:22 | INFO     | [GLPI_Tickets] [5/5] Cargando e identificando ticket ID: 7495
+2026-07-13 12:01:22 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7495 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7495
+2026-07-13 12:01:25 | INFO     | [GLPI_Tickets] Detectados 1 enlace(s) de adjuntos en el ticket
+2026-07-13 12:01:25 | INFO     | [GLPI_Tickets] Ticket 7495 clasificado. Cartera detectada: AVAL (Confianza: 0.85) | Razón: Encontrado en descripción (Valor: 'aval')
+2026-07-13 12:01:25 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7495: pertenece a la cartera 'AVAL' (Búsqueda solicitó 'MAF'). Descarga omitida.
+2026-07-13 12:01:25 | INFO     | [GLPI_Tickets] 
+========== RESUMEN ==========
+Tickets encontrados: 5
+Tickets procesados: 0
+Descargas exitosas: 0
+Errores:            0
+Tiempo total:       25.35 segundos
+Tamaño descargado:  0.00 KB
+=============================
+
+2026-07-13 12:37:19 | INFO     | [GLPI_Tickets] Navegando al listado de tickets: http://192.168.100.71/glpi/front/ticket.php?is_deleted=0&criteria[0][field]=12&criteria[0][searchtype]=equals&criteria[0][value]=1&criteria[1][link]=AND&criteria[1][field]=15&criteria[1][searchtype]=contains&criteria[1][value]=2026-07-13
+2026-07-13 12:37:21 | INFO     | [GLPI_Tickets] Enlaces de tickets encontrados en la tabla: 6
+2026-07-13 12:37:21 | INFO     | [GLPI_Tickets] Lista unificada de IDs de tickets: ['7508', '7505', '7504', '7503', '7497', '7495']
+2026-07-13 12:37:21 | INFO     | [GLPI_Tickets] Se encontraron 6 ticket(s) Nuevos para procesar.
+2026-07-13 12:37:21 | INFO     | [GLPI_Tickets] [1/6] Cargando e identificando ticket ID: 7508
+2026-07-13 12:37:21 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7508 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7508
+2026-07-13 12:37:23 | INFO     | [GLPI_Tickets] Detectados 1 enlace(s) de adjuntos en el ticket
+2026-07-13 12:37:23 | INFO     | [GLPI_Tickets] Ticket 7508 clasificado. Cartera detectada: UNKNOWN (Confianza: 0.00) | Razón: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 12:37:23 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7508: pertenece a la cartera 'UNKNOWN' (Búsqueda solicitó 'MAF'). Descarga omitida.
+2026-07-13 12:37:23 | INFO     | [GLPI_Tickets] [2/6] Cargando e identificando ticket ID: 7505
+2026-07-13 12:37:23 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7505 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7505
+2026-07-13 12:37:25 | INFO     | [GLPI_Tickets] Detectados 1 enlace(s) de adjuntos en el ticket
+2026-07-13 12:37:25 | INFO     | [GLPI_Tickets] Ticket 7505 clasificado. Cartera detectada: AVAL (Confianza: 0.85) | Razón: Encontrado en descripción (Valor: 'aval')
+2026-07-13 12:37:25 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7505: pertenece a la cartera 'AVAL' (Búsqueda solicitó 'MAF'). Descarga omitida.
+2026-07-13 12:37:25 | INFO     | [GLPI_Tickets] [3/6] Cargando e identificando ticket ID: 7504
+2026-07-13 12:37:25 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7504 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7504
+2026-07-13 12:37:28 | INFO     | [GLPI_Tickets] Detectados 1 enlace(s) de adjuntos en el ticket
+2026-07-13 12:37:28 | INFO     | [GLPI_Tickets] Ticket 7504 clasificado. Cartera detectada: AVAL (Confianza: 0.85) | Razón: Encontrado en descripción (Valor: 'aval')
+2026-07-13 12:37:28 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7504: pertenece a la cartera 'AVAL' (Búsqueda solicitó 'MAF'). Descarga omitida.
+2026-07-13 12:37:28 | INFO     | [GLPI_Tickets] [4/6] Cargando e identificando ticket ID: 7503
+2026-07-13 12:37:28 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7503 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7503
+2026-07-13 12:37:31 | INFO     | [GLPI_Tickets] Detectados 1 enlace(s) de adjuntos en el ticket
+2026-07-13 12:37:31 | INFO     | [GLPI_Tickets] Ticket 7503 clasificado. Cartera detectada: AVAL (Confianza: 0.85) | Razón: Encontrado en descripción (Valor: 'aval')
+2026-07-13 12:37:31 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7503: pertenece a la cartera 'AVAL' (Búsqueda solicitó 'MAF'). Descarga omitida.
+2026-07-13 12:37:31 | INFO     | [GLPI_Tickets] [5/6] Cargando e identificando ticket ID: 7497
+2026-07-13 12:37:31 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7497 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7497
+2026-07-13 12:37:33 | INFO     | [GLPI_Tickets] Detectados 2 enlace(s) de adjuntos en el ticket
+2026-07-13 12:37:33 | INFO     | [GLPI_Tickets] Ticket 7497 clasificado. Cartera detectada: DERRAMA (Confianza: 0.85) | Razón: Encontrado en descripción (Valor: 'derrama')
+2026-07-13 12:37:33 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7497: pertenece a la cartera 'DERRAMA' (Búsqueda solicitó 'MAF'). Descarga omitida.
+2026-07-13 12:37:33 | INFO     | [GLPI_Tickets] [6/6] Cargando e identificando ticket ID: 7495
+2026-07-13 12:37:33 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7495 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7495
+2026-07-13 12:37:35 | INFO     | [GLPI_Tickets] Detectados 1 enlace(s) de adjuntos en el ticket
+2026-07-13 12:37:35 | INFO     | [GLPI_Tickets] Ticket 7495 clasificado. Cartera detectada: AVAL (Confianza: 0.85) | Razón: Encontrado en descripción (Valor: 'aval')
+2026-07-13 12:37:35 | INFO     | [GLPI_Tickets] Ignorando ticket ID 7495: pertenece a la cartera 'AVAL' (Búsqueda solicitó 'MAF'). Descarga omitida.
+2026-07-13 12:37:36 | INFO     | [GLPI_Tickets] 
+========== RESUMEN ==========
+Tickets encontrados: 6
+Tickets procesados: 0
+Descargas exitosas: 0
+Errores:            0
+Tiempo total:       24.67 segundos
+Tamaño descargado:  0.00 KB
+=============================
+
+2026-07-13 12:51:14 | INFO     | [GLPI_Tickets] Navegando al listado de tickets: http://192.168.100.71/glpi/front/ticket.php?is_deleted=0&criteria[0][field]=12&criteria[0][searchtype]=equals&criteria[0][value]=1&criteria[1][link]=AND&criteria[1][field]=15&criteria[1][searchtype]=contains&criteria[1][value]=2026-07-13
+2026-07-13 12:51:16 | INFO     | [GLPI_Tickets] Enlaces de tickets encontrados en la tabla: 9
+2026-07-13 12:51:16 | INFO     | [GLPI_Tickets] Lista unificada de IDs de tickets: ['7514', '7513', '7512', '7511', '7505', '7504', '7503', '7497', '7495']
+2026-07-13 12:51:16 | INFO     | [GLPI_Tickets] Se encontraron 9 ticket(s) Nuevos para procesar.
+2026-07-13 12:51:16 | INFO     | [GLPI_Tickets] [1/9] Cargando e identificando ticket ID: 7514
+2026-07-13 12:51:16 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7514 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7514
+2026-07-13 12:51:18 | INFO     | [GLPI_Tickets] Detectados 3 enlace(s) de adjuntos en el ticket
+2026-07-13 12:51:18 | INFO     | [GLPI_Tickets] Ticket 7514 clasificado.
+2026-07-13 12:51:18 | INFO     | [GLPI_Tickets] Cartera detectada: null
+2026-07-13 12:51:18 | INFO     | [GLPI_Tickets] Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 12:51:18 | INFO     | [GLPI_Tickets] Ticket continuará procesamiento.
+2026-07-13 12:51:21 | INFO     | [GLPI_Tickets] Ticket procesado exitosamente: TicketInfo(ticket_id='7514', titulo='Ticket sin título', descripcion='Creado:  hace 5 minutos por  YUPANQUI LOME GABRIELA RUBI\nSEARCH DUPREE\n\nCARGA SEARCH DUPREE REGULAR', categoria='Enriquecimiento de search', estado='Nuevos', tipo='Solicitud', entidad='2', grupo='', tecnico='', solicitante='GASTELU PONTE MATIAS FERNANDO', prioridad='Media', fecha_apertura='', fecha_modificacion='', fecha_vencimiento='', url_ticket='http://192.168.100.71/glpi/front/ticket.form.php?id=7514', adjuntos=[Attachment(nombre='Equivalencia DNI buscado a RUC10.xlsx', url='/glpi/front/document.send.php?docid=10577&tickets_id=7514', extension='.xlsx', tamaño=9029, ruta_local='downloads\\2026\\07\\7514\\Equivalencia DNI buscado a RUC10.xlsx'), Attachment(nombre='Search Dupree Regular (09.07.2026) (RUC10) (Resultado).xlsx', url='/glpi/front/document.send.php?docid=10578&tickets_id=7514', extension='.xlsx', tamaño=23456, ruta_local='downloads\\2026\\07\\7514\\Search Dupree Regular (09.07.2026) (RUC10) (Resultado).xlsx'), Attachment(nombre='Search Dupree Regular (09.07.2026) (Resultado).xlsx', url='/glpi/front/document.send.php?docid=10579&tickets_id=7514', extension='.xlsx', tamaño=2096487, ruta_local='downloads\\2026\\07\\7514\\Search Dupree Regular (09.07.2026) (Resultado).xlsx')])
+2026-07-13 12:51:21 | INFO     | [GLPI_Tickets] [2/9] Cargando e identificando ticket ID: 7513
+2026-07-13 12:51:21 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7513 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7513
+2026-07-13 12:51:23 | INFO     | [GLPI_Tickets] Detectados 3 enlace(s) de adjuntos en el ticket
+2026-07-13 12:51:23 | INFO     | [GLPI_Tickets] Ticket 7513 clasificado.
+2026-07-13 12:51:23 | INFO     | [GLPI_Tickets] Cartera detectada: null
+2026-07-13 12:51:23 | INFO     | [GLPI_Tickets] Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 12:51:23 | INFO     | [GLPI_Tickets] Ticket continuará procesamiento.
+2026-07-13 12:51:27 | INFO     | [GLPI_Tickets] Ticket procesado exitosamente: TicketInfo(ticket_id='7513', titulo='Ticket sin título', descripcion='Creado:  hace 5 minutos por  YUPANQUI LOME GABRIELA RUBI\nSEARCH PESADA DUPREE\n\nestimados,\n\n\xa0\n\npor favor cargar search dupree pesada.', categoria='Enriquecimiento de search', estado='Nuevos', tipo='Solicitud', entidad='2', grupo='', tecnico='', solicitante='GASTELU PONTE MATIAS FERNANDO', prioridad='Media', fecha_apertura='', fecha_modificacion='', fecha_vencimiento='', url_ticket='http://192.168.100.71/glpi/front/ticket.form.php?id=7513', adjuntos=[Attachment(nombre='Equivalencia de RUC10 a DNI Buscado.xlsx', url='/glpi/front/document.send.php?docid=10574&tickets_id=7513', extension='.xlsx', tamaño=9237, ruta_local='downloads\\2026\\07\\7513\\Equivalencia de RUC10 a DNI Buscado.xlsx'), Attachment(nombre='Search Dupree Pesada (08.07.2026) (RUC10) (Resultado).xlsx', url='/glpi/front/document.send.php?docid=10575&tickets_id=7513', extension='.xlsx', tamaño=31795, ruta_local='downloads\\2026\\07\\7513\\Search Dupree Pesada (08.07.2026) (RUC10) (Resultado).xlsx'), Attachment(nombre='Search Dupree Pesada (08.07.2026) (Resultado).xlsx', url='/glpi/front/document.send.php?docid=10576&tickets_id=7513', extension='.xlsx', tamaño=8918982, ruta_local='downloads\\2026\\07\\7513\\Search Dupree Pesada (08.07.2026) (Resultado).xlsx')])
+2026-07-13 12:51:27 | INFO     | [GLPI_Tickets] [3/9] Cargando e identificando ticket ID: 7512
+2026-07-13 12:51:27 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7512 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7512
+2026-07-13 12:51:29 | INFO     | [GLPI_Tickets] Detectados 0 enlace(s) de adjuntos en el ticket
+2026-07-13 12:51:29 | INFO     | [GLPI_Tickets] Ticket 7512 clasificado.
+2026-07-13 12:51:29 | INFO     | [GLPI_Tickets] Cartera detectada: null
+2026-07-13 12:51:29 | INFO     | [GLPI_Tickets] Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 12:51:29 | INFO     | [GLPI_Tickets] Ticket continuará procesamiento.
+2026-07-13 12:51:29 | INFO     | [GLPI_Tickets] Ticket procesado exitosamente: TicketInfo(ticket_id='7512', titulo='Ticket sin título', descripcion='Creado:  hace 8 minutos por  Ccorahua Campos Daniel\nMIGRAR GESTIONES - BACKUS COBRANZA JULIO\n\nBuenas tardes, su apoyo con la migración de gestiones de 01 al 13 de JULIO en la cartera BACKUS COBRANZA JUNIO A \xa0BACKUS COBRANZA JULIO\n\nSaludos,\xa0\nDaniel Ccorahua', categoria='Migración de Bases', estado='Nuevos', tipo='Solicitud', entidad='2', grupo='', tecnico='', solicitante='GASTELU PONTE MATIAS FERNANDO', prioridad='Media', fecha_apertura='', fecha_modificacion='', fecha_vencimiento='', url_ticket='http://192.168.100.71/glpi/front/ticket.form.php?id=7512', adjuntos=[])
+2026-07-13 12:51:29 | INFO     | [GLPI_Tickets] [4/9] Cargando e identificando ticket ID: 7511
+2026-07-13 12:51:29 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7511 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7511
+2026-07-13 12:51:31 | INFO     | [GLPI_Tickets] Detectados 1 enlace(s) de adjuntos en el ticket
+2026-07-13 12:51:31 | INFO     | [GLPI_Tickets] Ticket 7511 clasificado.
+2026-07-13 12:51:31 | INFO     | [GLPI_Tickets] Cartera detectada: null
+2026-07-13 12:51:31 | INFO     | [GLPI_Tickets] Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 12:51:31 | INFO     | [GLPI_Tickets] Ticket continuará procesamiento.
+2026-07-13 12:51:32 | INFO     | [GLPI_Tickets] Ticket procesado exitosamente: TicketInfo(ticket_id='7511', titulo='Ticket sin título', descripcion='Creado:  hace 9 minutos por  TORRES SUAREZ GEAN CARLOS\nCALIFICAR MOVILES DE ALFIN JULIO\n\nCALIFICAR MOVILES DE \xa0ALFIN JULIO', categoria='Carga de Base', estado='Nuevos', tipo='Solicitud', entidad='2', grupo='', tecnico='', solicitante='GASTELU PONTE MATIAS FERNANDO', prioridad='Media', fecha_apertura='', fecha_modificacion='', fecha_vencimiento='', url_ticket='http://192.168.100.71/glpi/front/ticket.form.php?id=7511', adjuntos=[Attachment(nombre='NUMEROS BLOQUEADOS.xlsx', url='/glpi/front/document.send.php?docid=10573&tickets_id=7511', extension='.xlsx', tamaño=162664, ruta_local='downloads\\2026\\07\\7511\\NUMEROS BLOQUEADOS.xlsx')])
+2026-07-13 12:51:32 | INFO     | [GLPI_Tickets] [5/9] Cargando e identificando ticket ID: 7505
+2026-07-13 12:51:32 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7505 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7505
+2026-07-13 12:51:34 | INFO     | [GLPI_Tickets] Detectados 1 enlace(s) de adjuntos en el ticket
+2026-07-13 12:51:34 | INFO     | [GLPI_Tickets] Ticket 7505 clasificado.
+2026-07-13 12:51:34 | INFO     | [GLPI_Tickets] Cartera detectada: null
+2026-07-13 12:51:34 | INFO     | [GLPI_Tickets] Motivo: Coincidencia encontrada con 'aval', pero no corresponde a una cartera válida
+2026-07-13 12:51:34 | INFO     | [GLPI_Tickets] Ticket continuará procesamiento.
+2026-07-13 12:51:35 | INFO     | [GLPI_Tickets] Ticket procesado exitosamente: TicketInfo(ticket_id='7505', titulo='Ticket sin título', descripcion='Creado:  hace 1 horas por  CAPISTRANO LLAULLIPOMA ARMANDO DAVID\nAsignación T2-T3 AVAL Act. 13.07.2026 ciclo 11 Julio\n\nFavor cargar la nueva asignación\xa0correspondiente al ciclo 11 de julio T2-T3 para ser incluido en la gestión.', categoria='Carga de Base', estado='Nuevos', tipo='Solicitud', entidad='2', grupo='', tecnico='', solicitante='GASTELU PONTE MATIAS FERNANDO', prioridad='Media', fecha_apertura='', fecha_modificacion='', fecha_vencimiento='', url_ticket='http://192.168.100.71/glpi/front/ticket.form.php?id=7505', adjuntos=[Attachment(nombre='Asignacion T2-T3 AVAL Act. 13.07.2026 ciclo 11 julio.xlsx', url='/glpi/front/document.send.php?docid=10567&tickets_id=7505', extension='.xlsx', tamaño=59052, ruta_local='downloads\\2026\\07\\7505\\Asignacion T2-T3 AVAL Act. 13.07.2026 ciclo 11 julio.xlsx')])
+2026-07-13 12:51:35 | INFO     | [GLPI_Tickets] [6/9] Cargando e identificando ticket ID: 7504
+2026-07-13 12:51:35 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7504 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7504
+2026-07-13 12:51:37 | INFO     | [GLPI_Tickets] Detectados 1 enlace(s) de adjuntos en el ticket
+2026-07-13 12:51:37 | INFO     | [GLPI_Tickets] Ticket 7504 clasificado.
+2026-07-13 12:51:37 | INFO     | [GLPI_Tickets] Cartera detectada: null
+2026-07-13 12:51:37 | INFO     | [GLPI_Tickets] Motivo: Coincidencia encontrada con 'aval', pero no corresponde a una cartera válida
+2026-07-13 12:51:37 | INFO     | [GLPI_Tickets] Ticket continuará procesamiento.
+2026-07-13 12:51:38 | INFO     | [GLPI_Tickets] Ticket procesado exitosamente: TicketInfo(ticket_id='7504', titulo='Ticket sin título', descripcion='Creado:  hace 1 horas por  CAPISTRANO LLAULLIPOMA ARMANDO DAVID\nAsignación T2 AVAL Act. 13.07.2026 ciclo 4 de Julio\n\nFavor cargar la nueva asignación\xa0correspondiente al ciclo 04 de julio para ser incluido en la gestión.', categoria='Carga de Base', estado='Nuevos', tipo='Solicitud', entidad='2', grupo='', tecnico='', solicitante='GASTELU PONTE MATIAS FERNANDO', prioridad='Media', fecha_apertura='', fecha_modificacion='', fecha_vencimiento='', url_ticket='http://192.168.100.71/glpi/front/ticket.form.php?id=7504', adjuntos=[Attachment(nombre='Asignacion T2 AVAL Act. 13.07.2026 ciclo 4 de julio.xlsx', url='/glpi/front/document.send.php?docid=10566&tickets_id=7504', extension='.xlsx', tamaño=7656, ruta_local='downloads\\2026\\07\\7504\\Asignacion T2 AVAL Act. 13.07.2026 ciclo 4 de julio.xlsx')])
+2026-07-13 12:51:38 | INFO     | [GLPI_Tickets] [7/9] Cargando e identificando ticket ID: 7503
+2026-07-13 12:51:38 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7503 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7503
+2026-07-13 12:51:41 | INFO     | [GLPI_Tickets] Detectados 1 enlace(s) de adjuntos en el ticket
+2026-07-13 12:51:41 | INFO     | [GLPI_Tickets] Ticket 7503 clasificado.
+2026-07-13 12:51:41 | INFO     | [GLPI_Tickets] Cartera detectada: null
+2026-07-13 12:51:41 | INFO     | [GLPI_Tickets] Motivo: Coincidencia encontrada con 'aval', pero no corresponde a una cartera válida
+2026-07-13 12:51:41 | INFO     | [GLPI_Tickets] Ticket continuará procesamiento.
+2026-07-13 12:51:41 | INFO     | [GLPI_Tickets] Ticket procesado exitosamente: TicketInfo(ticket_id='7503', titulo='Ticket sin título', descripcion='Creado:  hace 1 horas por  CAPISTRANO LLAULLIPOMA ARMANDO DAVID\nNuevos AVAL T1 13.07.2026 ciclo 11 de Julio\n\nFavor cargar la nueva asignación\xa0correspondiente al ciclo 11 de julio para ser incluido en la gestión.', categoria='Carga de Base', estado='Nuevos', tipo='Solicitud', entidad='2', grupo='', tecnico='', solicitante='GASTELU PONTE MATIAS FERNANDO', prioridad='Media', fecha_apertura='', fecha_modificacion='', fecha_vencimiento='', url_ticket='http://192.168.100.71/glpi/front/ticket.form.php?id=7503', adjuntos=[Attachment(nombre='Nuevos AVAL T1 13.07.2026 ciclo 11 de julio.xlsx', url='/glpi/front/document.send.php?docid=10565&tickets_id=7503', extension='.xlsx', tamaño=160120, ruta_local='downloads\\2026\\07\\7503\\Nuevos AVAL T1 13.07.2026 ciclo 11 de julio.xlsx')])
+2026-07-13 12:51:41 | INFO     | [GLPI_Tickets] [8/9] Cargando e identificando ticket ID: 7497
+2026-07-13 12:51:41 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7497 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7497
+2026-07-13 12:51:43 | INFO     | [GLPI_Tickets] Detectados 2 enlace(s) de adjuntos en el ticket
+2026-07-13 12:51:43 | INFO     | [GLPI_Tickets] Ticket 7497 clasificado.
+2026-07-13 12:51:43 | INFO     | [GLPI_Tickets] Cartera detectada: DERRAMA
+2026-07-13 12:51:43 | INFO     | [GLPI_Tickets] Motivo: Encontrado en descripción (Valor: 'derrama')
+2026-07-13 12:51:43 | INFO     | [GLPI_Tickets] Ticket continuará procesamiento.
+2026-07-13 12:51:45 | INFO     | [GLPI_Tickets] Ticket procesado exitosamente: TicketInfo(ticket_id='7497', titulo='Ticket sin título', descripcion='Creado:  hace 3 horas por  Luis Angel Huaman Romero\nCARGA DE PAGOS Y SALDOS DE DERRAMA\n\nCARGA DE PAGOS Y SALDOS DE DERRAMA', categoria='Carga de Pagos', estado='Nuevos', tipo='Solicitud', entidad='2', grupo='', tecnico='', solicitante='GASTELU PONTE MATIAS FERNANDO', prioridad='Media', fecha_apertura='', fecha_modificacion='', fecha_vencimiento='', url_ticket='http://192.168.100.71/glpi/front/ticket.form.php?id=7497', adjuntos=[Attachment(nombre='PAGOS_ACT_AVALPERU_20260713.xlsx', url='/glpi/front/document.send.php?docid=10551&tickets_id=7497', extension='.xlsx', tamaño=38936, ruta_local='downloads\\2026\\07\\7497\\PAGOS_ACT_AVALPERU_20260713.xlsx'), Attachment(nombre='SALDOS_ACT_AVALPERU_20260713.xlsx', url='/glpi/front/document.send.php?docid=10552&tickets_id=7497', extension='.xlsx', tamaño=712190, ruta_local='downloads\\2026\\07\\7497\\SALDOS_ACT_AVALPERU_20260713.xlsx')])
+2026-07-13 12:51:45 | INFO     | [GLPI_Tickets] [9/9] Cargando e identificando ticket ID: 7495
+2026-07-13 12:51:45 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7495 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7495
+2026-07-13 12:51:47 | INFO     | [GLPI_Tickets] Detectados 1 enlace(s) de adjuntos en el ticket
+2026-07-13 12:51:47 | INFO     | [GLPI_Tickets] Ticket 7495 clasificado.
+2026-07-13 12:51:47 | INFO     | [GLPI_Tickets] Cartera detectada: null
+2026-07-13 12:51:47 | INFO     | [GLPI_Tickets] Motivo: Coincidencia encontrada con 'aval', pero no corresponde a una cartera válida
+2026-07-13 12:51:47 | INFO     | [GLPI_Tickets] Ticket continuará procesamiento.
+2026-07-13 12:51:48 | INFO     | [GLPI_Tickets] Ticket procesado exitosamente: TicketInfo(ticket_id='7495', titulo='Ticket sin título', descripcion='Creado:  hace 3 horas por  CAPISTRANO LLAULLIPOMA ARMANDO DAVID\nNuevos AVAL 10.07.2026 ciclo 18 de Julio\n\nFavor cargar la nueva asignación\xa0correspondiente al ciclo 18 de julio para ser incluido en la gestión.', categoria='Carga de Base', estado='Nuevos', tipo='Solicitud', entidad='2', grupo='', tecnico='', solicitante='GASTELU PONTE MATIAS FERNANDO', prioridad='Media', fecha_apertura='', fecha_modificacion='', fecha_vencimiento='', url_ticket='http://192.168.100.71/glpi/front/ticket.form.php?id=7495', adjuntos=[Attachment(nombre='Nuevos AVAL 10.07.2026 ciclo 18 de julio.xlsx', url='/glpi/front/document.send.php?docid=10545&tickets_id=7495', extension='.xlsx', tamaño=6801, ruta_local='downloads\\2026\\07\\7495\\Nuevos AVAL 10.07.2026 ciclo 18 de julio.xlsx')])
+2026-07-13 12:51:48 | INFO     | [GLPI_Tickets] 
+========== RESUMEN ==========
+Tickets encontrados: 9
+Tickets procesados: 9
+Descargas exitosas: 13
+Errores:            0
+Tiempo total:       41.98 segundos
+Tamaño descargado:  11949.61 KB
+=============================
+
+2026-07-13 13:06:27 | INFO     | [GLPI_Tickets] Navegando al listado de tickets: http://192.168.100.71/glpi/front/ticket.php?is_deleted=0&criteria[0][field]=12&criteria[0][searchtype]=equals&criteria[0][value]=1&criteria[1][link]=AND&criteria[1][field]=15&criteria[1][searchtype]=contains&criteria[1][value]=2026-07-13
+2026-07-13 13:06:29 | INFO     | [GLPI_Tickets] Enlaces de tickets encontrados en la tabla: 9
+2026-07-13 13:06:29 | INFO     | [GLPI_Tickets] Lista unificada de IDs de tickets: ['7514', '7513', '7512', '7511', '7505', '7504', '7503', '7497', '7495']
+2026-07-13 13:06:29 | INFO     | [GLPI_Tickets] Se encontraron 9 ticket(s) Nuevos para procesar.
+2026-07-13 13:06:29 | INFO     | [GLPI_Tickets] [1/9] Cargando e identificando ticket ID: 7514
+2026-07-13 13:06:29 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7514 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7514
+2026-07-13 13:06:31 | INFO     | [GLPI_Tickets] [1/9] Falló ticket ID 7514. Pasando al siguiente...
+2026-07-13 13:06:31 | INFO     | [GLPI_Tickets] [2/9] Cargando e identificando ticket ID: 7513
+2026-07-13 13:06:31 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7513 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7513
+2026-07-13 13:06:32 | INFO     | [GLPI_Tickets] [2/9] Falló ticket ID 7513. Pasando al siguiente...
+2026-07-13 13:06:32 | INFO     | [GLPI_Tickets] [3/9] Cargando e identificando ticket ID: 7512
+2026-07-13 13:06:32 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7512 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7512
+2026-07-13 13:06:34 | INFO     | [GLPI_Tickets] [3/9] Falló ticket ID 7512. Pasando al siguiente...
+2026-07-13 13:06:34 | INFO     | [GLPI_Tickets] [4/9] Cargando e identificando ticket ID: 7511
+2026-07-13 13:06:34 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7511 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7511
+2026-07-13 13:06:36 | INFO     | [GLPI_Tickets] [4/9] Falló ticket ID 7511. Pasando al siguiente...
+2026-07-13 13:06:36 | INFO     | [GLPI_Tickets] [5/9] Cargando e identificando ticket ID: 7505
+2026-07-13 13:06:36 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7505 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7505
+2026-07-13 13:06:38 | INFO     | [GLPI_Tickets] [5/9] Falló ticket ID 7505. Pasando al siguiente...
+2026-07-13 13:06:38 | INFO     | [GLPI_Tickets] [6/9] Cargando e identificando ticket ID: 7504
+2026-07-13 13:06:38 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7504 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7504
+2026-07-13 13:06:40 | INFO     | [GLPI_Tickets] [6/9] Falló ticket ID 7504. Pasando al siguiente...
+2026-07-13 13:06:40 | INFO     | [GLPI_Tickets] [7/9] Cargando e identificando ticket ID: 7503
+2026-07-13 13:06:40 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7503 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7503
+2026-07-13 13:06:43 | INFO     | [GLPI_Tickets] [7/9] Falló ticket ID 7503. Pasando al siguiente...
+2026-07-13 13:06:43 | INFO     | [GLPI_Tickets] [8/9] Cargando e identificando ticket ID: 7497
+2026-07-13 13:06:43 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7497 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7497
+2026-07-13 13:06:44 | INFO     | [GLPI_Tickets] [8/9] Falló ticket ID 7497. Pasando al siguiente...
+2026-07-13 13:06:44 | INFO     | [GLPI_Tickets] [9/9] Cargando e identificando ticket ID: 7495
+2026-07-13 13:06:44 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7495 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7495
+2026-07-13 13:06:46 | INFO     | [GLPI_Tickets] [9/9] Falló ticket ID 7495. Pasando al siguiente...
+2026-07-13 13:06:47 | INFO     | [GLPI_Tickets] 
+========== RESUMEN ==========
+Tickets encontrados: 9
+Tickets procesados: 0
+Descargas exitosas: 0
+Errores:            9
+Tiempo total:       26.94 segundos
+Tamaño descargado:  0.00 KB
+=============================
+
+2026-07-13 13:21:56 | INFO     | [GLPI_Tickets] Navegando al listado de tickets: http://192.168.100.71/glpi/front/ticket.php?is_deleted=0&criteria[0][field]=12&criteria[0][searchtype]=equals&criteria[0][value]=1&criteria[1][link]=AND&criteria[1][field]=15&criteria[1][searchtype]=contains&criteria[1][value]=2026-07-13
+2026-07-13 13:21:57 | INFO     | [GLPI_Tickets] Enlaces de tickets encontrados en la tabla: 5
+2026-07-13 13:21:57 | INFO     | [GLPI_Tickets] Lista unificada de IDs de tickets: ['7514', '7513', '7512', '7511', '7497']
+2026-07-13 13:21:57 | INFO     | [GLPI_Tickets] Se encontraron 5 ticket(s) Nuevos para procesar.
+2026-07-13 13:21:57 | INFO     | [GLPI_Tickets] [1/5] Cargando e identificando ticket ID: 7514
+2026-07-13 13:21:57 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7514 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7514
+2026-07-13 13:21:59 | INFO     | [GLPI_Tickets] Detectados 3 enlace(s) de adjuntos en el ticket
+2026-07-13 13:21:59 | INFO     | [GLPI_Tickets] Ticket 7514 clasificado.
+2026-07-13 13:21:59 | INFO     | [GLPI_Tickets] Cartera detectada: (no válida)
+2026-07-13 13:21:59 | INFO     | [GLPI_Tickets] Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 13:21:59 | INFO     | [GLPI_Tickets] Ticket 7514 ignorado.
+2026-07-13 13:21:59 | INFO     | [GLPI_Tickets] Cartera detectada: (no válida).
+2026-07-13 13:21:59 | INFO     | [GLPI_Tickets] Cartera solicitada: MAF.
+2026-07-13 13:21:59 | INFO     | [GLPI_Tickets] [2/5] Cargando e identificando ticket ID: 7513
+2026-07-13 13:21:59 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7513 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7513
+2026-07-13 13:22:01 | INFO     | [GLPI_Tickets] Detectados 3 enlace(s) de adjuntos en el ticket
+2026-07-13 13:22:01 | INFO     | [GLPI_Tickets] Ticket 7513 clasificado.
+2026-07-13 13:22:01 | INFO     | [GLPI_Tickets] Cartera detectada: (no válida)
+2026-07-13 13:22:01 | INFO     | [GLPI_Tickets] Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 13:22:01 | INFO     | [GLPI_Tickets] Ticket 7513 ignorado.
+2026-07-13 13:22:01 | INFO     | [GLPI_Tickets] Cartera detectada: (no válida).
+2026-07-13 13:22:01 | INFO     | [GLPI_Tickets] Cartera solicitada: MAF.
+2026-07-13 13:22:01 | INFO     | [GLPI_Tickets] [3/5] Cargando e identificando ticket ID: 7512
+2026-07-13 13:22:01 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7512 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7512
+2026-07-13 13:22:03 | INFO     | [GLPI_Tickets] Detectados 0 enlace(s) de adjuntos en el ticket
+2026-07-13 13:22:03 | INFO     | [GLPI_Tickets] Ticket 7512 clasificado.
+2026-07-13 13:22:03 | INFO     | [GLPI_Tickets] Cartera detectada: (no válida)
+2026-07-13 13:22:03 | INFO     | [GLPI_Tickets] Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 13:22:03 | INFO     | [GLPI_Tickets] Ticket 7512 ignorado.
+2026-07-13 13:22:03 | INFO     | [GLPI_Tickets] Cartera detectada: (no válida).
+2026-07-13 13:22:03 | INFO     | [GLPI_Tickets] Cartera solicitada: MAF.
+2026-07-13 13:22:03 | INFO     | [GLPI_Tickets] [4/5] Cargando e identificando ticket ID: 7511
+2026-07-13 13:22:03 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7511 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7511
+2026-07-13 13:22:05 | INFO     | [GLPI_Tickets] Detectados 1 enlace(s) de adjuntos en el ticket
+2026-07-13 13:22:05 | INFO     | [GLPI_Tickets] Ticket 7511 clasificado.
+2026-07-13 13:22:05 | INFO     | [GLPI_Tickets] Cartera detectada: (no válida)
+2026-07-13 13:22:05 | INFO     | [GLPI_Tickets] Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 13:22:05 | INFO     | [GLPI_Tickets] Ticket 7511 ignorado.
+2026-07-13 13:22:05 | INFO     | [GLPI_Tickets] Cartera detectada: (no válida).
+2026-07-13 13:22:05 | INFO     | [GLPI_Tickets] Cartera solicitada: MAF.
+2026-07-13 13:22:05 | INFO     | [GLPI_Tickets] [5/5] Cargando e identificando ticket ID: 7497
+2026-07-13 13:22:05 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7497 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7497
+2026-07-13 13:22:07 | INFO     | [GLPI_Tickets] Detectados 2 enlace(s) de adjuntos en el ticket
+2026-07-13 13:22:07 | INFO     | [GLPI_Tickets] Ticket 7497 clasificado.
+2026-07-13 13:22:07 | INFO     | [GLPI_Tickets] Cartera detectada: DERRAMA
+2026-07-13 13:22:07 | INFO     | [GLPI_Tickets] Motivo: Encontrado en descripción (Valor: 'derrama')
+2026-07-13 13:22:07 | INFO     | [GLPI_Tickets] Ticket 7497 ignorado.
+2026-07-13 13:22:07 | INFO     | [GLPI_Tickets] Cartera detectada: DERRAMA.
+2026-07-13 13:22:07 | INFO     | [GLPI_Tickets] Cartera solicitada: MAF.
+2026-07-13 13:22:07 | INFO     | [GLPI_Tickets] 
+========== RESUMEN ==========
+Tickets encontrados: 5
+Tickets procesados: 0
+Descargas exitosas: 0
+Errores:            0
+Tiempo total:       19.06 segundos
+Tamaño descargado:  0.00 KB
+=============================
+
+2026-07-13 13:22:36 | INFO     | [GLPI_Tickets] Navegando al listado de tickets: http://192.168.100.71/glpi/front/ticket.php?is_deleted=0&criteria[0][field]=12&criteria[0][searchtype]=equals&criteria[0][value]=1&criteria[1][link]=AND&criteria[1][field]=15&criteria[1][searchtype]=contains&criteria[1][value]=2026-07-13
+2026-07-13 13:22:38 | INFO     | [GLPI_Tickets] Enlaces de tickets encontrados en la tabla: 5
+2026-07-13 13:22:38 | INFO     | [GLPI_Tickets] Lista unificada de IDs de tickets: ['7514', '7513', '7512', '7511', '7497']
+2026-07-13 13:22:38 | INFO     | [GLPI_Tickets] Se encontraron 5 ticket(s) Nuevos para procesar.
+2026-07-13 13:22:38 | INFO     | [GLPI_Tickets] [1/5] Cargando e identificando ticket ID: 7514
+2026-07-13 13:22:38 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7514 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7514
+2026-07-13 13:22:40 | INFO     | [GLPI_Tickets] Detectados 3 enlace(s) de adjuntos en el ticket
+2026-07-13 13:22:40 | INFO     | [GLPI_Tickets] Ticket 7514 clasificado.
+2026-07-13 13:22:40 | INFO     | [GLPI_Tickets] Cartera detectada: (no válida)
+2026-07-13 13:22:40 | INFO     | [GLPI_Tickets] Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 13:22:40 | INFO     | [GLPI_Tickets] Ticket 7514 ignorado.
+2026-07-13 13:22:40 | INFO     | [GLPI_Tickets] Cartera detectada: (no válida).
+2026-07-13 13:22:40 | INFO     | [GLPI_Tickets] Cartera solicitada: DERRAMAMAGISTERIAL.
+2026-07-13 13:22:40 | INFO     | [GLPI_Tickets] [2/5] Cargando e identificando ticket ID: 7513
+2026-07-13 13:22:40 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7513 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7513
+2026-07-13 13:22:42 | INFO     | [GLPI_Tickets] Detectados 3 enlace(s) de adjuntos en el ticket
+2026-07-13 13:22:42 | INFO     | [GLPI_Tickets] Ticket 7513 clasificado.
+2026-07-13 13:22:42 | INFO     | [GLPI_Tickets] Cartera detectada: (no válida)
+2026-07-13 13:22:42 | INFO     | [GLPI_Tickets] Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 13:22:42 | INFO     | [GLPI_Tickets] Ticket 7513 ignorado.
+2026-07-13 13:22:42 | INFO     | [GLPI_Tickets] Cartera detectada: (no válida).
+2026-07-13 13:22:42 | INFO     | [GLPI_Tickets] Cartera solicitada: DERRAMAMAGISTERIAL.
+2026-07-13 13:22:42 | INFO     | [GLPI_Tickets] [3/5] Cargando e identificando ticket ID: 7512
+2026-07-13 13:22:42 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7512 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7512
+2026-07-13 13:22:44 | INFO     | [GLPI_Tickets] Detectados 0 enlace(s) de adjuntos en el ticket
+2026-07-13 13:22:44 | INFO     | [GLPI_Tickets] Ticket 7512 clasificado.
+2026-07-13 13:22:44 | INFO     | [GLPI_Tickets] Cartera detectada: (no válida)
+2026-07-13 13:22:44 | INFO     | [GLPI_Tickets] Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 13:22:44 | INFO     | [GLPI_Tickets] Ticket 7512 ignorado.
+2026-07-13 13:22:44 | INFO     | [GLPI_Tickets] Cartera detectada: (no válida).
+2026-07-13 13:22:44 | INFO     | [GLPI_Tickets] Cartera solicitada: DERRAMAMAGISTERIAL.
+2026-07-13 13:22:44 | INFO     | [GLPI_Tickets] [4/5] Cargando e identificando ticket ID: 7511
+2026-07-13 13:22:44 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7511 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7511
+2026-07-13 13:22:46 | INFO     | [GLPI_Tickets] Detectados 1 enlace(s) de adjuntos en el ticket
+2026-07-13 13:22:46 | INFO     | [GLPI_Tickets] Ticket 7511 clasificado.
+2026-07-13 13:22:46 | INFO     | [GLPI_Tickets] Cartera detectada: (no válida)
+2026-07-13 13:22:46 | INFO     | [GLPI_Tickets] Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 13:22:46 | INFO     | [GLPI_Tickets] Ticket 7511 ignorado.
+2026-07-13 13:22:46 | INFO     | [GLPI_Tickets] Cartera detectada: (no válida).
+2026-07-13 13:22:46 | INFO     | [GLPI_Tickets] Cartera solicitada: DERRAMAMAGISTERIAL.
+2026-07-13 13:22:46 | INFO     | [GLPI_Tickets] [5/5] Cargando e identificando ticket ID: 7497
+2026-07-13 13:22:46 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7497 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7497
+2026-07-13 13:22:48 | INFO     | [GLPI_Tickets] Detectados 2 enlace(s) de adjuntos en el ticket
+2026-07-13 13:22:48 | INFO     | [GLPI_Tickets] Ticket 7497 clasificado.
+2026-07-13 13:22:48 | INFO     | [GLPI_Tickets] Cartera detectada: DERRAMAMAGISTERIAL
+2026-07-13 13:22:48 | INFO     | [GLPI_Tickets] Motivo: Encontrado en campo personalizado 'Cartera' (Valor: 'Derrama Magisterial')
+2026-07-13 13:22:48 | INFO     | [GLPI_Tickets] Ticket continuará procesamiento.
+2026-07-13 13:22:49 | INFO     | [GLPI_Tickets] Ticket procesado exitosamente: TicketInfo(ticket_id='7497', titulo='CARGA DE PAGOS Y SALDOS DE DERRAMA', descripcion='Creado:  hace 3 horas por  Luis Angel Huaman Romero\nCARGA DE PAGOS Y SALDOS DE DERRAMA\n\nCARGA DE PAGOS Y SALDOS DE DERRAMA', categoria='Carga de Pagos', estado='Nuevos', tipo='Solicitud', entidad='2', grupo='', tecnico='', solicitante='Luis Angel Huaman Romero', prioridad='Media', fecha_apertura='2026-07-13 12:00:00', fecha_modificacion='2026-07-13 09:34:05', fecha_vencimiento='', url_ticket='http://192.168.100.71/glpi/front/ticket.form.php?id=7497', cartera='Derrama Magisterial', adjuntos=[Attachment(nombre='PAGOS_ACT_AVALPERU_20260713.xlsx', url='/glpi/front/document.send.php?docid=10551&tickets_id=7497', extension='.xlsx', tamaño=38936, ruta_local='downloads\\2026\\07\\7497\\PAGOS_ACT_AVALPERU_20260713.xlsx'), Attachment(nombre='SALDOS_ACT_AVALPERU_20260713.xlsx', url='/glpi/front/document.send.php?docid=10552&tickets_id=7497', extension='.xlsx', tamaño=712190, ruta_local='downloads\\2026\\07\\7497\\SALDOS_ACT_AVALPERU_20260713.xlsx')])
+2026-07-13 13:22:49 | INFO     | [GLPI_Tickets] 
+========== RESUMEN ==========
+Tickets encontrados: 5
+Tickets procesados: 1
+Descargas exitosas: 2
+Errores:            0
+Tiempo total:       20.04 segundos
+Tamaño descargado:  733.52 KB
+=============================
+
+2026-07-13 13:57:31 | INFO     | [GLPI_Tickets] Navegando al listado de tickets: http://192.168.100.71/glpi/front/ticket.php?is_deleted=0&criteria[0][field]=12&criteria[0][searchtype]=equals&criteria[0][value]=1&criteria[1][link]=AND&criteria[1][field]=15&criteria[1][searchtype]=contains&criteria[1][value]=2026-07-13
+2026-07-13 13:57:33 | INFO     | [GLPI_Tickets] Enlaces de tickets encontrados en la tabla: 6
+2026-07-13 13:57:33 | INFO     | [GLPI_Tickets] Lista unificada de IDs de tickets: ['7516', '7514', '7513', '7512', '7511', '7497']
+2026-07-13 13:57:33 | INFO     | [GLPI_Tickets] Se encontraron 6 ticket(s) Nuevos para procesar.
+2026-07-13 13:57:33 | INFO     | [GLPI_Tickets] [1/6] Cargando e identificando ticket ID: 7516
+2026-07-13 13:57:33 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7516 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7516
+2026-07-13 13:57:35 | INFO     | [GLPI_Tickets] Detectados 1 enlace(s) de adjuntos en el ticket
+2026-07-13 13:57:35 | INFO     | [GLPI_Tickets] Ticket 7516 clasificado.
+2026-07-13 13:57:35 | INFO     | [GLPI_Tickets] Cartera detectada: (no válida)
+2026-07-13 13:57:35 | INFO     | [GLPI_Tickets] Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 13:57:35 | INFO     | [GLPI_Tickets] Ticket 7516 ignorado.
+2026-07-13 13:57:35 | INFO     | [GLPI_Tickets] Cartera detectada: (no válida).
+2026-07-13 13:57:35 | INFO     | [GLPI_Tickets] Cartera solicitada: DUPREE.
+2026-07-13 13:57:35 | INFO     | [GLPI_Tickets] [2/6] Cargando e identificando ticket ID: 7514
+2026-07-13 13:57:35 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7514 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7514
+2026-07-13 13:57:37 | INFO     | [GLPI_Tickets] Detectados 3 enlace(s) de adjuntos en el ticket
+2026-07-13 13:57:37 | INFO     | [GLPI_Tickets] Ticket 7514 clasificado.
+2026-07-13 13:57:37 | INFO     | [GLPI_Tickets] Cartera detectada: DUPREE
+2026-07-13 13:57:37 | INFO     | [GLPI_Tickets] Motivo: Encontrado en campo personalizado 'Cartera' (Valor: 'Dupree')
+2026-07-13 13:57:37 | INFO     | [GLPI_Tickets] Ticket continuará procesamiento.
+2026-07-13 13:57:39 | INFO     | [GLPI_Tickets] Ticket procesado exitosamente: TicketInfo(ticket_id='7514', titulo='SEARCH DUPREE', descripcion='Creado:  hace 1 horas por  YUPANQUI LOME GABRIELA RUBI\nSEARCH DUPREE\n\nCARGA SEARCH DUPREE REGULAR', categoria='Enriquecimiento de search', estado='Nuevos', tipo='Solicitud', entidad='2', grupo='', tecnico='', solicitante='YUPANQUI LOME GABRIELA RUBI', prioridad='Media', fecha_apertura='2026-07-13 12:46:18', fecha_modificacion='2026-07-13 12:46:26', fecha_vencimiento='', url_ticket='http://192.168.100.71/glpi/front/ticket.form.php?id=7514', cartera='Dupree', adjuntos=[Attachment(nombre='Equivalencia DNI buscado a RUC10.xlsx', url='/glpi/front/document.send.php?docid=10577&tickets_id=7514', extension='.xlsx', tamaño=9029, ruta_local='downloads\\2026\\07\\7514\\Equivalencia DNI buscado a RUC10.xlsx'), Attachment(nombre='Search Dupree Regular (09.07.2026) (RUC10) (Resultado).xlsx', url='/glpi/front/document.send.php?docid=10578&tickets_id=7514', extension='.xlsx', tamaño=23456, ruta_local='downloads\\2026\\07\\7514\\Search Dupree Regular (09.07.2026) (RUC10) (Resultado).xlsx'), Attachment(nombre='Search Dupree Regular (09.07.2026) (Resultado).xlsx', url='/glpi/front/document.send.php?docid=10579&tickets_id=7514', extension='.xlsx', tamaño=2096487, ruta_local='downloads\\2026\\07\\7514\\Search Dupree Regular (09.07.2026) (Resultado).xlsx')])
+2026-07-13 13:57:39 | INFO     | [GLPI_Tickets] [3/6] Cargando e identificando ticket ID: 7513
+2026-07-13 13:57:39 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7513 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7513
+2026-07-13 13:57:40 | INFO     | [GLPI_Tickets] Detectados 3 enlace(s) de adjuntos en el ticket
+2026-07-13 13:57:40 | INFO     | [GLPI_Tickets] Ticket 7513 clasificado.
+2026-07-13 13:57:40 | INFO     | [GLPI_Tickets] Cartera detectada: DUPREE
+2026-07-13 13:57:40 | INFO     | [GLPI_Tickets] Motivo: Encontrado en campo personalizado 'Cartera' (Valor: 'Dupree')
+2026-07-13 13:57:40 | INFO     | [GLPI_Tickets] Ticket continuará procesamiento.
+2026-07-13 13:57:42 | INFO     | [GLPI_Tickets] Ticket procesado exitosamente: TicketInfo(ticket_id='7513', titulo='SEARCH PESADA DUPREE', descripcion='Creado:  hace 1 horas por  YUPANQUI LOME GABRIELA RUBI\nSEARCH PESADA DUPREE\n\nestimados,\n\n\xa0\n\npor favor cargar search dupree pesada.', categoria='Enriquecimiento de search', estado='Nuevos', tipo='Solicitud', entidad='2', grupo='', tecnico='', solicitante='YUPANQUI LOME GABRIELA RUBI', prioridad='Media', fecha_apertura='2026-07-13 12:45:26', fecha_modificacion='2026-07-13 12:45:38', fecha_vencimiento='', url_ticket='http://192.168.100.71/glpi/front/ticket.form.php?id=7513', cartera='Dupree', adjuntos=[Attachment(nombre='Equivalencia de RUC10 a DNI Buscado.xlsx', url='/glpi/front/document.send.php?docid=10574&tickets_id=7513', extension='.xlsx', tamaño=9237, ruta_local='downloads\\2026\\07\\7513\\Equivalencia de RUC10 a DNI Buscado.xlsx'), Attachment(nombre='Search Dupree Pesada (08.07.2026) (RUC10) (Resultado).xlsx', url='/glpi/front/document.send.php?docid=10575&tickets_id=7513', extension='.xlsx', tamaño=31795, ruta_local='downloads\\2026\\07\\7513\\Search Dupree Pesada (08.07.2026) (RUC10) (Resultado).xlsx'), Attachment(nombre='Search Dupree Pesada (08.07.2026) (Resultado).xlsx', url='/glpi/front/document.send.php?docid=10576&tickets_id=7513', extension='.xlsx', tamaño=8918982, ruta_local='downloads\\2026\\07\\7513\\Search Dupree Pesada (08.07.2026) (Resultado).xlsx')])
+2026-07-13 13:57:42 | INFO     | [GLPI_Tickets] [4/6] Cargando e identificando ticket ID: 7512
+2026-07-13 13:57:42 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7512 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7512
+2026-07-13 13:57:44 | INFO     | [GLPI_Tickets] Detectados 0 enlace(s) de adjuntos en el ticket
+2026-07-13 13:57:44 | INFO     | [GLPI_Tickets] Ticket 7512 clasificado.
+2026-07-13 13:57:44 | INFO     | [GLPI_Tickets] Cartera detectada: (no válida)
+2026-07-13 13:57:44 | INFO     | [GLPI_Tickets] Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 13:57:44 | INFO     | [GLPI_Tickets] Ticket 7512 ignorado.
+2026-07-13 13:57:44 | INFO     | [GLPI_Tickets] Cartera detectada: (no válida).
+2026-07-13 13:57:44 | INFO     | [GLPI_Tickets] Cartera solicitada: DUPREE.
+2026-07-13 13:57:44 | INFO     | [GLPI_Tickets] [5/6] Cargando e identificando ticket ID: 7511
+2026-07-13 13:57:44 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7511 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7511
+2026-07-13 13:57:46 | INFO     | [GLPI_Tickets] Detectados 1 enlace(s) de adjuntos en el ticket
+2026-07-13 13:57:46 | INFO     | [GLPI_Tickets] Ticket 7511 clasificado.
+2026-07-13 13:57:46 | INFO     | [GLPI_Tickets] Cartera detectada: (no válida)
+2026-07-13 13:57:46 | INFO     | [GLPI_Tickets] Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 13:57:46 | INFO     | [GLPI_Tickets] Ticket 7511 ignorado.
+2026-07-13 13:57:46 | INFO     | [GLPI_Tickets] Cartera detectada: (no válida).
+2026-07-13 13:57:46 | INFO     | [GLPI_Tickets] Cartera solicitada: DUPREE.
+2026-07-13 13:57:46 | INFO     | [GLPI_Tickets] [6/6] Cargando e identificando ticket ID: 7497
+2026-07-13 13:57:46 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7497 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7497
+2026-07-13 13:57:48 | INFO     | [GLPI_Tickets] Detectados 2 enlace(s) de adjuntos en el ticket
+2026-07-13 13:57:48 | INFO     | [GLPI_Tickets] Ticket 7497 clasificado.
+2026-07-13 13:57:48 | INFO     | [GLPI_Tickets] Cartera detectada: DERRAMA
+2026-07-13 13:57:48 | INFO     | [GLPI_Tickets] Motivo: Encontrado en descripción (Valor: 'derrama')
+2026-07-13 13:57:48 | INFO     | [GLPI_Tickets] Ticket 7497 ignorado.
+2026-07-13 13:57:48 | INFO     | [GLPI_Tickets] Cartera detectada: DERRAMA.
+2026-07-13 13:57:48 | INFO     | [GLPI_Tickets] Cartera solicitada: DUPREE.
+2026-07-13 13:57:48 | INFO     | [GLPI_Tickets] 
+========== RESUMEN ==========
+Tickets encontrados: 6
+Tickets procesados: 2
+Descargas exitosas: 6
+Errores:            0
+Tiempo total:       24.23 segundos
+Tamaño descargado:  10829.09 KB
+=============================
+
+2026-07-13 14:25:52 | INFO     | [GLPI_Tickets] Navegando al listado de tickets: http://192.168.100.71/glpi/front/ticket.php?is_deleted=0&criteria[0][field]=12&criteria[0][searchtype]=equals&criteria[0][value]=1&criteria[1][link]=AND&criteria[1][field]=15&criteria[1][searchtype]=contains&criteria[1][value]=2026-07-13
+2026-07-13 14:25:53 | INFO     | [GLPI_Tickets] Enlaces de tickets encontrados en la tabla: 4
+2026-07-13 14:25:53 | INFO     | [GLPI_Tickets] Lista unificada de IDs de tickets: ['7514', '7513', '7511', '7497']
+2026-07-13 14:25:53 | INFO     | [GLPI_Tickets] Se encontraron 4 ticket(s) Nuevos para procesar.
+2026-07-13 14:25:53 | INFO     | [GLPI_Tickets] [1/4] Cargando e identificando ticket ID: 7514
+2026-07-13 14:25:53 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7514 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7514
+2026-07-13 14:25:55 | INFO     | [GLPI_Tickets] Detectados 3 enlace(s) de adjuntos en el ticket
+2026-07-13 14:25:56 | INFO     | [GLPI_Tickets] Ticket 7514 clasificado.
+2026-07-13 14:25:56 | INFO     | [GLPI_Tickets] Cartera detectada: (no válida)
+2026-07-13 14:25:56 | INFO     | [GLPI_Tickets] Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 14:25:56 | INFO     | [GLPI_Tickets] Ticket 7514 ignorado.
+2026-07-13 14:25:56 | INFO     | [GLPI_Tickets] Cartera detectada: (no válida).
+2026-07-13 14:25:56 | INFO     | [GLPI_Tickets] Cartera solicitada: ALFIN.
+2026-07-13 14:25:56 | INFO     | [GLPI_Tickets] [2/4] Cargando e identificando ticket ID: 7513
+2026-07-13 14:25:56 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7513 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7513
+2026-07-13 14:25:57 | INFO     | [GLPI_Tickets] Detectados 3 enlace(s) de adjuntos en el ticket
+2026-07-13 14:25:57 | INFO     | [GLPI_Tickets] Ticket 7513 clasificado.
+2026-07-13 14:25:57 | INFO     | [GLPI_Tickets] Cartera detectada: (no válida)
+2026-07-13 14:25:57 | INFO     | [GLPI_Tickets] Motivo: Ninguna palabra clave de carteras coincide con los niveles de información
+2026-07-13 14:25:57 | INFO     | [GLPI_Tickets] Ticket 7513 ignorado.
+2026-07-13 14:25:57 | INFO     | [GLPI_Tickets] Cartera detectada: (no válida).
+2026-07-13 14:25:57 | INFO     | [GLPI_Tickets] Cartera solicitada: ALFIN.
+2026-07-13 14:25:57 | INFO     | [GLPI_Tickets] [3/4] Cargando e identificando ticket ID: 7511
+2026-07-13 14:25:57 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7511 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7511
+2026-07-13 14:25:59 | INFO     | [GLPI_Tickets] Detectados 1 enlace(s) de adjuntos en el ticket
+2026-07-13 14:25:59 | INFO     | [GLPI_Tickets] Ticket 7511 clasificado.
+2026-07-13 14:25:59 | INFO     | [GLPI_Tickets] Cartera detectada: ALFIN
+2026-07-13 14:25:59 | INFO     | [GLPI_Tickets] Motivo: Encontrado en campo personalizado 'Cartera' (Valor: 'Alfin')
+2026-07-13 14:25:59 | INFO     | [GLPI_Tickets] Ticket continuará procesamiento.
+2026-07-13 14:26:00 | INFO     | [GLPI_Tickets] Ticket procesado exitosamente: TicketInfo(ticket_id='7511', titulo='CALIFICAR MOVILES DE  ALFIN JULIO', descripcion='Creado:  hace 1 horas por  TORRES SUAREZ GEAN CARLOS\nCALIFICAR MOVILES DE ALFIN JULIO\n\nCALIFICAR MOVILES DE \xa0ALFIN JULIO', categoria='Carga de Base', estado='Nuevos', tipo='Solicitud', entidad='2', grupo='', tecnico='', solicitante='TORRES SUAREZ GEAN CARLOS', prioridad='Media', fecha_apertura='2026-07-13 12:00:00', fecha_modificacion='2026-07-13 12:42:35', fecha_vencimiento='', url_ticket='http://192.168.100.71/glpi/front/ticket.form.php?id=7511', cartera='Alfin', adjuntos=[Attachment(nombre='NUMEROS BLOQUEADOS.xlsx', url='/glpi/front/document.send.php?docid=10573&tickets_id=7511', extension='.xlsx', tamaño=162664, ruta_local='downloads\\2026\\07\\7511\\NUMEROS BLOQUEADOS.xlsx')])
+2026-07-13 14:26:00 | INFO     | [GLPI_Tickets] [4/4] Cargando e identificando ticket ID: 7497
+2026-07-13 14:26:00 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7497 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7497
+2026-07-13 14:26:02 | INFO     | [GLPI_Tickets] Detectados 2 enlace(s) de adjuntos en el ticket
+2026-07-13 14:26:02 | INFO     | [GLPI_Tickets] Ticket 7497 clasificado.
+2026-07-13 14:26:02 | INFO     | [GLPI_Tickets] Cartera detectada: DERRAMA
+2026-07-13 14:26:02 | INFO     | [GLPI_Tickets] Motivo: Encontrado en descripción (Valor: 'derrama')
+2026-07-13 14:26:02 | INFO     | [GLPI_Tickets] Ticket 7497 ignorado.
+2026-07-13 14:26:02 | INFO     | [GLPI_Tickets] Cartera detectada: DERRAMA.
+2026-07-13 14:26:02 | INFO     | [GLPI_Tickets] Cartera solicitada: ALFIN.
+2026-07-13 14:26:02 | INFO     | [GLPI_Tickets] 
+========== RESUMEN ==========
+Tickets encontrados: 4
+Tickets procesados: 1
+Descargas exitosas: 1
+Errores:            0
+Tiempo total:       17.95 segundos
+Tamaño descargado:  158.85 KB
+=============================
+
+2026-07-13 14:56:14 | INFO     | [GLPI_Tickets] Navegando al listado de tickets: http://192.168.100.71/glpi/front/ticket.php?is_deleted=0&criteria[0][field]=12&criteria[0][searchtype]=equals&criteria[0][value]=1&criteria[1][link]=AND&criteria[1][field]=15&criteria[1][searchtype]=contains&criteria[1][value]=2026-07-13
+2026-07-13 14:56:16 | INFO     | [GLPI_Tickets] Enlaces de tickets encontrados en la tabla: 3
+2026-07-13 14:56:16 | INFO     | [GLPI_Tickets] Lista unificada de IDs de tickets: ['7514', '7513', '7497']
+2026-07-13 14:56:16 | INFO     | [GLPI_Tickets] Se encontraron 3 ticket(s) Nuevos para procesar.
+2026-07-13 14:56:16 | INFO     | [GLPI_Tickets] [1/3] Cargando e identificando ticket ID: 7514
+2026-07-13 14:56:16 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7514 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7514
+2026-07-13 14:56:18 | INFO     | [GLPI_Tickets] Detectados 3 enlace(s) de adjuntos en el ticket
+2026-07-13 14:56:18 | INFO     | [GLPI_Tickets] Ticket 7514 clasificado.
+2026-07-13 14:56:18 | INFO     | [GLPI_Tickets] Cartera detectada: DUPREE
+2026-07-13 14:56:18 | INFO     | [GLPI_Tickets] Motivo: Encontrado en campo personalizado 'Cartera' (Valor: 'Dupree')
+2026-07-13 14:56:18 | INFO     | [GLPI_Tickets] Ticket continuará procesamiento.
+2026-07-13 14:56:20 | INFO     | [GLPI_Tickets] Ticket procesado exitosamente: TicketInfo(ticket_id='7514', titulo='SEARCH DUPREE', descripcion='Creado:  hace 2 horas por  YUPANQUI LOME GABRIELA RUBI\nSEARCH DUPREE\n\nCARGA SEARCH DUPREE REGULAR', categoria='Enriquecimiento de search', estado='Nuevos', tipo='Solicitud', entidad='2', grupo='', tecnico='', solicitante='YUPANQUI LOME GABRIELA RUBI', prioridad='Media', fecha_apertura='2026-07-13 12:46:18', fecha_modificacion='2026-07-13 12:46:26', fecha_vencimiento='', url_ticket='http://192.168.100.71/glpi/front/ticket.form.php?id=7514', cartera='Dupree', adjuntos=[Attachment(nombre='Equivalencia DNI buscado a RUC10.xlsx', url='/glpi/front/document.send.php?docid=10577&tickets_id=7514', extension='.xlsx', tamaño=9029, ruta_local='downloads\\2026\\07\\7514\\Equivalencia DNI buscado a RUC10.xlsx'), Attachment(nombre='Search Dupree Regular (09.07.2026) (RUC10) (Resultado).xlsx', url='/glpi/front/document.send.php?docid=10578&tickets_id=7514', extension='.xlsx', tamaño=23456, ruta_local='downloads\\2026\\07\\7514\\Search Dupree Regular (09.07.2026) (RUC10) (Resultado).xlsx'), Attachment(nombre='Search Dupree Regular (09.07.2026) (Resultado).xlsx', url='/glpi/front/document.send.php?docid=10579&tickets_id=7514', extension='.xlsx', tamaño=2096487, ruta_local='downloads\\2026\\07\\7514\\Search Dupree Regular (09.07.2026) (Resultado).xlsx')])
+2026-07-13 14:56:20 | INFO     | [GLPI_Tickets] [2/3] Cargando e identificando ticket ID: 7513
+2026-07-13 14:56:20 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7513 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7513
+2026-07-13 14:56:21 | INFO     | [GLPI_Tickets] Detectados 3 enlace(s) de adjuntos en el ticket
+2026-07-13 14:56:21 | INFO     | [GLPI_Tickets] Ticket 7513 clasificado.
+2026-07-13 14:56:21 | INFO     | [GLPI_Tickets] Cartera detectada: DUPREE
+2026-07-13 14:56:21 | INFO     | [GLPI_Tickets] Motivo: Encontrado en campo personalizado 'Cartera' (Valor: 'Dupree')
+2026-07-13 14:56:21 | INFO     | [GLPI_Tickets] Ticket continuará procesamiento.
+2026-07-13 14:56:25 | INFO     | [GLPI_Tickets] Ticket procesado exitosamente: TicketInfo(ticket_id='7513', titulo='SEARCH PESADA DUPREE', descripcion='Creado:  hace 2 horas por  YUPANQUI LOME GABRIELA RUBI\nSEARCH PESADA DUPREE\n\nestimados,\n\n\xa0\n\npor favor cargar search dupree pesada.', categoria='Enriquecimiento de search', estado='Nuevos', tipo='Solicitud', entidad='2', grupo='', tecnico='', solicitante='YUPANQUI LOME GABRIELA RUBI', prioridad='Media', fecha_apertura='2026-07-13 12:45:26', fecha_modificacion='2026-07-13 12:45:38', fecha_vencimiento='', url_ticket='http://192.168.100.71/glpi/front/ticket.form.php?id=7513', cartera='Dupree', adjuntos=[Attachment(nombre='Equivalencia de RUC10 a DNI Buscado.xlsx', url='/glpi/front/document.send.php?docid=10574&tickets_id=7513', extension='.xlsx', tamaño=9237, ruta_local='downloads\\2026\\07\\7513\\Equivalencia de RUC10 a DNI Buscado.xlsx'), Attachment(nombre='Search Dupree Pesada (08.07.2026) (RUC10) (Resultado).xlsx', url='/glpi/front/document.send.php?docid=10575&tickets_id=7513', extension='.xlsx', tamaño=31795, ruta_local='downloads\\2026\\07\\7513\\Search Dupree Pesada (08.07.2026) (RUC10) (Resultado).xlsx'), Attachment(nombre='Search Dupree Pesada (08.07.2026) (Resultado).xlsx', url='/glpi/front/document.send.php?docid=10576&tickets_id=7513', extension='.xlsx', tamaño=8918982, ruta_local='downloads\\2026\\07\\7513\\Search Dupree Pesada (08.07.2026) (Resultado).xlsx')])
+2026-07-13 14:56:25 | INFO     | [GLPI_Tickets] [3/3] Cargando e identificando ticket ID: 7497
+2026-07-13 14:56:25 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7497 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7497
+2026-07-13 14:56:27 | INFO     | [GLPI_Tickets] Detectados 2 enlace(s) de adjuntos en el ticket
+2026-07-13 14:56:27 | INFO     | [GLPI_Tickets] Ticket 7497 clasificado.
+2026-07-13 14:56:27 | INFO     | [GLPI_Tickets] Cartera detectada: DERRAMA
+2026-07-13 14:56:27 | INFO     | [GLPI_Tickets] Motivo: Encontrado en descripción (Valor: 'derrama')
+2026-07-13 14:56:27 | INFO     | [GLPI_Tickets] Ticket 7497 ignorado.
+2026-07-13 14:56:27 | INFO     | [GLPI_Tickets] Cartera detectada: DERRAMA.
+2026-07-13 14:56:27 | INFO     | [GLPI_Tickets] Cartera solicitada: DUPREE.
+2026-07-13 14:56:27 | INFO     | [GLPI_Tickets] 
+========== RESUMEN ==========
+Tickets encontrados: 3
+Tickets procesados: 2
+Descargas exitosas: 6
+Errores:            0
+Tiempo total:       21.06 segundos
+Tamaño descargado:  10829.09 KB
+=============================
+
+2026-07-14 08:54:42 | INFO     | [GLPI_Tickets] Navegando al listado de tickets: http://192.168.100.71/glpi/front/ticket.php?is_deleted=0&criteria[0][field]=12&criteria[0][searchtype]=equals&criteria[0][value]=1&criteria[1][link]=AND&criteria[1][field]=15&criteria[1][searchtype]=contains&criteria[1][value]=2026-07-14
+2026-07-14 08:54:44 | INFO     | [GLPI_Tickets] Enlaces de tickets encontrados en la tabla: 1
+2026-07-14 08:54:44 | INFO     | [GLPI_Tickets] Lista unificada de IDs de tickets: ['7541']
+2026-07-14 08:54:44 | INFO     | [GLPI_Tickets] Se encontraron 1 ticket(s) Nuevos para procesar.
+2026-07-14 08:54:44 | INFO     | [GLPI_Tickets] [1/1] Cargando e identificando ticket ID: 7541
+2026-07-14 08:54:44 | INFO     | [GLPI_Tickets] Procesando ticket ID: 7541 | URL: http://192.168.100.71/glpi/front/ticket.form.php?id=7541
+2026-07-14 08:54:47 | INFO     | [GLPI_Tickets] Detectados 1 enlace(s) de adjuntos en el ticket
+2026-07-14 08:54:47 | INFO     | [GLPI_Tickets] Ticket 7541 clasificado.
+2026-07-14 08:54:47 | INFO     | [GLPI_Tickets] Cartera detectada: MAF
+2026-07-14 08:54:47 | INFO     | [GLPI_Tickets] Motivo: Encontrado en campo personalizado 'Cartera' (Valor: 'MAF')
+2026-07-14 08:54:47 | INFO     | [GLPI_Tickets] Ticket continuará procesamiento.
+2026-07-14 08:54:47 | INFO     | [GLPI_Tickets] Ticket procesado exitosamente: TicketInfo(ticket_id='7541', titulo='Nuevos AVAL 13.07.2026 ciclo 18 de Julio', descripcion='Creado:  hace 9 minutos por  CAPISTRANO LLAULLIPOMA ARMANDO DAVID\nNuevos AVAL 13.07.2026 ciclo 18 de Julio\n\nFavor cargar la nueva asignación\xa0correspondiente al ciclo 18 de julio para ser incluido en la gestión.', categoria='Carga de Base', estado='Nuevos', tipo='Solicitud', entidad='2', grupo='', tecnico='', solicitante='CAPISTRANO LLAULLIPOMA ARMANDO DAVID', prioridad='Media', fecha_apertura='2026-07-14 08:44:06', fecha_modificacion='2026-07-14 08:45:36', fecha_vencimiento='', url_ticket='http://192.168.100.71/glpi/front/ticket.form.php?id=7541', cartera='MAF', adjuntos=[Attachment(nombre='Nuevos AVAL 13.07.2026 ciclo 18 de julio.xlsx', url='/glpi/front/document.send.php?docid=10626&tickets_id=7541', extension='.xlsx', tamaño=10779, ruta_local='downloads\\2026\\07\\7541\\Nuevos AVAL 13.07.2026 ciclo 18 de julio.xlsx')])
+2026-07-14 08:54:48 | INFO     | [GLPI_Tickets] 
+========== RESUMEN ==========
+Tickets encontrados: 1
+Tickets procesados: 1
+Descargas exitosas: 1
+Errores:            0
+Tiempo total:       13.77 segundos
+Tamaño descargado:  10.53 KB
+=============================
+

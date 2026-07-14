@@ -1,0 +1,135 @@
+2026-07-10 11:04:16 | INFO     | [GLPI_Auth] Abriendo login: http://192.168.100.71/glpi/front/login.php
+2026-07-10 11:04:17 | INFO     | [GLPI_Auth] Esperando usuario
+2026-07-10 11:04:17 | INFO     | [GLPI_Auth] Usuario encontrado
+2026-07-10 11:04:17 | INFO     | [GLPI_Auth] Contraseña encontrada
+2026-07-10 11:04:17 | INFO     | [GLPI_Auth] Enviando formulario
+2026-07-10 11:04:18 | INFO     | [GLPI_Auth] Esperando navegación
+2026-07-10 11:04:23 | INFO     | [GLPI_Auth] URL antes del login: http://192.168.100.71/glpi/index.php?error=1
+2026-07-10 11:04:23 | INFO     | [GLPI_Auth] URL después del login: http://192.168.100.71/glpi/front/central.php
+2026-07-10 11:04:23 | INFO     | [GLPI_Auth] Login exitoso
+2026-07-10 11:51:24 | INFO     | [GLPI_Auth] Abriendo login: http://192.168.100.71/glpi/front/login.php
+2026-07-10 11:51:25 | INFO     | [GLPI_Auth] Esperando usuario
+2026-07-10 11:51:25 | INFO     | [GLPI_Auth] Usuario encontrado
+2026-07-10 11:51:25 | INFO     | [GLPI_Auth] Contraseña encontrada
+2026-07-10 11:51:25 | INFO     | [GLPI_Auth] Enviando formulario
+2026-07-10 11:51:26 | INFO     | [GLPI_Auth] Esperando navegación
+2026-07-10 11:51:31 | INFO     | [GLPI_Auth] URL antes del login: http://192.168.100.71/glpi/index.php?error=1
+2026-07-10 11:51:31 | INFO     | [GLPI_Auth] URL después del login: http://192.168.100.71/glpi/front/central.php
+2026-07-10 11:51:31 | INFO     | [GLPI_Auth] Login exitoso
+2026-07-10 12:34:17 | INFO     | [GLPI_Auth] Abriendo login: http://192.168.100.71/glpi/front/login.php
+2026-07-10 12:34:19 | INFO     | [GLPI_Auth] Esperando usuario
+2026-07-10 12:34:19 | INFO     | [GLPI_Auth] Usuario encontrado
+2026-07-10 12:34:19 | INFO     | [GLPI_Auth] Contraseña encontrada
+2026-07-10 12:34:19 | INFO     | [GLPI_Auth] Enviando formulario
+2026-07-10 12:34:20 | INFO     | [GLPI_Auth] Esperando navegación
+2026-07-10 12:34:24 | INFO     | [GLPI_Auth] URL antes del login: http://192.168.100.71/glpi/index.php?error=1
+2026-07-10 12:34:24 | INFO     | [GLPI_Auth] URL después del login: http://192.168.100.71/glpi/front/central.php
+2026-07-10 12:34:24 | INFO     | [GLPI_Auth] Login exitoso
+2026-07-10 12:38:33 | INFO     | [GLPI_Auth] Abriendo login: http://192.168.100.71/glpi/front/login.php
+2026-07-10 12:38:34 | INFO     | [GLPI_Auth] Esperando usuario
+2026-07-10 12:38:34 | INFO     | [GLPI_Auth] Usuario encontrado
+2026-07-10 12:38:34 | INFO     | [GLPI_Auth] Contraseña encontrada
+2026-07-10 12:38:34 | INFO     | [GLPI_Auth] Enviando formulario
+2026-07-10 12:38:35 | INFO     | [GLPI_Auth] Esperando navegación
+2026-07-10 12:38:39 | INFO     | [GLPI_Auth] URL antes del login: http://192.168.100.71/glpi/index.php?error=1
+2026-07-10 12:38:39 | INFO     | [GLPI_Auth] URL después del login: http://192.168.100.71/glpi/front/central.php
+2026-07-10 12:38:39 | INFO     | [GLPI_Auth] Login exitoso
+2026-07-13 11:37:32 | INFO     | [GLPI_Auth] Abriendo login: http://192.168.100.71/glpi/front/login.php
+2026-07-13 11:37:34 | INFO     | [GLPI_Auth] Esperando usuario
+2026-07-13 11:37:34 | INFO     | [GLPI_Auth] Usuario encontrado
+2026-07-13 11:37:34 | INFO     | [GLPI_Auth] Contraseña encontrada
+2026-07-13 11:37:34 | INFO     | [GLPI_Auth] Enviando formulario
+2026-07-13 11:37:35 | INFO     | [GLPI_Auth] Esperando navegación
+2026-07-13 11:37:39 | INFO     | [GLPI_Auth] URL antes del login: http://192.168.100.71/glpi/index.php?error=1
+2026-07-13 11:37:39 | INFO     | [GLPI_Auth] URL después del login: http://192.168.100.71/glpi/front/central.php
+2026-07-13 11:37:39 | INFO     | [GLPI_Auth] Login exitoso
+2026-07-13 12:01:01 | INFO     | [GLPI_Auth] Abriendo login: http://192.168.100.71/glpi/front/login.php
+2026-07-13 12:01:03 | INFO     | [GLPI_Auth] Esperando usuario
+2026-07-13 12:01:03 | INFO     | [GLPI_Auth] Usuario encontrado
+2026-07-13 12:01:03 | INFO     | [GLPI_Auth] Contraseña encontrada
+2026-07-13 12:01:03 | INFO     | [GLPI_Auth] Enviando formulario
+2026-07-13 12:01:04 | INFO     | [GLPI_Auth] Esperando navegación
+2026-07-13 12:01:09 | INFO     | [GLPI_Auth] URL antes del login: http://192.168.100.71/glpi/index.php?error=1
+2026-07-13 12:01:09 | INFO     | [GLPI_Auth] URL después del login: http://192.168.100.71/glpi/front/central.php
+2026-07-13 12:01:09 | INFO     | [GLPI_Auth] Login exitoso
+2026-07-13 12:37:12 | INFO     | [GLPI_Auth] Abriendo login: http://192.168.100.71/glpi/front/login.php
+2026-07-13 12:37:13 | INFO     | [GLPI_Auth] Esperando usuario
+2026-07-13 12:37:13 | INFO     | [GLPI_Auth] Usuario encontrado
+2026-07-13 12:37:13 | INFO     | [GLPI_Auth] Contraseña encontrada
+2026-07-13 12:37:13 | INFO     | [GLPI_Auth] Enviando formulario
+2026-07-13 12:37:14 | INFO     | [GLPI_Auth] Esperando navegación
+2026-07-13 12:37:19 | INFO     | [GLPI_Auth] URL antes del login: http://192.168.100.71/glpi/index.php?error=1
+2026-07-13 12:37:19 | INFO     | [GLPI_Auth] URL después del login: http://192.168.100.71/glpi/front/central.php
+2026-07-13 12:37:19 | INFO     | [GLPI_Auth] Login exitoso
+2026-07-13 12:51:07 | INFO     | [GLPI_Auth] Abriendo login: http://192.168.100.71/glpi/front/login.php
+2026-07-13 12:51:09 | INFO     | [GLPI_Auth] Esperando usuario
+2026-07-13 12:51:09 | INFO     | [GLPI_Auth] Usuario encontrado
+2026-07-13 12:51:09 | INFO     | [GLPI_Auth] Contraseña encontrada
+2026-07-13 12:51:09 | INFO     | [GLPI_Auth] Enviando formulario
+2026-07-13 12:51:10 | INFO     | [GLPI_Auth] Esperando navegación
+2026-07-13 12:51:14 | INFO     | [GLPI_Auth] URL antes del login: http://192.168.100.71/glpi/index.php?error=1
+2026-07-13 12:51:14 | INFO     | [GLPI_Auth] URL después del login: http://192.168.100.71/glpi/front/central.php
+2026-07-13 12:51:14 | INFO     | [GLPI_Auth] Login exitoso
+2026-07-13 13:06:21 | INFO     | [GLPI_Auth] Abriendo login: http://192.168.100.71/glpi/front/login.php
+2026-07-13 13:06:22 | INFO     | [GLPI_Auth] Esperando usuario
+2026-07-13 13:06:22 | INFO     | [GLPI_Auth] Usuario encontrado
+2026-07-13 13:06:22 | INFO     | [GLPI_Auth] Contraseña encontrada
+2026-07-13 13:06:22 | INFO     | [GLPI_Auth] Enviando formulario
+2026-07-13 13:06:23 | INFO     | [GLPI_Auth] Esperando navegación
+2026-07-13 13:06:27 | INFO     | [GLPI_Auth] URL antes del login: http://192.168.100.71/glpi/index.php?error=1
+2026-07-13 13:06:27 | INFO     | [GLPI_Auth] URL después del login: http://192.168.100.71/glpi/front/central.php
+2026-07-13 13:06:27 | INFO     | [GLPI_Auth] Login exitoso
+2026-07-13 13:21:49 | INFO     | [GLPI_Auth] Abriendo login: http://192.168.100.71/glpi/front/login.php
+2026-07-13 13:21:51 | INFO     | [GLPI_Auth] Esperando usuario
+2026-07-13 13:21:51 | INFO     | [GLPI_Auth] Usuario encontrado
+2026-07-13 13:21:51 | INFO     | [GLPI_Auth] Contraseña encontrada
+2026-07-13 13:21:51 | INFO     | [GLPI_Auth] Enviando formulario
+2026-07-13 13:21:51 | INFO     | [GLPI_Auth] Esperando navegación
+2026-07-13 13:21:56 | INFO     | [GLPI_Auth] URL antes del login: http://192.168.100.71/glpi/index.php?error=1
+2026-07-13 13:21:56 | INFO     | [GLPI_Auth] URL después del login: http://192.168.100.71/glpi/front/central.php
+2026-07-13 13:21:56 | INFO     | [GLPI_Auth] Login exitoso
+2026-07-13 13:22:30 | INFO     | [GLPI_Auth] Abriendo login: http://192.168.100.71/glpi/front/login.php
+2026-07-13 13:22:32 | INFO     | [GLPI_Auth] Esperando usuario
+2026-07-13 13:22:32 | INFO     | [GLPI_Auth] Usuario encontrado
+2026-07-13 13:22:32 | INFO     | [GLPI_Auth] Contraseña encontrada
+2026-07-13 13:22:32 | INFO     | [GLPI_Auth] Enviando formulario
+2026-07-13 13:22:32 | INFO     | [GLPI_Auth] Esperando navegación
+2026-07-13 13:22:36 | INFO     | [GLPI_Auth] URL antes del login: http://192.168.100.71/glpi/index.php?error=1
+2026-07-13 13:22:36 | INFO     | [GLPI_Auth] URL después del login: http://192.168.100.71/glpi/front/central.php
+2026-07-13 13:22:36 | INFO     | [GLPI_Auth] Login exitoso
+2026-07-13 13:57:25 | INFO     | [GLPI_Auth] Abriendo login: http://192.168.100.71/glpi/front/login.php
+2026-07-13 13:57:26 | INFO     | [GLPI_Auth] Esperando usuario
+2026-07-13 13:57:26 | INFO     | [GLPI_Auth] Usuario encontrado
+2026-07-13 13:57:27 | INFO     | [GLPI_Auth] Contraseña encontrada
+2026-07-13 13:57:27 | INFO     | [GLPI_Auth] Enviando formulario
+2026-07-13 13:57:27 | INFO     | [GLPI_Auth] Esperando navegación
+2026-07-13 13:57:31 | INFO     | [GLPI_Auth] URL antes del login: http://192.168.100.71/glpi/index.php?error=1
+2026-07-13 13:57:31 | INFO     | [GLPI_Auth] URL después del login: http://192.168.100.71/glpi/front/central.php
+2026-07-13 13:57:31 | INFO     | [GLPI_Auth] Login exitoso
+2026-07-13 14:25:45 | INFO     | [GLPI_Auth] Abriendo login: http://192.168.100.71/glpi/front/login.php
+2026-07-13 14:25:47 | INFO     | [GLPI_Auth] Esperando usuario
+2026-07-13 14:25:47 | INFO     | [GLPI_Auth] Usuario encontrado
+2026-07-13 14:25:47 | INFO     | [GLPI_Auth] Contraseña encontrada
+2026-07-13 14:25:47 | INFO     | [GLPI_Auth] Enviando formulario
+2026-07-13 14:25:48 | INFO     | [GLPI_Auth] Esperando navegación
+2026-07-13 14:25:52 | INFO     | [GLPI_Auth] URL antes del login: http://192.168.100.71/glpi/index.php?error=1
+2026-07-13 14:25:52 | INFO     | [GLPI_Auth] URL después del login: http://192.168.100.71/glpi/front/central.php
+2026-07-13 14:25:52 | INFO     | [GLPI_Auth] Login exitoso
+2026-07-13 14:56:07 | INFO     | [GLPI_Auth] Abriendo login: http://192.168.100.71/glpi/front/login.php
+2026-07-13 14:56:09 | INFO     | [GLPI_Auth] Esperando usuario
+2026-07-13 14:56:09 | INFO     | [GLPI_Auth] Usuario encontrado
+2026-07-13 14:56:09 | INFO     | [GLPI_Auth] Contraseña encontrada
+2026-07-13 14:56:09 | INFO     | [GLPI_Auth] Enviando formulario
+2026-07-13 14:56:10 | INFO     | [GLPI_Auth] Esperando navegación
+2026-07-13 14:56:14 | INFO     | [GLPI_Auth] URL antes del login: http://192.168.100.71/glpi/index.php?error=1
+2026-07-13 14:56:14 | INFO     | [GLPI_Auth] URL después del login: http://192.168.100.71/glpi/front/central.php
+2026-07-13 14:56:14 | INFO     | [GLPI_Auth] Login exitoso
+2026-07-14 08:54:35 | INFO     | [GLPI_Auth] Abriendo login: http://192.168.100.71/glpi/front/login.php
+2026-07-14 08:54:37 | INFO     | [GLPI_Auth] Esperando usuario
+2026-07-14 08:54:37 | INFO     | [GLPI_Auth] Usuario encontrado
+2026-07-14 08:54:37 | INFO     | [GLPI_Auth] Contraseña encontrada
+2026-07-14 08:54:37 | INFO     | [GLPI_Auth] Enviando formulario
+2026-07-14 08:54:38 | INFO     | [GLPI_Auth] Esperando navegación
+2026-07-14 08:54:42 | INFO     | [GLPI_Auth] URL antes del login: http://192.168.100.71/glpi/index.php?error=1
+2026-07-14 08:54:42 | INFO     | [GLPI_Auth] URL después del login: http://192.168.100.71/glpi/front/central.php
+2026-07-14 08:54:42 | INFO     | [GLPI_Auth] Login exitoso

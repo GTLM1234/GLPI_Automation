@@ -1,0 +1,3963 @@
+<div class="itil-right-side col-12 col-lg-4 mt-0 mt-lg-n1 card-footer p-0 rounded-0" data-select2-id="75">
+                     
+
+   
+
+
+<form method="POST" action="/glpi/front/ticket.form.php?id=7362" enctype="application/x-www-form-urlencoded" data-track-changes="true" id="itil-form" class="" data-submit-once="">
+          <input type="hidden" name="id" value="7362">
+      <input type="hidden" name="_glpi_csrf_token" value="d3a14e7e9c6a5dfb2844e92963e1faa6d9b3da053a4ae775c2ea88b3f3d3c699">
+   <input type="hidden" name="_skip_default_actor" value="1">
+
+         <input type="hidden" name="_tickettemplate" value="1">
+            <input type="hidden" name="_predefined_fields" value="eJyLjgUAARUAuQ==">
+   
+   
+   
+   
+   
+         
+      
+   
+   
+                  
+
+
+<div class="accordion open accordion-flush" id="itil-data">
+      <div class="accordion-item">
+      <h2 class="accordion-header" id="heading-main-item">
+         <button class="accordion-button " type="button" data-bs-toggle="collapse" data-bs-target="#item-main" aria-expanded="true" aria-controls="ticket-main">
+            <i class="ti ti-alert-circle me-1 item-icon"></i>
+            <span class="status-recall">
+                <i class="itilstatus fas fa-circle new me-1" title="" data-bs-toggle="tooltip" data-bs-original-title="Nuevos" aria-label="Nuevos"></i>
+            </span>
+            <span class="item-title">
+                Caso
+            </span>
+         </button>
+      </h2>
+      <div id="item-main" class="accordion-collapse collapse show" aria-labelledby="heading-main-item" data-select2-id="item-main">
+         <div class="accordion-body row m-0 mt-n2" data-select2-id="74">
+
+            
+
+                                             
+                     
+   
+                     
+                              
+   
+         
+                        
+   
+            
+            
+   <div class="form-field row col-12 d-flex align-items-center mb-2">
+          
+      
+      
+      
+   <label class="col-form-label col-xxl-4 text-xxl-end" for="_924272649">
+      Entidad
+      
+      
+      
+   </label>
+
+            <div class="col-xxl-8  field-container">
+                              <span class="glpi-badge" title="Aval Peru &gt; Base de Datos"><span class="text-nowrap text-muted">Aval Peru</span><i class="fas fa-caret-right mx-1"></i><a href="/glpi/front/entity.form.php?id=2" title="Aval Peru &gt; Base de Datos">Base de Datos</a></span>
+                  
+         
+      </div>
+   </div>
+
+                  
+               
+                           
+                     
+   
+      
+   
+                     
+                              
+   
+         
+                        
+   
+            
+            
+   <div class="form-field row col-12  mb-2">
+          
+      
+      
+      
+   <label class="col-form-label col-xxl-4 text-xxl-end" for="date_822163601">
+      Fecha de apertura
+      
+      
+      
+   </label>
+
+            <div class="col-xxl-8  field-container">
+                  
+                              
+   <div class="input-group flex-grow-1 flatpickr" id="date_822163601">
+                  <input type="hidden" class="form-control rounded-start ps-2 flatpickr-input" data-input="" name="date" value="2026-07-07 11:21:17"><input class="form-control rounded-start ps-2   form-control input" placeholder="" tabindex="0" type="text">
+               <i class="input-group-text far fa-calendar-alt" data-toggle="" role="button"></i>
+         </div>
+
+      <script>
+      $(function() {
+         $('#date_822163601').flatpickr({
+            altInput: true,
+            dateFormat: 'Y-m-d H:i:S',
+            altFormat: 'd-m-Y H:i:S',
+            enableTime: true,
+            wrap: true,
+            enableSeconds: true,
+            weekNumbers: true,
+            time_24hr: true,
+            allowInput: true,
+            clickOpens: true,
+            locale: getFlatPickerLocale('es', '419'),
+            onClose(dates, currentdatestring, picker) {
+               picker.setDate(picker.altInput.value, true, picker.config.altFormat)
+            },
+            plugins: [
+               CustomFlatpickrButtons()
+            ]
+         });
+      });
+      </script>
+   
+         
+      </div>
+   </div>
+
+                  
+
+
+            
+            
+            
+                                                                                             
+   
+                     
+                              
+   
+         
+                        
+   
+            
+            
+   <div class="form-field row col-12  mb-2">
+          
+               
+      
+      
+   <label class="col-form-label col-xxl-4 text-xxl-end" for="type_2003981863">
+      Tipo
+      
+      <span class="required">*</span>
+      
+   </label>
+
+            <div class="col-xxl-8  field-container">
+         <select name="type" id="dropdown_type1777685022" class="form-select select2-hidden-accessible" onchange="reloadCategory()" size="1" data-select2-id="dropdown_type1777685022" tabindex="-1" aria-hidden="true"><option value="1">Incidente</option><option value="2" selected="" data-select2-id="47">Solicitud</option></select><span class="select2 select2-container select2-container--default" dir="ltr" data-select2-id="46" style="width: 100%;"><span class="selection"><span class="select2-selection select2-selection--single" role="combobox" aria-haspopup="true" aria-expanded="false" tabindex="0" aria-disabled="false" aria-labelledby="select2-dropdown_type1777685022-container"><span class="select2-selection__rendered" id="select2-dropdown_type1777685022-container" role="textbox" aria-readonly="true" title="Solicitud"><span>Solicitud</span></span><span class="select2-selection__arrow" role="presentation"><b role="presentation"></b></span></span></span><span class="dropdown-wrapper" aria-hidden="true"></span></span><script type="text/javascript">
+//<![CDATA[
+
+$(function() {
+         const select2_el = $('#dropdown_type1777685022').select2({
+            
+            width: '100%',
+            dropdownAutoWidth: true,
+            dropdownParent: $('#dropdown_type1777685022').closest('div.modal, div.dropdown-menu, body'),
+            quietMillis: 100,
+            minimumResultsForSearch: 10,
+            matcher: function(params, data) {
+               // store last search in the global var
+               query = params;
+
+               // If there are no search terms, return all of the data
+               if ($.trim(params.term) === '') {
+                  return data;
+               }
+
+               var searched_term = getTextWithoutDiacriticalMarks(params.term);
+               var data_text = typeof(data.text) === 'string'
+                  ? getTextWithoutDiacriticalMarks(data.text)
+                  : '';
+               var select2_fuzzy_opts = {
+                  pre: '<span class="select2-rendered__match">',
+                  post: '</span>',
+               };
+
+               if (data_text.indexOf('>') !== -1 || data_text.indexOf('<') !== -1) {
+                  // escape text, if it contains chevrons (can already be escaped prior to this point :/)
+                  data_text = jQuery.fn.select2.defaults.defaults.escapeMarkup(data_text);
+               }
+
+               // Skip if there is no 'children' property
+               if (typeof data.children === 'undefined') {
+                  var match  = fuzzy.match(searched_term, data_text, select2_fuzzy_opts);
+                  if (match == null) {
+                     return false;
+                  }
+                  data.rendered_text = match.rendered_text;
+                  data.score = match.score;
+                  return data;
+               }
+
+               // `data.children` contains the actual options that we are matching against
+               // also check in `data.text` (optgroup title)
+               var filteredChildren = [];
+
+               $.each(data.children, function (idx, child) {
+                  var child_text = typeof(child.text) === 'string'
+                     ? getTextWithoutDiacriticalMarks(child.text)
+                     : '';
+
+                  if (child_text.indexOf('>') !== -1 || child_text.indexOf('<') !== -1) {
+                     // escape text, if it contains chevrons (can already be escaped prior to this point :/)
+                     child_text = jQuery.fn.select2.defaults.defaults.escapeMarkup(child_text);
+                  }
+
+                  var match_child = fuzzy.match(searched_term, child_text, select2_fuzzy_opts);
+                  var match_text  = fuzzy.match(searched_term, data_text, select2_fuzzy_opts);
+                  if (match_child !== null || match_text !== null) {
+                     if (match_text !== null) {
+                        data.score         = match_text.score;
+                        data.rendered_text = match_text.rendered;
+                     }
+
+                     if (match_child !== null) {
+                        child.score         = match_child.score;
+                        child.rendered_text = match_child.rendered;
+                     }
+                     filteredChildren.push(child);
+                  }
+               });
+
+               // If we matched any of the group's children, then set the matched children on the group
+               // and return the group object
+               if (filteredChildren.length) {
+                  var modifiedData = $.extend({}, data, true);
+                  modifiedData.children = filteredChildren;
+
+                  // You can return modified objects from here
+                  // This includes matching the `children` how you want in nested data sets
+                  return modifiedData;
+               }
+
+               // Return `null` if the term should not be displayed
+               return null;
+            },
+            templateResult: templateResult,
+            templateSelection: templateSelection,
+         })
+         .bind('setValue', function(e, value) {
+            $('#dropdown_type1777685022').val(value).trigger('change');
+         })
+         $('label[for=dropdown_type1777685022]').on('click', function(){ $('#dropdown_type1777685022').select2('open'); });
+         $('#dropdown_type1777685022').on('select2:open', function(e){
+            const search_input = document.querySelector(`.select2-search__field[aria-controls='select2-${e.target.id}-results']`);
+            if (search_input) {
+               search_input.focus();
+            }
+         });
+      });
+
+//]]>
+</script>
+         
+      </div>
+   </div>
+
+                  
+            
+                                                                                                                                                   <span id="category_block_1258748415">
+                               
+   
+   
+            
+   
+                     
+                              
+   
+         
+                        
+   
+            
+            
+   <div class="form-field row col-12  mb-2">
+          
+               
+      
+      
+   <label class="col-form-label col-xxl-4 text-xxl-end" for="dropdown_itilcategories_id_345994297">
+      Categoría
+      
+      <span class="required">*</span>
+      
+   </label>
+
+            <div class="col-xxl-8  field-container">
+               <div class="btn-group btn-group-sm" role="group" style="width: 100%"><script type="text/javascript">
+//<![CDATA[
+
+$(function() {
+         var params_dropdown_itilcategories_id345994297 = {multiple: 0,
+values: [],
+valuesnames: [],
+display_emptychoice: 0,
+specific_tags: {"required":true},
+itemtype: "ITILCategory",
+displaywith: [],
+emptylabel: "-----",
+condition: "341a036ab8bae7f31c6f4cd2ade93e2ceea80951",
+used: [],
+toadd: [],
+entity_restrict: 2,
+permit_select_parent: 0,
+class: "form-select",
+_idor_token: "dfb5dcc79780fe686064801f5e6d365f9d807febc8b4d8755ed03c5468dd256d",
+order: null,
+};
+
+         const select2_el = $('#dropdown_itilcategories_id345994297').select2({
+            width: 'calc(100% - ((1 * 0.9em) + (18px * 1)))',
+            multiple: '',
+            placeholder: "",
+            allowClear: false,
+            minimumInputLength: 0,
+            quietMillis: 100,
+            dropdownAutoWidth: true,
+            dropdownParent: $('#dropdown_itilcategories_id345994297').closest('div.modal, div.dropdown-menu, body'),
+            minimumResultsForSearch: 10,
+            ajax: {
+               url: '/glpi/ajax/getDropdownValue.php',
+               dataType: 'json',
+               type: 'POST',
+               data: function (params) {
+                  query = params;
+                  return $.extend({}, params_dropdown_itilcategories_id345994297, {
+                     searchText: params.term,
+                     page_limit: 100, // page size
+                     page: params.page || 1, // page number
+                  });
+               },
+               processResults: function (data, params) {
+                  params.page = params.page || 1;
+                  var more = (data.count >= 100);
+
+                  return {
+                     results: data.results,
+                     pagination: {
+                           more: more
+                     }
+                  };
+               }
+            },
+            templateResult: templateResult,
+            templateSelection: templateSelection
+         })
+         .bind('setValue', function(e, value) {
+            $.ajax('/glpi/ajax/getDropdownValue.php', {
+               data: $.extend({}, params_dropdown_itilcategories_id345994297, {
+                  _one_id: value,
+               }),
+               dataType: 'json',
+               type: 'POST',
+            }).done(function(data) {
+
+               var iterate_options = function(options, value) {
+                  var to_return = false;
+                  $.each(options, function(index, option) {
+                     if (option.hasOwnProperty('id')
+                         && option.id == value) {
+                        to_return = option;
+                        return false; // act as break;
+                     }
+
+                     if (option.hasOwnProperty('children')) {
+                        to_return = iterate_options(option.children, value);
+                     }
+                  });
+
+                  return to_return;
+               };
+
+               var option = iterate_options(data.results, value);
+               if (option !== false) {
+                  var newOption = new Option(option.text, option.id, true, true);
+                   $('#dropdown_itilcategories_id345994297').append(newOption).trigger('change');
+               }
+            });
+         });
+          $('label[for=dropdown_itilcategories_id345994297]').on('click', function(){ $('#dropdown_itilcategories_id345994297').select2('open'); }); $('#dropdown_itilcategories_id345994297').on('select2:open', function(e){    const search_input = document.querySelector(`.select2-search__field[aria-controls='select2-${e.target.id}-results']`);    if (search_input) {       search_input.focus();    } });});
+
+//]]>
+</script><select name="itilcategories_id" id="dropdown_itilcategories_id345994297" required="1" class="form-select select2-hidden-accessible" data-select2-id="dropdown_itilcategories_id345994297" tabindex="-1" aria-hidden="true"><option value="27" selected="selected" data-select2-id="49">Carga de Base</option></select><span class="select2 select2-container select2-container--default" dir="ltr" data-select2-id="48" style="width: calc(100% - 0.9em - 18px);"><span class="selection"><span class="select2-selection select2-selection--single" role="combobox" aria-haspopup="true" aria-expanded="false" tabindex="0" aria-disabled="false" aria-labelledby="select2-dropdown_itilcategories_id345994297-container"><span class="select2-selection__rendered" id="select2-dropdown_itilcategories_id345994297-container" role="textbox" aria-readonly="true" title="Carga de Base"><span>Carga de Base</span></span><span class="select2-selection__arrow" role="presentation"><b role="presentation"></b></span></span></span><span class="dropdown-wrapper" aria-hidden="true"></span></span> <script type="text/javascript">$(function() {$('#dropdown_itilcategories_id345994297').on(
+               'change',
+               function(event) {$('#comment_itilcategories_id345994297').load('/glpi/ajax/comments.php'
+)
+});
+});</script><span id="tooltip1150963871" class="fas btn btn-outline-secondary fa-info fa-fw" data-hasqtip="12"></span><div id="comment_itilcategories_id345994297" class="tooltip-invisible"><span class="b">Nombre completo</span>: Carga de Base<br><span class="b">&nbsp;Comentarios&nbsp;</span></div><script type="text/javascript">
+//<![CDATA[
+
+$(function(){$('#tooltip1150963871').qtip({
+         position: { viewport: $(window) },
+         content: {text: $('#comment_itilcategories_id345994297')}, style: { classes: 'qtip-shadow qtip-bootstrap'}, hide: {
+                  fixed: true,
+                  delay: 200,
+                  leave: false,
+                  when: { event: 'unfocus' }
+                }});});
+
+//]]>
+</script></div>
+   
+         
+      </div>
+   </div>
+
+                  
+   
+            </span>
+
+            
+
+   
+   
+   
+                     
+                              
+   
+         
+                        
+   
+            
+            
+   <div class="form-field row col-12  mb-2">
+          
+      
+      
+      
+   <label class="col-form-label col-xxl-4 text-xxl-end" for="status_1871950901">
+      Estados
+      
+      
+      
+   </label>
+
+            <div class="col-xxl-8  field-container">
+               <select name="status" id="dropdown_status1171977617" class="form-select select2-hidden-accessible" size="1" data-select2-id="dropdown_status1171977617" tabindex="-1" aria-hidden="true"><option value="1" selected="" data-select2-id="51">Nuevos</option><option value="2">En curso (asignada)</option><option value="3">En curso (planificada)</option><option value="4">En espera</option><option value="5">Resuelto</option><option value="6">Cerrado</option></select><span class="select2 select2-container select2-container--default" dir="ltr" data-select2-id="50" style="width: 100%;"><span class="selection"><span class="select2-selection select2-selection--single" role="combobox" aria-haspopup="true" aria-expanded="false" tabindex="0" aria-disabled="false" aria-labelledby="select2-dropdown_status1171977617-container"><span class="select2-selection__rendered" id="select2-dropdown_status1171977617-container" role="textbox" aria-readonly="true" title="Nuevos"><span><i class="itilstatus new fas fa-circle"></i> Nuevos</span></span><span class="select2-selection__arrow" role="presentation"><b role="presentation"></b></span></span></span><span class="dropdown-wrapper" aria-hidden="true"></span></span><script type="text/javascript">
+//<![CDATA[
+
+$(function() {
+         const select2_el = $('#dropdown_status1171977617').select2({
+            
+            width: '100%',
+            dropdownAutoWidth: true,
+            dropdownParent: $('#dropdown_status1171977617').closest('div.modal, div.dropdown-menu, body'),
+            quietMillis: 100,
+            minimumResultsForSearch: 10,
+            matcher: function(params, data) {
+               // store last search in the global var
+               query = params;
+
+               // If there are no search terms, return all of the data
+               if ($.trim(params.term) === '') {
+                  return data;
+               }
+
+               var searched_term = getTextWithoutDiacriticalMarks(params.term);
+               var data_text = typeof(data.text) === 'string'
+                  ? getTextWithoutDiacriticalMarks(data.text)
+                  : '';
+               var select2_fuzzy_opts = {
+                  pre: '<span class="select2-rendered__match">',
+                  post: '</span>',
+               };
+
+               if (data_text.indexOf('>') !== -1 || data_text.indexOf('<') !== -1) {
+                  // escape text, if it contains chevrons (can already be escaped prior to this point :/)
+                  data_text = jQuery.fn.select2.defaults.defaults.escapeMarkup(data_text);
+               }
+
+               // Skip if there is no 'children' property
+               if (typeof data.children === 'undefined') {
+                  var match  = fuzzy.match(searched_term, data_text, select2_fuzzy_opts);
+                  if (match == null) {
+                     return false;
+                  }
+                  data.rendered_text = match.rendered_text;
+                  data.score = match.score;
+                  return data;
+               }
+
+               // `data.children` contains the actual options that we are matching against
+               // also check in `data.text` (optgroup title)
+               var filteredChildren = [];
+
+               $.each(data.children, function (idx, child) {
+                  var child_text = typeof(child.text) === 'string'
+                     ? getTextWithoutDiacriticalMarks(child.text)
+                     : '';
+
+                  if (child_text.indexOf('>') !== -1 || child_text.indexOf('<') !== -1) {
+                     // escape text, if it contains chevrons (can already be escaped prior to this point :/)
+                     child_text = jQuery.fn.select2.defaults.defaults.escapeMarkup(child_text);
+                  }
+
+                  var match_child = fuzzy.match(searched_term, child_text, select2_fuzzy_opts);
+                  var match_text  = fuzzy.match(searched_term, data_text, select2_fuzzy_opts);
+                  if (match_child !== null || match_text !== null) {
+                     if (match_text !== null) {
+                        data.score         = match_text.score;
+                        data.rendered_text = match_text.rendered;
+                     }
+
+                     if (match_child !== null) {
+                        child.score         = match_child.score;
+                        child.rendered_text = match_child.rendered;
+                     }
+                     filteredChildren.push(child);
+                  }
+               });
+
+               // If we matched any of the group's children, then set the matched children on the group
+               // and return the group object
+               if (filteredChildren.length) {
+                  var modifiedData = $.extend({}, data, true);
+                  modifiedData.children = filteredChildren;
+
+                  // You can return modified objects from here
+                  // This includes matching the `children` how you want in nested data sets
+                  return modifiedData;
+               }
+
+               // Return `null` if the term should not be displayed
+               return null;
+            },
+            templateResult: templateItilStatus,
+            templateSelection: templateItilStatus,
+         })
+         .bind('setValue', function(e, value) {
+            $('#dropdown_status1171977617').val(value).trigger('change');
+         })
+         $('label[for=dropdown_status1171977617]').on('click', function(){ $('#dropdown_status1171977617').select2('open'); });
+         $('#dropdown_status1171977617').on('select2:open', function(e){
+            const search_input = document.querySelector(`.select2-search__field[aria-controls='select2-${e.target.id}-results']`);
+            if (search_input) {
+               search_input.focus();
+            }
+         });
+      });
+
+//]]>
+</script>
+
+                     <script type="text/javascript">
+//<![CDATA[
+
+
+               $(document).ready(
+                  function() {
+                     $('[name="status"]').change(function() {
+                        var status_ko = 0;
+                        var input_status = $(this).val();
+                        if (input_status != undefined) {
+                           if ((input_status == 6||input_status == 5           )
+                                 && input_status != 1){
+                              status_ko = 1;
+                           }
+                        }
+                        if ((status_ko == 1)
+                            && ('1' == '2')) {
+                           alert('Pendiente de aprobaci&oacute;n. &iquest;Realmente quiere resolverlo o cerrarlo?');
+                        }
+                     });
+                  }
+               );
+
+//]]>
+</script>
+      
+      
+
+
+
+   
+
+   
+         
+      </div>
+   </div>
+
+                  
+
+
+                                     
+   
+   
+            
+   
+                     
+         
+   
+            
+            
+
+
+   
+   
+                     
+                              
+   
+         
+                        
+   
+            
+            
+   <div class="form-field row col-12  mb-2">
+          
+      
+      
+      
+   <label class="col-form-label col-xxl-4 text-xxl-end" for="urgency_1033737486">
+      Urgencia
+      
+      
+      
+   </label>
+
+            <div class="col-xxl-8  field-container">
+         <select name="urgency" id="dropdown_urgency982534160" class="form-select select2-hidden-accessible" size="1" data-select2-id="dropdown_urgency982534160" tabindex="-1" aria-hidden="true"><option value="3" selected="" data-select2-id="53">Media</option></select><span class="select2 select2-container select2-container--default" dir="ltr" data-select2-id="52" style="width: 100%;"><span class="selection"><span class="select2-selection select2-selection--single" role="combobox" aria-haspopup="true" aria-expanded="false" tabindex="0" aria-disabled="false" aria-labelledby="select2-dropdown_urgency982534160-container"><span class="select2-selection__rendered" id="select2-dropdown_urgency982534160-container" role="textbox" aria-readonly="true" title="Media"><span>Media</span></span><span class="select2-selection__arrow" role="presentation"><b role="presentation"></b></span></span></span><span class="dropdown-wrapper" aria-hidden="true"></span></span><script type="text/javascript">
+//<![CDATA[
+
+$(function() {
+         const select2_el = $('#dropdown_urgency982534160').select2({
+            
+            width: '100%',
+            dropdownAutoWidth: true,
+            dropdownParent: $('#dropdown_urgency982534160').closest('div.modal, div.dropdown-menu, body'),
+            quietMillis: 100,
+            minimumResultsForSearch: 10,
+            matcher: function(params, data) {
+               // store last search in the global var
+               query = params;
+
+               // If there are no search terms, return all of the data
+               if ($.trim(params.term) === '') {
+                  return data;
+               }
+
+               var searched_term = getTextWithoutDiacriticalMarks(params.term);
+               var data_text = typeof(data.text) === 'string'
+                  ? getTextWithoutDiacriticalMarks(data.text)
+                  : '';
+               var select2_fuzzy_opts = {
+                  pre: '<span class="select2-rendered__match">',
+                  post: '</span>',
+               };
+
+               if (data_text.indexOf('>') !== -1 || data_text.indexOf('<') !== -1) {
+                  // escape text, if it contains chevrons (can already be escaped prior to this point :/)
+                  data_text = jQuery.fn.select2.defaults.defaults.escapeMarkup(data_text);
+               }
+
+               // Skip if there is no 'children' property
+               if (typeof data.children === 'undefined') {
+                  var match  = fuzzy.match(searched_term, data_text, select2_fuzzy_opts);
+                  if (match == null) {
+                     return false;
+                  }
+                  data.rendered_text = match.rendered_text;
+                  data.score = match.score;
+                  return data;
+               }
+
+               // `data.children` contains the actual options that we are matching against
+               // also check in `data.text` (optgroup title)
+               var filteredChildren = [];
+
+               $.each(data.children, function (idx, child) {
+                  var child_text = typeof(child.text) === 'string'
+                     ? getTextWithoutDiacriticalMarks(child.text)
+                     : '';
+
+                  if (child_text.indexOf('>') !== -1 || child_text.indexOf('<') !== -1) {
+                     // escape text, if it contains chevrons (can already be escaped prior to this point :/)
+                     child_text = jQuery.fn.select2.defaults.defaults.escapeMarkup(child_text);
+                  }
+
+                  var match_child = fuzzy.match(searched_term, child_text, select2_fuzzy_opts);
+                  var match_text  = fuzzy.match(searched_term, data_text, select2_fuzzy_opts);
+                  if (match_child !== null || match_text !== null) {
+                     if (match_text !== null) {
+                        data.score         = match_text.score;
+                        data.rendered_text = match_text.rendered;
+                     }
+
+                     if (match_child !== null) {
+                        child.score         = match_child.score;
+                        child.rendered_text = match_child.rendered;
+                     }
+                     filteredChildren.push(child);
+                  }
+               });
+
+               // If we matched any of the group's children, then set the matched children on the group
+               // and return the group object
+               if (filteredChildren.length) {
+                  var modifiedData = $.extend({}, data, true);
+                  modifiedData.children = filteredChildren;
+
+                  // You can return modified objects from here
+                  // This includes matching the `children` how you want in nested data sets
+                  return modifiedData;
+               }
+
+               // Return `null` if the term should not be displayed
+               return null;
+            },
+            templateResult: templateResult,
+            templateSelection: templateSelection,
+         })
+         .bind('setValue', function(e, value) {
+            $('#dropdown_urgency982534160').val(value).trigger('change');
+         })
+         $('label[for=dropdown_urgency982534160]').on('click', function(){ $('#dropdown_urgency982534160').select2('open'); });
+         $('#dropdown_urgency982534160').on('select2:open', function(e){
+            const search_input = document.querySelector(`.select2-search__field[aria-controls='select2-${e.target.id}-results']`);
+            if (search_input) {
+               search_input.focus();
+            }
+         });
+      });
+
+//]]>
+</script>
+         
+      </div>
+   </div>
+
+                  
+
+
+   
+   
+                     
+                              
+   
+         
+                        
+   
+            
+            
+   <div class="form-field row col-12  mb-2">
+          
+      
+      
+      
+   <label class="col-form-label col-xxl-4 text-xxl-end" for="impact_1130318947">
+      Impacto
+      
+      
+      
+   </label>
+
+            <div class="col-xxl-8  field-container">
+         <select name="impact" id="dropdown_impact982534160" class="form-select select2-hidden-accessible" size="1" data-select2-id="dropdown_impact982534160" tabindex="-1" aria-hidden="true"><option value="3" selected="" data-select2-id="55">Media</option></select><span class="select2 select2-container select2-container--default" dir="ltr" data-select2-id="54" style="width: 100%;"><span class="selection"><span class="select2-selection select2-selection--single" role="combobox" aria-haspopup="true" aria-expanded="false" tabindex="0" aria-disabled="false" aria-labelledby="select2-dropdown_impact982534160-container"><span class="select2-selection__rendered" id="select2-dropdown_impact982534160-container" role="textbox" aria-readonly="true" title="Media"><span>Media</span></span><span class="select2-selection__arrow" role="presentation"><b role="presentation"></b></span></span></span><span class="dropdown-wrapper" aria-hidden="true"></span></span><script type="text/javascript">
+//<![CDATA[
+
+$(function() {
+         const select2_el = $('#dropdown_impact982534160').select2({
+            
+            width: '100%',
+            dropdownAutoWidth: true,
+            dropdownParent: $('#dropdown_impact982534160').closest('div.modal, div.dropdown-menu, body'),
+            quietMillis: 100,
+            minimumResultsForSearch: 10,
+            matcher: function(params, data) {
+               // store last search in the global var
+               query = params;
+
+               // If there are no search terms, return all of the data
+               if ($.trim(params.term) === '') {
+                  return data;
+               }
+
+               var searched_term = getTextWithoutDiacriticalMarks(params.term);
+               var data_text = typeof(data.text) === 'string'
+                  ? getTextWithoutDiacriticalMarks(data.text)
+                  : '';
+               var select2_fuzzy_opts = {
+                  pre: '<span class="select2-rendered__match">',
+                  post: '</span>',
+               };
+
+               if (data_text.indexOf('>') !== -1 || data_text.indexOf('<') !== -1) {
+                  // escape text, if it contains chevrons (can already be escaped prior to this point :/)
+                  data_text = jQuery.fn.select2.defaults.defaults.escapeMarkup(data_text);
+               }
+
+               // Skip if there is no 'children' property
+               if (typeof data.children === 'undefined') {
+                  var match  = fuzzy.match(searched_term, data_text, select2_fuzzy_opts);
+                  if (match == null) {
+                     return false;
+                  }
+                  data.rendered_text = match.rendered_text;
+                  data.score = match.score;
+                  return data;
+               }
+
+               // `data.children` contains the actual options that we are matching against
+               // also check in `data.text` (optgroup title)
+               var filteredChildren = [];
+
+               $.each(data.children, function (idx, child) {
+                  var child_text = typeof(child.text) === 'string'
+                     ? getTextWithoutDiacriticalMarks(child.text)
+                     : '';
+
+                  if (child_text.indexOf('>') !== -1 || child_text.indexOf('<') !== -1) {
+                     // escape text, if it contains chevrons (can already be escaped prior to this point :/)
+                     child_text = jQuery.fn.select2.defaults.defaults.escapeMarkup(child_text);
+                  }
+
+                  var match_child = fuzzy.match(searched_term, child_text, select2_fuzzy_opts);
+                  var match_text  = fuzzy.match(searched_term, data_text, select2_fuzzy_opts);
+                  if (match_child !== null || match_text !== null) {
+                     if (match_text !== null) {
+                        data.score         = match_text.score;
+                        data.rendered_text = match_text.rendered;
+                     }
+
+                     if (match_child !== null) {
+                        child.score         = match_child.score;
+                        child.rendered_text = match_child.rendered;
+                     }
+                     filteredChildren.push(child);
+                  }
+               });
+
+               // If we matched any of the group's children, then set the matched children on the group
+               // and return the group object
+               if (filteredChildren.length) {
+                  var modifiedData = $.extend({}, data, true);
+                  modifiedData.children = filteredChildren;
+
+                  // You can return modified objects from here
+                  // This includes matching the `children` how you want in nested data sets
+                  return modifiedData;
+               }
+
+               // Return `null` if the term should not be displayed
+               return null;
+            },
+            templateResult: templateResult,
+            templateSelection: templateSelection,
+         })
+         .bind('setValue', function(e, value) {
+            $('#dropdown_impact982534160').val(value).trigger('change');
+         })
+         $('label[for=dropdown_impact982534160]').on('click', function(){ $('#dropdown_impact982534160').select2('open'); });
+         $('#dropdown_impact982534160').on('select2:open', function(e){
+            const search_input = document.querySelector(`.select2-search__field[aria-controls='select2-${e.target.id}-results']`);
+            if (search_input) {
+               search_input.focus();
+            }
+         });
+      });
+
+//]]>
+</script>
+         
+      </div>
+   </div>
+
+                  
+
+
+   
+   
+                     
+                              
+   
+         
+                        
+   
+            
+            
+   <div class="form-field row col-12  mb-2">
+          
+      
+      
+      
+   <label class="col-form-label col-xxl-4 text-xxl-end" for="priority_267542196">
+      Prioridad
+      
+      
+      
+   </label>
+
+            <div class="col-xxl-8  field-container">
+         <select name="priority" id="dropdown_priority982534160" class="form-select select2-hidden-accessible" size="1" disabled="" data-select2-id="dropdown_priority982534160" tabindex="-1" aria-hidden="true"><option value="6">Mayor</option><option value="3" selected="" data-select2-id="57">Media</option></select><span class="select2 select2-container select2-container--default select2-container--disabled" dir="ltr" data-select2-id="56" style="width: 100%;"><span class="selection"><span class="select2-selection select2-selection--single" role="combobox" aria-haspopup="true" aria-expanded="false" tabindex="-1" aria-disabled="true" aria-labelledby="select2-dropdown_priority982534160-container"><span class="select2-selection__rendered" id="select2-dropdown_priority982534160-container" role="textbox" aria-readonly="true" title="Media"><span><i class="fas fa-circle" style="color: #ffcece"></i>&nbsp;Media</span></span><span class="select2-selection__arrow" role="presentation"><b role="presentation"></b></span></span></span><span class="dropdown-wrapper" aria-hidden="true"></span></span><script type="text/javascript">
+//<![CDATA[
+
+$(function() {
+         const select2_el = $('#dropdown_priority982534160').select2({
+            
+            width: '100%',
+            dropdownAutoWidth: true,
+            dropdownParent: $('#dropdown_priority982534160').closest('div.modal, div.dropdown-menu, body'),
+            quietMillis: 100,
+            minimumResultsForSearch: 10,
+            matcher: function(params, data) {
+               // store last search in the global var
+               query = params;
+
+               // If there are no search terms, return all of the data
+               if ($.trim(params.term) === '') {
+                  return data;
+               }
+
+               var searched_term = getTextWithoutDiacriticalMarks(params.term);
+               var data_text = typeof(data.text) === 'string'
+                  ? getTextWithoutDiacriticalMarks(data.text)
+                  : '';
+               var select2_fuzzy_opts = {
+                  pre: '<span class="select2-rendered__match">',
+                  post: '</span>',
+               };
+
+               if (data_text.indexOf('>') !== -1 || data_text.indexOf('<') !== -1) {
+                  // escape text, if it contains chevrons (can already be escaped prior to this point :/)
+                  data_text = jQuery.fn.select2.defaults.defaults.escapeMarkup(data_text);
+               }
+
+               // Skip if there is no 'children' property
+               if (typeof data.children === 'undefined') {
+                  var match  = fuzzy.match(searched_term, data_text, select2_fuzzy_opts);
+                  if (match == null) {
+                     return false;
+                  }
+                  data.rendered_text = match.rendered_text;
+                  data.score = match.score;
+                  return data;
+               }
+
+               // `data.children` contains the actual options that we are matching against
+               // also check in `data.text` (optgroup title)
+               var filteredChildren = [];
+
+               $.each(data.children, function (idx, child) {
+                  var child_text = typeof(child.text) === 'string'
+                     ? getTextWithoutDiacriticalMarks(child.text)
+                     : '';
+
+                  if (child_text.indexOf('>') !== -1 || child_text.indexOf('<') !== -1) {
+                     // escape text, if it contains chevrons (can already be escaped prior to this point :/)
+                     child_text = jQuery.fn.select2.defaults.defaults.escapeMarkup(child_text);
+                  }
+
+                  var match_child = fuzzy.match(searched_term, child_text, select2_fuzzy_opts);
+                  var match_text  = fuzzy.match(searched_term, data_text, select2_fuzzy_opts);
+                  if (match_child !== null || match_text !== null) {
+                     if (match_text !== null) {
+                        data.score         = match_text.score;
+                        data.rendered_text = match_text.rendered;
+                     }
+
+                     if (match_child !== null) {
+                        child.score         = match_child.score;
+                        child.rendered_text = match_child.rendered;
+                     }
+                     filteredChildren.push(child);
+                  }
+               });
+
+               // If we matched any of the group's children, then set the matched children on the group
+               // and return the group object
+               if (filteredChildren.length) {
+                  var modifiedData = $.extend({}, data, true);
+                  modifiedData.children = filteredChildren;
+
+                  // You can return modified objects from here
+                  // This includes matching the `children` how you want in nested data sets
+                  return modifiedData;
+               }
+
+               // Return `null` if the term should not be displayed
+               return null;
+            },
+            templateResult: templateItilPriority,
+            templateSelection: templateItilPriority,
+         })
+         .bind('setValue', function(e, value) {
+            $('#dropdown_priority982534160').val(value).trigger('change');
+         })
+         $('label[for=dropdown_priority982534160]').on('click', function(){ $('#dropdown_priority982534160').select2('open'); });
+         $('#dropdown_priority982534160').on('select2:open', function(e){
+            const search_input = document.querySelector(`.select2-search__field[aria-controls='select2-${e.target.id}-results']`);
+            if (search_input) {
+               search_input.focus();
+            }
+         });
+      });
+
+//]]>
+</script>
+         
+      </div>
+   </div>
+
+                  
+
+<script type="text/javascript">
+$(function() {
+   $('#dropdown_urgency982534160, #dropdown_impact982534160').on('change.select2', function (e) {
+      $.ajax({
+         url: "/glpi/ajax/priority.php",
+         datatype: 'json',
+         data: {
+            'urgency': $('#dropdown_urgency982534160').select2('data') ? $('#dropdown_urgency982534160').select2('data')[0].id : 0,
+            'impact':  $('#dropdown_impact982534160').select2('data') ? $('#dropdown_impact982534160').select2('data')[0].id : 0,
+            '_predefined_fields':  $('input[name="_predefined_fields"]').val(),
+            'getJson': true,
+         }
+      }).done(function(data) {
+         $('#dropdown_priority982534160').val(data.priority);
+         $('#dropdown_priority982534160').trigger('change');
+      });
+   })
+});
+</script>
+
+
+                                     
+   
+   
+   
+            
+            
+            
+            
+
+
+                                             
+                          
+         
+   
+                     
+                              
+   
+         
+                        
+   
+            
+            
+   <div class="form-field row col-12  mb-2">
+          
+      
+      
+      
+   <label class="col-form-label col-xxl-4 text-xxl-end" for="global_validation_1099506611">
+      Aprobación
+      
+      
+      
+   </label>
+
+            <div class="col-xxl-8  field-container">
+               <span class="form-control-plaintext"><span><i class="validationstatus "></i> No sujeto a aprobación</span></span>
+   
+         
+      </div>
+   </div>
+
+                  
+
+           
+
+            <div id="plugin_fields_container_837606405"><input type="hidden" name="_plugin_fields_type" value="dom"><input type="hidden" name="_plugin_fields_subtype" value="">
+
+
+
+
+                        
+    
+                                                                                                                 <input type="hidden" name="_plugin_fields_carterafielddropdowns_id_defined" value="1">
+
+                      
+   
+   
+            
+   
+                     
+                              
+   
+         
+                        
+   
+            
+            
+   <div class="form-field row col-12  mb-2">
+          
+               
+      
+      
+   <label class="col-form-label col-xxl-4 text-xxl-end" for="dropdown_plugin_fields_carterafielddropdowns_id[]_137923885">
+      CARTERAS
+      
+      <span class="required">*</span>
+      
+   </label>
+
+            <div class="col-xxl-8  field-container">
+               <script type="text/javascript">
+//<![CDATA[
+
+$(function() {
+         var params_dropdown_plugin_fields_carterafielddropdowns_id__137923885 = {multiple: 1,
+values: ["109"],
+valuesnames: ["MAF"],
+display_emptychoice: 0,
+specific_tags: [],
+itemtype: "PluginFieldsCarterafieldDropdown",
+displaywith: [],
+emptylabel: "-----",
+condition: [],
+used: [],
+toadd: [],
+entity_restrict: 2,
+permit_select_parent: 0,
+class: "form-select",
+_idor_token: "b2c27ec16a973215f3c3a1b8cf64cac1995b88695e9a37aa20b8af28411761aa",
+order: null,
+};
+
+         const select2_el = $('#dropdown_plugin_fields_carterafielddropdowns_id__137923885').select2({
+            width: '100%',
+            multiple: '1',
+            placeholder: "",
+            allowClear: false,
+            minimumInputLength: 0,
+            quietMillis: 100,
+            dropdownAutoWidth: true,
+            dropdownParent: $('#dropdown_plugin_fields_carterafielddropdowns_id__137923885').closest('div.modal, div.dropdown-menu, body'),
+            minimumResultsForSearch: 10,
+            ajax: {
+               url: '/glpi/ajax/getDropdownValue.php',
+               dataType: 'json',
+               type: 'POST',
+               data: function (params) {
+                  query = params;
+                  return $.extend({}, params_dropdown_plugin_fields_carterafielddropdowns_id__137923885, {
+                     searchText: params.term,
+                     page_limit: 100, // page size
+                     page: params.page || 1, // page number
+                  });
+               },
+               processResults: function (data, params) {
+                  params.page = params.page || 1;
+                  var more = (data.count >= 100);
+
+                  return {
+                     results: data.results,
+                     pagination: {
+                           more: more
+                     }
+                  };
+               }
+            },
+            templateResult: templateResult,
+            templateSelection: templateSelection
+         })
+         .bind('setValue', function(e, value) {
+            $.ajax('/glpi/ajax/getDropdownValue.php', {
+               data: $.extend({}, params_dropdown_plugin_fields_carterafielddropdowns_id__137923885, {
+                  _one_id: value,
+               }),
+               dataType: 'json',
+               type: 'POST',
+            }).done(function(data) {
+
+               var iterate_options = function(options, value) {
+                  var to_return = false;
+                  $.each(options, function(index, option) {
+                     if (option.hasOwnProperty('id')
+                         && option.id == value) {
+                        to_return = option;
+                        return false; // act as break;
+                     }
+
+                     if (option.hasOwnProperty('children')) {
+                        to_return = iterate_options(option.children, value);
+                     }
+                  });
+
+                  return to_return;
+               };
+
+               var option = iterate_options(data.results, value);
+               if (option !== false) {
+                  var newOption = new Option(option.text, option.id, true, true);
+                   $('#dropdown_plugin_fields_carterafielddropdowns_id__137923885').append(newOption).trigger('change');
+               }
+            });
+         });
+          $('label[for=dropdown_plugin_fields_carterafielddropdowns_id__137923885]').on('click', function(){ $('#dropdown_plugin_fields_carterafielddropdowns_id__137923885').select2('open'); }); $('#dropdown_plugin_fields_carterafielddropdowns_id__137923885').on('select2:open', function(e){    const search_input = document.querySelector(`.select2-search__field[aria-controls='select2-${e.target.id}-results']`);    if (search_input) {       search_input.focus();    } });});
+
+//]]>
+</script><select name="plugin_fields_carterafielddropdowns_id[]" id="dropdown_plugin_fields_carterafielddropdowns_id__137923885" multiple="" class="form-select select2-hidden-accessible" data-select2-id="dropdown_plugin_fields_carterafielddropdowns_id__137923885" tabindex="-1" aria-hidden="true"><option value="109" selected="selected" data-select2-id="59">MAF</option></select><span class="select2 select2-container select2-container--default select2-container--below" dir="ltr" data-select2-id="58" style="width: 100%;"><span class="selection"><span class="select2-selection select2-selection--multiple" role="combobox" aria-haspopup="true" aria-expanded="false" tabindex="-1" aria-disabled="false"><ul class="select2-selection__rendered"><li class="select2-selection__choice" title="MAF" data-select2-id="60"><span class="select2-selection__choice__remove" role="presentation">×</span><span>MAF</span></li><li class="select2-search select2-search--inline"><input class="select2-search__field" type="search" tabindex="0" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" role="searchbox" aria-autocomplete="list" placeholder="" style="width: 0.75em;"></li></ul></span></span><span class="dropdown-wrapper" aria-hidden="true"></span></span>
+   
+         
+      </div>
+   </div>
+
+                  
+   
+
+    
+</div><script type="text/javascript">
+//<![CDATA[
+
+            function refreshContainer() {
+                const data = $('#plugin_fields_container_837606405').closest('form').serializeArray().reduce(
+                    function(obj, item) {
+                        var multiple_matches = item.name.match(/^(.+)\[\]$/);
+                        if (multiple_matches) {
+                            var name = multiple_matches[1];
+                            if (!(name in obj)) {
+                                obj[name] = [];
+                            }
+                            obj[name].push(item.value);
+                        } else {
+                            obj[item.name] = item.value;
+                        }
+                        return obj;
+                    },
+                    {}
+                );
+
+                $.ajax(
+                    {
+                        url: '/glpi/plugins/fields/ajax/container.php',
+                        type: 'GET',
+                        data: {
+                            action:   'get_fields_html',
+                            id:       1,
+                            itemtype: 'Ticket',
+                            items_id: 7362,
+                            type:     'dom',
+                            subtype:  '',
+                            input:    data
+                        },
+                        success: function(data) {
+                            // Close open select2 dropdown that will be replaced
+                            $('#plugin_fields_container_837606405').find('.select2-hidden-accessible').select2('close');
+                            // Refresh fields HTML
+                            $('#plugin_fields_container_837606405').html(data);
+                        }
+                    }
+                );
+            }
+            $(
+                function () {
+                    const form = $('#plugin_fields_container_837606405').closest('form');
+                    form.on(
+                        'change',
+                        'input, select, textarea',
+                        function(evt) {
+                            if (evt.target.name == "itilcategories_id" && 7362 == 0) {
+                                // Do not refresh tab container when form is reloaded
+                                // to prevent issues diues to duplicated calls (when object is new)
+                                return;
+                            }
+                            if ($(evt.target).closest('#plugin_fields_container_837606405').length > 0) {
+                                return; // Do nothing if element is inside fields container
+                            }
+                            refreshContainer();
+                        }
+                    );
+
+                    var refresh_timeout = null;
+                    form.find('textarea').each(
+                        function () {
+                            const editor = tinymce.get(this.id);
+                            if (editor !== null) {
+                                editor.on(
+                                    'change',
+                                    function(evt) {
+                                        if ($(evt.target.targetElm).closest('#plugin_fields_container_837606405').length > 0) {
+                                            return; // Do nothing if element is inside fields container
+                                        }
+
+                                        if (refresh_timeout !== null) {
+                                            window.clearTimeout(refresh_timeout);
+                                        }
+                                        refresh_timeout = window.setTimeout(refreshContainer, 1000);
+                                    }
+                                );
+                            }
+                        }
+                    );
+                }
+            );
+
+//]]>
+</script>
+         </div>
+      </div>
+   </div>
+
+      <div class="accordion-item">
+      <h2 class="accordion-header" id="heading-actor" title="" data-bs-toggle="tooltip" data-bs-original-title="Actores">
+         <button class="accordion-button " type="button" data-bs-toggle="collapse" data-bs-target="#actors" aria-expanded="true" aria-controls="actors">
+            <i class="ti ti-users me-1"></i>
+            <span class="item-title">
+                Actores
+            </span>
+            <span class="badge bg-secondary ms-2">
+               4
+            </span>
+         </button>
+      </h2>
+      <div id="actors" class="accordion-collapse collapse show" aria-labelledby="heading-actor">
+         <div class="accordion-body accordion-actors row m-0 mt-n2">
+            
+
+      
+
+
+
+               
+   
+                     
+                              
+            
+            
+   <div class="form-field col-12  mb-2">
+          
+      
+      
+      
+   <label class="col-form-label " for="requester_1662313079">
+      Solicitante
+      
+      
+      
+   </label>
+
+      <div class=" field-container">
+               
+
+
+
+
+
+   <select class="form-select select2-hidden-accessible" multiple="" id="actor_64315444" data-actor-type="requester" data-select2-id="actor_64315444" tabindex="-1" aria-hidden="true">
+               <option selected="true" value="User_10" data-itemtype="User" data-items-id="10" data-use-notification="1" data-default-email="dcapistrano@avalperu.com" data-alternative-email="" data-text="CAPISTRANO LLAULLIPOMA ARMANDO DAVID" data-title="CAPISTRANO LLAULLIPOMA ARMANDO DAVID" data-glpi-popover-source="contentuser_opt_requesterUser10" data-select2-id="6">
+         CAPISTRANO LLAULLIPOMA ARMANDO DAVID
+      </option>
+      </select><span class="select2 select2-container select2-container--default" dir="ltr" data-select2-id="5" style="width: calc(100% - 30px);"><span class="selection"><span class="select2-selection select2-selection--multiple actor-field" role="combobox" aria-haspopup="true" aria-expanded="false" tabindex="-1" aria-disabled="false"><ul class="select2-selection__rendered"><li class="select2-selection__choice" title="
+         CAPISTRANO LLAULLIPOMA ARMANDO DAVID
+      " data-select2-id="7"><span class="select2-selection__choice__remove" role="presentation">×</span><span class="actor_entry" data-itemtype="User" data-items-id="10" data-actortype="requester" data-glpi-popover-source="contentuser_opt_requesterUser10" data-bs-original-title="" title=""><i class="ti  fa-fw ti-user mx-1" title="Usuario"></i><span class="actor_text">CAPISTRANO LLAULLIPOMA ARMANDO DAVID</span><button class="btn btn-sm btn-ghost-secondary edit-notify-user" data-bs-toggle="tooltip" data-bs-placement="top" title="" type="button" data-bs-original-title="Seguimiento por email">
+               <i class="fas fa-bell notify-icon"></i>
+            </button><span class="assign_infos ms-1" title="" data-bs-toggle="tooltip" data-bs-placement="top" data-id="10" data-fk="users_id_requester" data-bs-original-title="Cantidad de casos como solicitante"><span class="badge bg-secondary-lt">
+                  <a href="/glpi/front/ticket.php?criteria%5B0%5D%5Bfield%5D=4&amp;criteria%5B0%5D%5Bsearchtype%5D=equals&amp;criteria%5B0%5D%5Bvalue%5D=10&amp;criteria%5B0%5D%5Blink%5D=AND&amp;criteria%5B1%5D%5Bfield%5D=12&amp;criteria%5B1%5D%5Bsearchtype%5D=equals&amp;criteria%5B1%5D%5Bvalue%5D=notold&amp;criteria%5B1%5D%5Blink%5D=AND&amp;reset=reset">3</a>
+               </span></span></span></li><li class="select2-search select2-search--inline"><input class="select2-search__field" type="search" tabindex="0" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" role="searchbox" aria-autocomplete="list" placeholder="" style="width: 0.75em;"></li></ul></span></span><span class="dropdown-wrapper" aria-hidden="true"></span></span>
+
+         
+<button type="submit" form="addme_as_requester_1258748415" name="id" value="7362" class="btn btn-icon btn-sm btn-ghost-secondary float-end mt-1 ms-1" title="" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-original-title="Asociarme">
+   <i class="fas fa-male"></i>
+</button>
+
+   
+      
+   <script type="text/javascript">
+
+   // Do not use jquery ready wrapper here as it behave unexpectedly with ajax
+   // requests, adding an unnecessary delay
+   (function() {
+      var actorytype = 'requester';
+
+      // function to display an option in the list or the selected input
+      var genericTemplate_64315444 = function(option = {}, is_selection = false) {
+         var element   = $(option.element);
+         var itemtype  = element.data('itemtype') ?? option.itemtype;
+         var items_id  = element.data('items-id') ?? option.items_id;
+         var text      = escapeMarkupText(element.data('text') ?? option.text ?? '');
+         var title     = escapeMarkupText(element.data('title') ?? option.title ?? '');
+         var use_notif = element.data('use-notification') ?? option.use_notification ?? 1;
+         var alt_email = element.data('alternative-email') ?? option.alternative_email ?? '';
+
+         var icon = "";
+         var fk   = "";
+         switch (itemtype) {
+            case "User":
+               if (items_id == 0) {
+                  text = alt_email;
+                  icon = `<i class="ti  fa-fw ti-mail mx-1" title="Correo electrónico directo"></i>`;
+               } else {
+                  icon = `<i class="ti  fa-fw ti-user mx-1" title="Usuario"></i>`;
+               }
+               if ("requester" == "assign") {
+                  fk = "users_id_assign";
+               } else if ("requester" == "requester") {
+                  fk = "users_id_requester";
+               } else if ("requester" == "observer") {
+                  fk = "users_id_observer";
+               }
+               break;
+            case "Group":
+               icon = `<i class="ti  fa-fw ti-users mx-1" title="Grupo"></i>`;
+               if ("requester" == "assign") {
+                  fk = "groups_id_assign";
+               } else if ("requester" == "requester") {
+                  fk = "groups_id_requester";
+               } else if ("requester" == "observer") {
+                  fk = "groups_id_observer";
+               }
+               break;
+            case "Supplier":
+               icon = `<i class="ti fa-fw ti-package mx-1" title="Proveedor"></i>`;
+               fk   = "suppliers_id_assign";
+               break;
+         }
+
+         var actions = "";
+                  if (['User', 'Supplier', 'Email'].includes(itemtype)
+            && is_selection) {
+            var fa_class = "far";
+            if (use_notif) {
+               fa_class = "fas";
+            }
+            actions = `<button class="btn btn-sm btn-ghost-secondary edit-notify-user"
+                              data-bs-toggle="tooltip" data-bs-placement="top"
+                              title="Seguimiento por email"
+                              type="button">
+               <i class="${fa_class} fa-bell notify-icon"></i>
+            </button>`;
+         }
+         
+         // manage specific display for tree data (like groups)
+         var indent = "";
+         if (!is_selection && "level" in option && option.level > 1) {
+            for (let index = 1; index < option.level; index++) {
+               indent = "&nbsp;&nbsp;&nbsp;"+indent;
+            }
+            indent = indent+"&raquo;";
+         }
+
+         // prepare html for option element
+         var text = (is_selection && itemtype == "Group") ? title : text;
+         var option_text    = `<span class="actor_text">${text}</span>`;
+         var option_element = $(`<span class="actor_entry" data-itemtype="${itemtype}" data-items-id="${items_id}" data-actortype="${actorytype}">${indent}${icon}${option_text}${actions}</span>`);
+
+          if (is_selection && itemtype == "User") {
+              const unique_id = "user_opt_" + actor_select.attr('data-actor-type') + "User" + items_id;
+              $.ajax({
+                  url: '/glpi/ajax/comments.php',
+                  type: 'POST',
+                  data: {
+                      'itemtype': 'User',
+                      'value': items_id,
+                  }
+              }).then((result) => {
+                  if (result) {
+                      actor_select.parent().append('<' + `div id="content${unique_id}" style="display: none;">` + result + '<' + '/div>');
+                      option_element.attr('data-glpi-popover-source', `content${unique_id}`);
+                  }
+              });
+          }
+
+         if (is_selection && itemtype == "Group") {
+            const unique_id = "group_opt_" + actor_select.attr('data-actor-type') + "Group" + items_id;
+            $.ajax({
+               url: '/glpi/ajax/comments.php',
+               type: 'POST',
+               data: {
+                  'itemtype': 'Group',
+                  'value': items_id,
+               }
+            }).then((result) => {
+               if (result) {
+                  actor_select.parent().append('<' + `div id="content${unique_id}" style="display: none;">` + result + '<' + '/div>');
+                  option_element.attr('data-glpi-popover-source', `content${unique_id}`);
+               }
+            });
+         }
+
+         if (is_selection && itemtype == "Supplier") {
+            const unique_id = "supplier_opt_" + actor_select.attr('data-actor-type') + "Supplier" + items_id;
+            $.ajax({
+               url: '/glpi/ajax/comments.php',
+               type: 'POST',
+               data: {
+                  'itemtype': 'Supplier',
+                  'value': items_id,
+               }
+            }).then((result) => {
+               if (result) {
+                  actor_select.parent().append('<' + `div id="content${unique_id}" style="display: none;">` + result + '<' + '/div>');
+                  option_element.attr('data-glpi-popover-source', `content${unique_id}`);
+               }
+            });
+         }
+
+         // manage ticket information (number of assigned ticket for an actor)
+         if (is_selection && itemtype != "Email") {
+            var label = '';
+            if ("requester" == "assign") {
+               label = "Número de casos ya asignados";
+            } else if ("requester" == "requester") {
+               label = "Cantidad de casos como solicitante";
+            }
+            var existing_element = $(
+               `<span class="assign_infos ms-1" title="${label}"
+                     data-bs-toggle="tooltip" data-bs-placement="top"
+                     data-id="${items_id}" data-fk="${fk}">
+                  <i class="fas fa-spinner fa-spin"></i>
+               </span>`
+            );
+            option_element.append(existing_element);
+
+            $.get("/glpi/ajax/actorinformation.php", {
+               [fk]: items_id,
+               only_number: true,
+            }).done(function (number) {
+               var badge = "";
+               if (number.length > 0) {
+                  badge = `<span class="badge bg-secondary-lt">
+                  ${number}
+               </span>`;
+               }
+               existing_element.html(badge);
+            });
+         }
+
+         return option_element;
+      };
+
+      var select2_width = "calc(100% - 30px)";
+
+      const actor_select = $("#actor_64315444");
+      actor_select.select2({
+         tags: true,
+         width: select2_width,
+         tokenSeparators: [',', ' '],
+         containerCssClass: 'actor-field',
+         templateSelection: function(option) { return genericTemplate_64315444(option, true); },
+         templateResult:    function(option) { return genericTemplate_64315444(option, false); },
+         disabled: false,
+         createTag: function (params) {
+            var term = $.trim(params.term);
+
+            if (term === '') {
+               return null;
+            }
+
+            // Don't offset to create a tag if it's not an email
+            if (!new RegExp(/^[\w-\.]+@([\w-]+\.)+[\w-]{2,63}$/).test(term)) {
+               // Return null to disable tag creation
+               return null;
+            }
+
+            return {
+               id: term,
+               text: term,
+               itemtype: "User",
+               items_id: 0,
+               use_notification: 1,
+               alternative_email: term,
+            }
+         },
+         ajax: {
+            url: '/glpi/ajax/actors.php',
+            datatype: 'json',
+            type: 'POST',
+            delay:250,
+            data: function (params) {
+               var is_new_item = false;
+               return {
+                  action: 'getActors',
+                  actortype: actorytype,
+                  users_right: 'all',
+                  entity_restrict: (actors.requester.length == 0 && is_new_item) ? -1 : 2,
+                  searchText: params.term,
+                  _idor_token: '53d6aa7182f43d2a491c3a2fa7a0316c29caa5aec98fe481b90eadf6744e03da',
+                  itiltemplate_class: 'TicketTemplate',
+                  itiltemplates_id: 1,
+                  itemtype: 'Ticket',
+                  items_id: 7362,
+                  item: {"id":7362,"entities_id":2,"name":"Nuevos AVAL 07.07.2026 ciclo 11 de Julio","date":"2026-07-07 11:21:17","closedate":null,"solvedate":null,"takeintoaccountdate":null,"date_mod":"2026-07-07 11:23:15","users_id_lastupdater":10,"status":1,"users_id_recipient":10,"requesttypes_id":1,"urgency":3,"impact":3,"priority":3,"itilcategories_id":27,"type":2,"global_validation":1,"slas_id_ttr":0,"slas_id_tto":0,"slalevels_id_ttr":0,"time_to_resolve":null,"time_to_own":null,"begin_waiting_date":null,"sla_waiting_duration":0,"ola_waiting_duration":0,"olas_id_tto":0,"olas_id_ttr":0,"olalevels_id_ttr":0,"ola_tto_begin_date":null,"ola_ttr_begin_date":null,"internal_time_to_resolve":null,"internal_time_to_own":null,"waiting_duration":0,"close_delay_stat":0,"solve_delay_stat":0,"takeintoaccount_delay_stat":0,"actiontime":0,"is_deleted":0,"locations_id":0,"validation_percent":0,"date_creation":"2026-07-07 11:23:15"},
+                  returned_itemtypes: ["User","Group","Supplier"],
+                  page: params.page || 1
+               };
+            },
+         }
+      }).on('select2:open', () => {
+          // Close popovers
+          $('.popover').popover('hide');
+      });
+
+      $(function () {
+         actor_select.parent().popover({
+            selector: '[data-glpi-popover-source]',
+            container: actor_select.parent(),
+            html: true,
+            sanitize: false,
+            trigger: 'hover',
+            delay: {
+               hide: 300
+            },
+            template: '<' + 'div class="popover shadow" role="tooltip"><' + 'div class="popover-arrow"><' + '/div><' + 'h3 class="popover-header"><' + '/h3><' + 'div class="popover-body"><' + '/div><' + '/div>',
+            content: function() {
+               // Close other popovers
+               $('.popover').popover('hide');
+               return $('#' + $(this).attr('data-glpi-popover-source')).html();
+            }
+         }).on('hide.bs.popover', function () {
+            // prevent closing popover when user card is hover
+            if ($('.user-info-card:hover').length > 0) {
+               return false;
+            }
+            // prevent closing popover when group card is hover
+            if ($('.group-info-card:hover').length > 0) {
+               return false;
+            }
+            // prevent closing popover when supplier card is hover
+            if ($('.supplier-info-card:hover').length > 0) {
+               return false;
+            }
+         });
+      });
+
+        // when the mouse leave the user card in the popover, close it
+        $(document).on('mouseleave', '.user-info-card', function() {
+            setTimeout(() => {
+                $('.popover').popover('hide');
+            }, 300);
+        });
+
+        // when the mouse leave the group card in the popover, close it
+        $(document).on('mouseleave', '.group-info-card', function() {
+            setTimeout(() => {
+                $('.popover').popover('hide');
+            }, 300);
+        });
+
+      // manage actors change
+      var updateActors64315444 = function() {
+         var data = $("#actor_64315444").select2('data');
+
+         var new_actors = [];
+         data.forEach(function(selection) {
+            var element = $(selection.element);
+
+            var itemtype  = selection.itemtype ?? element.data('itemtype');
+            var items_id  = selection.items_id ?? element.data('items-id');
+            var use_notif = selection.use_notification  ?? element.data('use-notification')  ?? false;
+            var def_email = selection.default_email ?? element.data('default-email') ?? '';
+            var alt_email = selection.alternative_email ?? element.data('alternative-email') ?? '';
+
+            if (itemtype == "Email") {
+               itemtype  = "User";
+               use_notif = true;
+               alt_email = selection.id;
+            }
+
+            new_actors.push({
+               itemtype: itemtype,
+               items_id: items_id,
+               use_notification: use_notif,
+               default_email: def_email,
+               alternative_email: alt_email,
+            });
+         });
+
+         actors[actorytype] = new_actors;
+
+         saveActorsToDom();
+      };
+      $("#actor_64315444").on('select2:select', function () {
+         updateActors64315444();
+         
+      });
+      $("#actor_64315444").on('select2:unselect', function () {
+         updateActors64315444();
+         
+      });
+
+      // intercept event for edit notification button
+      document.addEventListener('click', event => {
+         if (event.target.closest("#actor_64315444 + .select2 .edit-notify-user")) {
+            return openNotifyModal(event);
+         }
+         // if a click on assign info is detected prevent opening of select2
+         if (event.target.closest("#actor_64315444 + .select2 .assign_infos")) {
+            event.stopPropagation();
+         }
+      }, {capture: true})
+      document.addEventListener('keydown', event => {
+         if (event.target.closest("#actor_64315444 + .select2 .edit-notify-user")
+            && event.key == "Enter") {
+            return openNotifyModal(event);
+         }
+      }, {capture: true})
+
+               })();
+   </script>
+
+   
+      <div id="contentuser_opt_requesterUser10" style="display: none;">
+
+<div class="p-0 user-info-card">
+   <div class="row">
+      <div class="col-auto pt-1">
+                     
+
+   <a href="/glpi/front/user.form.php?id=10" class="d-flex align-items-center">
+
+<span class="avatar avatar-md rounded" style=" background-color: #d65c93; aspect-ratio: 1;">
+            AC
+   </span>
+
+   
+   </a>
+
+               </div>
+      <div class="col ms-2">
+         <h4 class="card-title mb-1">
+                           <a href="/glpi/front/user.form.php?id=10">CAPISTRANO LLAULLIPOMA ARMANDO DAVID</a>
+                     </h4>
+
+         <div class="text-muted">
+                            <div>
+                    <i class="fa-fw fas fa-id-badge"></i>
+                    dcapistrano@avalperu.com
+                </div>
+                                       <div>
+                  <i class="fas fa-fw fa-envelope"></i>
+                  <a href="mailto:dcapistrano@avalperu.com">dcapistrano@avalperu.com</a>
+               </div>
+                                                                                                   <div title="" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-original-title="Grupo predeterminado">
+                  <i class="fas fa-fw fa-users"></i>
+                  Asistentes
+               </div>
+                     </div>
+      </div>
+
+         </div>
+</div>
+</div></div>
+      
+   </div>
+
+                  
+   
+               
+   
+                     
+                              
+            
+            
+   <div class="form-field col-12  mb-2">
+          
+      
+      
+      
+   <label class="col-form-label " for="observer_855108096">
+      Observador
+      
+      
+      
+   </label>
+
+      <div class=" field-container">
+               
+
+
+
+
+
+   <select class="form-select select2-hidden-accessible" multiple="" id="actor_180457239" data-actor-type="observer" data-select2-id="actor_180457239" tabindex="-1" aria-hidden="true">
+               <option selected="true" value="User_31" data-itemtype="User" data-items-id="31" data-use-notification="1" data-default-email="operadorbasededatos2@callease.com.pe" data-alternative-email="" data-text="Huayhuameza Mauricio" data-title="Huayhuameza Mauricio" data-glpi-popover-source="contentuser_opt_observerUser31" data-select2-id="9">
+         Huayhuameza Mauricio
+      </option>
+               <option selected="true" value="User_9" data-itemtype="User" data-items-id="9" data-use-notification="1" data-default-email="mcampos@avalperu.com" data-alternative-email="" data-text="CAMPOS MEJIA  MARCO ANTONIO" data-title="CAMPOS MEJIA  MARCO ANTONIO" data-glpi-popover-source="contentuser_opt_observerUser9" data-select2-id="10">
+         CAMPOS MEJIA  MARCO ANTONIO
+      </option>
+               <option selected="true" value="User_62" data-itemtype="User" data-items-id="62" data-use-notification="1" data-default-email="gfernandez@dextratekia.com" data-alternative-email="" data-text="FERNANDEZ PONCE  GIOVANNI MIGUEL" data-title="FERNANDEZ PONCE  GIOVANNI MIGUEL" data-glpi-popover-source="contentuser_opt_observerUser62" data-select2-id="11">
+         FERNANDEZ PONCE  GIOVANNI MIGUEL
+      </option>
+      </select><span class="select2 select2-container select2-container--default" dir="ltr" data-select2-id="8" style="width: calc(100% - 30px);"><span class="selection"><span class="select2-selection select2-selection--multiple actor-field" role="combobox" aria-haspopup="true" aria-expanded="false" tabindex="-1" aria-disabled="false"><ul class="select2-selection__rendered"><li class="select2-selection__choice" title="
+         Huayhuameza Mauricio
+      " data-select2-id="12"><span class="select2-selection__choice__remove" role="presentation">×</span><span class="actor_entry" data-itemtype="User" data-items-id="31" data-actortype="observer" data-glpi-popover-source="contentuser_opt_observerUser31" data-bs-original-title="" title=""><i class="ti  fa-fw ti-user mx-1" title="Usuario"></i><span class="actor_text">Huayhuameza Mauricio</span><button class="btn btn-sm btn-ghost-secondary edit-notify-user" data-bs-toggle="tooltip" data-bs-placement="top" title="" type="button" data-bs-original-title="Seguimiento por email">
+               <i class="fas fa-bell notify-icon"></i>
+            </button><span class="assign_infos ms-1" title="" data-bs-toggle="tooltip" data-bs-placement="top" data-id="31" data-fk="users_id_observer" data-bs-original-title=""><span class="badge bg-secondary-lt">
+                  <a href="/glpi/front/ticket.php?criteria%5B0%5D%5Bfield%5D=66&amp;criteria%5B0%5D%5Bsearchtype%5D=equals&amp;criteria%5B0%5D%5Bvalue%5D=31&amp;criteria%5B0%5D%5Blink%5D=AND&amp;criteria%5B1%5D%5Bfield%5D=12&amp;criteria%5B1%5D%5Bsearchtype%5D=equals&amp;criteria%5B1%5D%5Bvalue%5D=notold&amp;criteria%5B1%5D%5Blink%5D=AND&amp;reset=reset">6</a>
+               </span></span></span></li><li class="select2-selection__choice" title="
+         CAMPOS MEJIA  MARCO ANTONIO
+      " data-select2-id="13"><span class="select2-selection__choice__remove" role="presentation">×</span><span class="actor_entry" data-itemtype="User" data-items-id="9" data-actortype="observer" data-glpi-popover-source="contentuser_opt_observerUser9" data-bs-original-title="" title=""><i class="ti  fa-fw ti-user mx-1" title="Usuario"></i><span class="actor_text">CAMPOS MEJIA  MARCO ANTONIO</span><button class="btn btn-sm btn-ghost-secondary edit-notify-user" data-bs-toggle="tooltip" data-bs-placement="top" title="" type="button" data-bs-original-title="Seguimiento por email">
+               <i class="fas fa-bell notify-icon"></i>
+            </button><span class="assign_infos ms-1" title="" data-bs-toggle="tooltip" data-bs-placement="top" data-id="9" data-fk="users_id_observer" data-bs-original-title=""><span class="badge bg-secondary-lt">
+                  <a href="/glpi/front/ticket.php?criteria%5B0%5D%5Bfield%5D=66&amp;criteria%5B0%5D%5Bsearchtype%5D=equals&amp;criteria%5B0%5D%5Bvalue%5D=9&amp;criteria%5B0%5D%5Blink%5D=AND&amp;criteria%5B1%5D%5Bfield%5D=12&amp;criteria%5B1%5D%5Bsearchtype%5D=equals&amp;criteria%5B1%5D%5Bvalue%5D=notold&amp;criteria%5B1%5D%5Blink%5D=AND&amp;reset=reset">6</a>
+               </span></span></span></li><li class="select2-selection__choice" title="
+         FERNANDEZ PONCE  GIOVANNI MIGUEL
+      " data-select2-id="14"><span class="select2-selection__choice__remove" role="presentation">×</span><span class="actor_entry" data-itemtype="User" data-items-id="62" data-actortype="observer" data-glpi-popover-source="contentuser_opt_observerUser62" data-bs-original-title="" title=""><i class="ti  fa-fw ti-user mx-1" title="Usuario"></i><span class="actor_text">FERNANDEZ PONCE  GIOVANNI MIGUEL</span><button class="btn btn-sm btn-ghost-secondary edit-notify-user" data-bs-toggle="tooltip" data-bs-placement="top" title="" type="button" data-bs-original-title="Seguimiento por email">
+               <i class="fas fa-bell notify-icon"></i>
+            </button><span class="assign_infos ms-1" title="" data-bs-toggle="tooltip" data-bs-placement="top" data-id="62" data-fk="users_id_observer" data-bs-original-title=""><span class="badge bg-secondary-lt">
+                  <a href="/glpi/front/ticket.php?criteria%5B0%5D%5Bfield%5D=66&amp;criteria%5B0%5D%5Bsearchtype%5D=equals&amp;criteria%5B0%5D%5Bvalue%5D=62&amp;criteria%5B0%5D%5Blink%5D=AND&amp;criteria%5B1%5D%5Bfield%5D=12&amp;criteria%5B1%5D%5Bsearchtype%5D=equals&amp;criteria%5B1%5D%5Bvalue%5D=notold&amp;criteria%5B1%5D%5Blink%5D=AND&amp;reset=reset">9</a>
+               </span></span></span></li><li class="select2-search select2-search--inline"><input class="select2-search__field" type="search" tabindex="0" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" role="searchbox" aria-autocomplete="list" placeholder="" style="width: 0.75em;"></li></ul></span></span><span class="dropdown-wrapper" aria-hidden="true"></span></span>
+
+         
+<button type="submit" form="addme_as_observer_1258748415" name="id" value="7362" class="btn btn-icon btn-sm btn-ghost-secondary float-end mt-1 ms-1" title="" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-original-title="Asociarme">
+   <i class="fas fa-male"></i>
+</button>
+
+   
+      
+   <script type="text/javascript">
+
+   // Do not use jquery ready wrapper here as it behave unexpectedly with ajax
+   // requests, adding an unnecessary delay
+   (function() {
+      var actorytype = 'observer';
+
+      // function to display an option in the list or the selected input
+      var genericTemplate_180457239 = function(option = {}, is_selection = false) {
+         var element   = $(option.element);
+         var itemtype  = element.data('itemtype') ?? option.itemtype;
+         var items_id  = element.data('items-id') ?? option.items_id;
+         var text      = escapeMarkupText(element.data('text') ?? option.text ?? '');
+         var title     = escapeMarkupText(element.data('title') ?? option.title ?? '');
+         var use_notif = element.data('use-notification') ?? option.use_notification ?? 1;
+         var alt_email = element.data('alternative-email') ?? option.alternative_email ?? '';
+
+         var icon = "";
+         var fk   = "";
+         switch (itemtype) {
+            case "User":
+               if (items_id == 0) {
+                  text = alt_email;
+                  icon = `<i class="ti  fa-fw ti-mail mx-1" title="Correo electrónico directo"></i>`;
+               } else {
+                  icon = `<i class="ti  fa-fw ti-user mx-1" title="Usuario"></i>`;
+               }
+               if ("observer" == "assign") {
+                  fk = "users_id_assign";
+               } else if ("observer" == "requester") {
+                  fk = "users_id_requester";
+               } else if ("observer" == "observer") {
+                  fk = "users_id_observer";
+               }
+               break;
+            case "Group":
+               icon = `<i class="ti  fa-fw ti-users mx-1" title="Grupo"></i>`;
+               if ("observer" == "assign") {
+                  fk = "groups_id_assign";
+               } else if ("observer" == "requester") {
+                  fk = "groups_id_requester";
+               } else if ("observer" == "observer") {
+                  fk = "groups_id_observer";
+               }
+               break;
+            case "Supplier":
+               icon = `<i class="ti fa-fw ti-package mx-1" title="Proveedor"></i>`;
+               fk   = "suppliers_id_assign";
+               break;
+         }
+
+         var actions = "";
+                  if (['User', 'Supplier', 'Email'].includes(itemtype)
+            && is_selection) {
+            var fa_class = "far";
+            if (use_notif) {
+               fa_class = "fas";
+            }
+            actions = `<button class="btn btn-sm btn-ghost-secondary edit-notify-user"
+                              data-bs-toggle="tooltip" data-bs-placement="top"
+                              title="Seguimiento por email"
+                              type="button">
+               <i class="${fa_class} fa-bell notify-icon"></i>
+            </button>`;
+         }
+         
+         // manage specific display for tree data (like groups)
+         var indent = "";
+         if (!is_selection && "level" in option && option.level > 1) {
+            for (let index = 1; index < option.level; index++) {
+               indent = "&nbsp;&nbsp;&nbsp;"+indent;
+            }
+            indent = indent+"&raquo;";
+         }
+
+         // prepare html for option element
+         var text = (is_selection && itemtype == "Group") ? title : text;
+         var option_text    = `<span class="actor_text">${text}</span>`;
+         var option_element = $(`<span class="actor_entry" data-itemtype="${itemtype}" data-items-id="${items_id}" data-actortype="${actorytype}">${indent}${icon}${option_text}${actions}</span>`);
+
+          if (is_selection && itemtype == "User") {
+              const unique_id = "user_opt_" + actor_select.attr('data-actor-type') + "User" + items_id;
+              $.ajax({
+                  url: '/glpi/ajax/comments.php',
+                  type: 'POST',
+                  data: {
+                      'itemtype': 'User',
+                      'value': items_id,
+                  }
+              }).then((result) => {
+                  if (result) {
+                      actor_select.parent().append('<' + `div id="content${unique_id}" style="display: none;">` + result + '<' + '/div>');
+                      option_element.attr('data-glpi-popover-source', `content${unique_id}`);
+                  }
+              });
+          }
+
+         if (is_selection && itemtype == "Group") {
+            const unique_id = "group_opt_" + actor_select.attr('data-actor-type') + "Group" + items_id;
+            $.ajax({
+               url: '/glpi/ajax/comments.php',
+               type: 'POST',
+               data: {
+                  'itemtype': 'Group',
+                  'value': items_id,
+               }
+            }).then((result) => {
+               if (result) {
+                  actor_select.parent().append('<' + `div id="content${unique_id}" style="display: none;">` + result + '<' + '/div>');
+                  option_element.attr('data-glpi-popover-source', `content${unique_id}`);
+               }
+            });
+         }
+
+         if (is_selection && itemtype == "Supplier") {
+            const unique_id = "supplier_opt_" + actor_select.attr('data-actor-type') + "Supplier" + items_id;
+            $.ajax({
+               url: '/glpi/ajax/comments.php',
+               type: 'POST',
+               data: {
+                  'itemtype': 'Supplier',
+                  'value': items_id,
+               }
+            }).then((result) => {
+               if (result) {
+                  actor_select.parent().append('<' + `div id="content${unique_id}" style="display: none;">` + result + '<' + '/div>');
+                  option_element.attr('data-glpi-popover-source', `content${unique_id}`);
+               }
+            });
+         }
+
+         // manage ticket information (number of assigned ticket for an actor)
+         if (is_selection && itemtype != "Email") {
+            var label = '';
+            if ("observer" == "assign") {
+               label = "Número de casos ya asignados";
+            } else if ("observer" == "requester") {
+               label = "Cantidad de casos como solicitante";
+            }
+            var existing_element = $(
+               `<span class="assign_infos ms-1" title="${label}"
+                     data-bs-toggle="tooltip" data-bs-placement="top"
+                     data-id="${items_id}" data-fk="${fk}">
+                  <i class="fas fa-spinner fa-spin"></i>
+               </span>`
+            );
+            option_element.append(existing_element);
+
+            $.get("/glpi/ajax/actorinformation.php", {
+               [fk]: items_id,
+               only_number: true,
+            }).done(function (number) {
+               var badge = "";
+               if (number.length > 0) {
+                  badge = `<span class="badge bg-secondary-lt">
+                  ${number}
+               </span>`;
+               }
+               existing_element.html(badge);
+            });
+         }
+
+         return option_element;
+      };
+
+      var select2_width = "calc(100% - 30px)";
+
+      const actor_select = $("#actor_180457239");
+      actor_select.select2({
+         tags: true,
+         width: select2_width,
+         tokenSeparators: [',', ' '],
+         containerCssClass: 'actor-field',
+         templateSelection: function(option) { return genericTemplate_180457239(option, true); },
+         templateResult:    function(option) { return genericTemplate_180457239(option, false); },
+         disabled: false,
+         createTag: function (params) {
+            var term = $.trim(params.term);
+
+            if (term === '') {
+               return null;
+            }
+
+            // Don't offset to create a tag if it's not an email
+            if (!new RegExp(/^[\w-\.]+@([\w-]+\.)+[\w-]{2,63}$/).test(term)) {
+               // Return null to disable tag creation
+               return null;
+            }
+
+            return {
+               id: term,
+               text: term,
+               itemtype: "User",
+               items_id: 0,
+               use_notification: 1,
+               alternative_email: term,
+            }
+         },
+         ajax: {
+            url: '/glpi/ajax/actors.php',
+            datatype: 'json',
+            type: 'POST',
+            delay:250,
+            data: function (params) {
+               var is_new_item = false;
+               return {
+                  action: 'getActors',
+                  actortype: actorytype,
+                  users_right: 'all',
+                  entity_restrict: (actors.requester.length == 0 && is_new_item) ? -1 : 2,
+                  searchText: params.term,
+                  _idor_token: 'b4fbe0b08f08f9755091191d69481c0ec8093b06eebbc61e17b784487baaa328',
+                  itiltemplate_class: 'TicketTemplate',
+                  itiltemplates_id: 1,
+                  itemtype: 'Ticket',
+                  items_id: 7362,
+                  item: {"id":7362,"entities_id":2,"name":"Nuevos AVAL 07.07.2026 ciclo 11 de Julio","date":"2026-07-07 11:21:17","closedate":null,"solvedate":null,"takeintoaccountdate":null,"date_mod":"2026-07-07 11:23:15","users_id_lastupdater":10,"status":1,"users_id_recipient":10,"requesttypes_id":1,"urgency":3,"impact":3,"priority":3,"itilcategories_id":27,"type":2,"global_validation":1,"slas_id_ttr":0,"slas_id_tto":0,"slalevels_id_ttr":0,"time_to_resolve":null,"time_to_own":null,"begin_waiting_date":null,"sla_waiting_duration":0,"ola_waiting_duration":0,"olas_id_tto":0,"olas_id_ttr":0,"olalevels_id_ttr":0,"ola_tto_begin_date":null,"ola_ttr_begin_date":null,"internal_time_to_resolve":null,"internal_time_to_own":null,"waiting_duration":0,"close_delay_stat":0,"solve_delay_stat":0,"takeintoaccount_delay_stat":0,"actiontime":0,"is_deleted":0,"locations_id":0,"validation_percent":0,"date_creation":"2026-07-07 11:23:15"},
+                  returned_itemtypes: ["User","Group","Supplier"],
+                  page: params.page || 1
+               };
+            },
+         }
+      }).on('select2:open', () => {
+          // Close popovers
+          $('.popover').popover('hide');
+      });
+
+      $(function () {
+         actor_select.parent().popover({
+            selector: '[data-glpi-popover-source]',
+            container: actor_select.parent(),
+            html: true,
+            sanitize: false,
+            trigger: 'hover',
+            delay: {
+               hide: 300
+            },
+            template: '<' + 'div class="popover shadow" role="tooltip"><' + 'div class="popover-arrow"><' + '/div><' + 'h3 class="popover-header"><' + '/h3><' + 'div class="popover-body"><' + '/div><' + '/div>',
+            content: function() {
+               // Close other popovers
+               $('.popover').popover('hide');
+               return $('#' + $(this).attr('data-glpi-popover-source')).html();
+            }
+         }).on('hide.bs.popover', function () {
+            // prevent closing popover when user card is hover
+            if ($('.user-info-card:hover').length > 0) {
+               return false;
+            }
+            // prevent closing popover when group card is hover
+            if ($('.group-info-card:hover').length > 0) {
+               return false;
+            }
+            // prevent closing popover when supplier card is hover
+            if ($('.supplier-info-card:hover').length > 0) {
+               return false;
+            }
+         });
+      });
+
+        // when the mouse leave the user card in the popover, close it
+        $(document).on('mouseleave', '.user-info-card', function() {
+            setTimeout(() => {
+                $('.popover').popover('hide');
+            }, 300);
+        });
+
+        // when the mouse leave the group card in the popover, close it
+        $(document).on('mouseleave', '.group-info-card', function() {
+            setTimeout(() => {
+                $('.popover').popover('hide');
+            }, 300);
+        });
+
+      // manage actors change
+      var updateActors180457239 = function() {
+         var data = $("#actor_180457239").select2('data');
+
+         var new_actors = [];
+         data.forEach(function(selection) {
+            var element = $(selection.element);
+
+            var itemtype  = selection.itemtype ?? element.data('itemtype');
+            var items_id  = selection.items_id ?? element.data('items-id');
+            var use_notif = selection.use_notification  ?? element.data('use-notification')  ?? false;
+            var def_email = selection.default_email ?? element.data('default-email') ?? '';
+            var alt_email = selection.alternative_email ?? element.data('alternative-email') ?? '';
+
+            if (itemtype == "Email") {
+               itemtype  = "User";
+               use_notif = true;
+               alt_email = selection.id;
+            }
+
+            new_actors.push({
+               itemtype: itemtype,
+               items_id: items_id,
+               use_notification: use_notif,
+               default_email: def_email,
+               alternative_email: alt_email,
+            });
+         });
+
+         actors[actorytype] = new_actors;
+
+         saveActorsToDom();
+      };
+      $("#actor_180457239").on('select2:select', function () {
+         updateActors180457239();
+         
+      });
+      $("#actor_180457239").on('select2:unselect', function () {
+         updateActors180457239();
+         
+      });
+
+      // intercept event for edit notification button
+      document.addEventListener('click', event => {
+         if (event.target.closest("#actor_180457239 + .select2 .edit-notify-user")) {
+            return openNotifyModal(event);
+         }
+         // if a click on assign info is detected prevent opening of select2
+         if (event.target.closest("#actor_180457239 + .select2 .assign_infos")) {
+            event.stopPropagation();
+         }
+      }, {capture: true})
+      document.addEventListener('keydown', event => {
+         if (event.target.closest("#actor_180457239 + .select2 .edit-notify-user")
+            && event.key == "Enter") {
+            return openNotifyModal(event);
+         }
+      }, {capture: true})
+
+               })();
+   </script>
+
+   
+      <div id="contentuser_opt_observerUser62" style="display: none;">
+
+<div class="p-0 user-info-card">
+   <div class="row">
+      <div class="col-auto pt-1">
+                     
+
+   <a href="/glpi/front/user.form.php?id=62" class="d-flex align-items-center">
+
+<span class="avatar avatar-md rounded" style=" background-color: #e87de8; aspect-ratio: 1;">
+            GF
+   </span>
+
+   
+   </a>
+
+               </div>
+      <div class="col ms-2">
+         <h4 class="card-title mb-1">
+                           <a href="/glpi/front/user.form.php?id=62">FERNANDEZ PONCE  GIOVANNI MIGUEL</a>
+                     </h4>
+
+         <div class="text-muted">
+                            <div>
+                    <i class="fa-fw fas fa-id-badge"></i>
+                    gfernandez@dextratekia.com
+                </div>
+                                       <div>
+                  <i class="fas fa-fw fa-envelope"></i>
+                  <a href="mailto:gfernandez@dextratekia.com">gfernandez@dextratekia.com</a>
+               </div>
+                                                                                             </div>
+      </div>
+
+         </div>
+</div>
+</div><div id="contentuser_opt_observerUser31" style="display: none;">
+
+<div class="p-0 user-info-card">
+   <div class="row">
+      <div class="col-auto pt-1">
+                     
+
+   <a href="/glpi/front/user.form.php?id=31" class="d-flex align-items-center">
+
+<span class="avatar avatar-md rounded" style=" background-color: #81e49b; aspect-ratio: 1;">
+            MH
+   </span>
+
+   
+   </a>
+
+               </div>
+      <div class="col ms-2">
+         <h4 class="card-title mb-1">
+                           <a href="/glpi/front/user.form.php?id=31">Huayhuameza Mauricio</a>
+                     </h4>
+
+         <div class="text-muted">
+                            <div>
+                    <i class="fa-fw fas fa-id-badge"></i>
+                    operadorbasededatos2@callease.com.pe
+                </div>
+                                       <div>
+                  <i class="fas fa-fw fa-envelope"></i>
+                  <a href="mailto:operadorbasededatos2@callease.com.pe">operadorbasededatos2@callease.com.pe</a>
+               </div>
+                                                                                                   <div title="" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-original-title="Grupo predeterminado">
+                  <i class="fas fa-fw fa-users"></i>
+                  BD y Desarrollo
+               </div>
+                     </div>
+      </div>
+
+         </div>
+</div>
+</div><div id="contentuser_opt_observerUser9" style="display: none;">
+
+<div class="p-0 user-info-card">
+   <div class="row">
+      <div class="col-auto pt-1">
+                     
+
+   <a href="/glpi/front/user.form.php?id=9" class="d-flex align-items-center">
+
+<span class="avatar avatar-md rounded" style=" background-color: #67bde4; aspect-ratio: 1;">
+            MC
+   </span>
+
+   
+   </a>
+
+               </div>
+      <div class="col ms-2">
+         <h4 class="card-title mb-1">
+                           <a href="/glpi/front/user.form.php?id=9">CAMPOS MEJIA  MARCO ANTONIO</a>
+                     </h4>
+
+         <div class="text-muted">
+                            <div>
+                    <i class="fa-fw fas fa-id-badge"></i>
+                    mcampos@avalperu.com
+                </div>
+                                       <div>
+                  <i class="fas fa-fw fa-envelope"></i>
+                  <a href="mailto:mcampos@avalperu.com">mcampos@avalperu.com</a>
+               </div>
+                                                                                             </div>
+      </div>
+
+         </div>
+</div>
+</div></div>
+      
+   </div>
+
+                  
+   
+               
+   
+                     
+                              
+            
+            
+   <div class="form-field col-12  mb-2">
+          
+               
+      
+      
+   <label class="col-form-label " for="assign_99452566">
+      Asignado a
+      
+      <span class="required">*</span>
+      
+   </label>
+
+      <div class=" field-container">
+               
+
+
+   
+
+
+   <select class="form-select select2-hidden-accessible" multiple="" id="actor_556301741" data-actor-type="assign" required="" data-select2-id="actor_556301741" tabindex="-1" aria-hidden="true">
+      </select><span class="select2 select2-container select2-container--default" dir="ltr" data-select2-id="15" style="width: calc(100% - 30px);"><span class="selection"><span class="select2-selection select2-selection--multiple actor-field" role="combobox" aria-haspopup="true" aria-expanded="false" tabindex="-1" aria-disabled="false"><ul class="select2-selection__rendered"><li class="select2-search select2-search--inline"><input class="select2-search__field" type="search" tabindex="0" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" role="searchbox" aria-autocomplete="list" placeholder="" style="width: 0.75em;"></li></ul></span></span><span class="dropdown-wrapper" aria-hidden="true"></span></span>
+
+         
+<button type="submit" form="addme_as_assign_1258748415" name="id" value="7362" class="btn btn-icon btn-sm btn-ghost-secondary float-end mt-1 ms-1" title="" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-original-title="Asociarme">
+   <i class="fas fa-male"></i>
+</button>
+
+   
+      
+   <script type="text/javascript">
+
+   // Do not use jquery ready wrapper here as it behave unexpectedly with ajax
+   // requests, adding an unnecessary delay
+   (function() {
+      var actorytype = 'assign';
+
+      // function to display an option in the list or the selected input
+      var genericTemplate_556301741 = function(option = {}, is_selection = false) {
+         var element   = $(option.element);
+         var itemtype  = element.data('itemtype') ?? option.itemtype;
+         var items_id  = element.data('items-id') ?? option.items_id;
+         var text      = escapeMarkupText(element.data('text') ?? option.text ?? '');
+         var title     = escapeMarkupText(element.data('title') ?? option.title ?? '');
+         var use_notif = element.data('use-notification') ?? option.use_notification ?? 1;
+         var alt_email = element.data('alternative-email') ?? option.alternative_email ?? '';
+
+         var icon = "";
+         var fk   = "";
+         switch (itemtype) {
+            case "User":
+               if (items_id == 0) {
+                  text = alt_email;
+                  icon = `<i class="ti  fa-fw ti-mail mx-1" title="Correo electrónico directo"></i>`;
+               } else {
+                  icon = `<i class="ti  fa-fw ti-user mx-1" title="Usuario"></i>`;
+               }
+               if ("assign" == "assign") {
+                  fk = "users_id_assign";
+               } else if ("assign" == "requester") {
+                  fk = "users_id_requester";
+               } else if ("assign" == "observer") {
+                  fk = "users_id_observer";
+               }
+               break;
+            case "Group":
+               icon = `<i class="ti  fa-fw ti-users mx-1" title="Grupo"></i>`;
+               if ("assign" == "assign") {
+                  fk = "groups_id_assign";
+               } else if ("assign" == "requester") {
+                  fk = "groups_id_requester";
+               } else if ("assign" == "observer") {
+                  fk = "groups_id_observer";
+               }
+               break;
+            case "Supplier":
+               icon = `<i class="ti fa-fw ti-package mx-1" title="Proveedor"></i>`;
+               fk   = "suppliers_id_assign";
+               break;
+         }
+
+         var actions = "";
+                  if (['User', 'Supplier', 'Email'].includes(itemtype)
+            && is_selection) {
+            var fa_class = "far";
+            if (use_notif) {
+               fa_class = "fas";
+            }
+            actions = `<button class="btn btn-sm btn-ghost-secondary edit-notify-user"
+                              data-bs-toggle="tooltip" data-bs-placement="top"
+                              title="Seguimiento por email"
+                              type="button">
+               <i class="${fa_class} fa-bell notify-icon"></i>
+            </button>`;
+         }
+         
+         // manage specific display for tree data (like groups)
+         var indent = "";
+         if (!is_selection && "level" in option && option.level > 1) {
+            for (let index = 1; index < option.level; index++) {
+               indent = "&nbsp;&nbsp;&nbsp;"+indent;
+            }
+            indent = indent+"&raquo;";
+         }
+
+         // prepare html for option element
+         var text = (is_selection && itemtype == "Group") ? title : text;
+         var option_text    = `<span class="actor_text">${text}</span>`;
+         var option_element = $(`<span class="actor_entry" data-itemtype="${itemtype}" data-items-id="${items_id}" data-actortype="${actorytype}">${indent}${icon}${option_text}${actions}</span>`);
+
+          if (is_selection && itemtype == "User") {
+              const unique_id = "user_opt_" + actor_select.attr('data-actor-type') + "User" + items_id;
+              $.ajax({
+                  url: '/glpi/ajax/comments.php',
+                  type: 'POST',
+                  data: {
+                      'itemtype': 'User',
+                      'value': items_id,
+                  }
+              }).then((result) => {
+                  if (result) {
+                      actor_select.parent().append('<' + `div id="content${unique_id}" style="display: none;">` + result + '<' + '/div>');
+                      option_element.attr('data-glpi-popover-source', `content${unique_id}`);
+                  }
+              });
+          }
+
+         if (is_selection && itemtype == "Group") {
+            const unique_id = "group_opt_" + actor_select.attr('data-actor-type') + "Group" + items_id;
+            $.ajax({
+               url: '/glpi/ajax/comments.php',
+               type: 'POST',
+               data: {
+                  'itemtype': 'Group',
+                  'value': items_id,
+               }
+            }).then((result) => {
+               if (result) {
+                  actor_select.parent().append('<' + `div id="content${unique_id}" style="display: none;">` + result + '<' + '/div>');
+                  option_element.attr('data-glpi-popover-source', `content${unique_id}`);
+               }
+            });
+         }
+
+         if (is_selection && itemtype == "Supplier") {
+            const unique_id = "supplier_opt_" + actor_select.attr('data-actor-type') + "Supplier" + items_id;
+            $.ajax({
+               url: '/glpi/ajax/comments.php',
+               type: 'POST',
+               data: {
+                  'itemtype': 'Supplier',
+                  'value': items_id,
+               }
+            }).then((result) => {
+               if (result) {
+                  actor_select.parent().append('<' + `div id="content${unique_id}" style="display: none;">` + result + '<' + '/div>');
+                  option_element.attr('data-glpi-popover-source', `content${unique_id}`);
+               }
+            });
+         }
+
+         // manage ticket information (number of assigned ticket for an actor)
+         if (is_selection && itemtype != "Email") {
+            var label = '';
+            if ("assign" == "assign") {
+               label = "Número de casos ya asignados";
+            } else if ("assign" == "requester") {
+               label = "Cantidad de casos como solicitante";
+            }
+            var existing_element = $(
+               `<span class="assign_infos ms-1" title="${label}"
+                     data-bs-toggle="tooltip" data-bs-placement="top"
+                     data-id="${items_id}" data-fk="${fk}">
+                  <i class="fas fa-spinner fa-spin"></i>
+               </span>`
+            );
+            option_element.append(existing_element);
+
+            $.get("/glpi/ajax/actorinformation.php", {
+               [fk]: items_id,
+               only_number: true,
+            }).done(function (number) {
+               var badge = "";
+               if (number.length > 0) {
+                  badge = `<span class="badge bg-secondary-lt">
+                  ${number}
+               </span>`;
+               }
+               existing_element.html(badge);
+            });
+         }
+
+         return option_element;
+      };
+
+      var select2_width = "calc(100% - 30px)";
+
+      const actor_select = $("#actor_556301741");
+      actor_select.select2({
+         tags: true,
+         width: select2_width,
+         tokenSeparators: [',', ' '],
+         containerCssClass: 'actor-field',
+         templateSelection: function(option) { return genericTemplate_556301741(option, true); },
+         templateResult:    function(option) { return genericTemplate_556301741(option, false); },
+         disabled: false,
+         createTag: function (params) {
+            var term = $.trim(params.term);
+
+            if (term === '') {
+               return null;
+            }
+
+            // Don't offset to create a tag if it's not an email
+            if (!new RegExp(/^[\w-\.]+@([\w-]+\.)+[\w-]{2,63}$/).test(term)) {
+               // Return null to disable tag creation
+               return null;
+            }
+
+            return {
+               id: term,
+               text: term,
+               itemtype: "User",
+               items_id: 0,
+               use_notification: 1,
+               alternative_email: term,
+            }
+         },
+         ajax: {
+            url: '/glpi/ajax/actors.php',
+            datatype: 'json',
+            type: 'POST',
+            delay:250,
+            data: function (params) {
+               var is_new_item = false;
+               return {
+                  action: 'getActors',
+                  actortype: actorytype,
+                  users_right: 'own_ticket',
+                  entity_restrict: (actors.requester.length == 0 && is_new_item) ? -1 : 2,
+                  searchText: params.term,
+                  _idor_token: '53cb6df567539b1ae07019b18f26143c9c5ce8a217d417eed32e8b00506f2cb5',
+                  itiltemplate_class: 'TicketTemplate',
+                  itiltemplates_id: 1,
+                  itemtype: 'Ticket',
+                  items_id: 7362,
+                  item: {"id":7362,"entities_id":2,"name":"Nuevos AVAL 07.07.2026 ciclo 11 de Julio","date":"2026-07-07 11:21:17","closedate":null,"solvedate":null,"takeintoaccountdate":null,"date_mod":"2026-07-07 11:23:15","users_id_lastupdater":10,"status":1,"users_id_recipient":10,"requesttypes_id":1,"urgency":3,"impact":3,"priority":3,"itilcategories_id":27,"type":2,"global_validation":1,"slas_id_ttr":0,"slas_id_tto":0,"slalevels_id_ttr":0,"time_to_resolve":null,"time_to_own":null,"begin_waiting_date":null,"sla_waiting_duration":0,"ola_waiting_duration":0,"olas_id_tto":0,"olas_id_ttr":0,"olalevels_id_ttr":0,"ola_tto_begin_date":null,"ola_ttr_begin_date":null,"internal_time_to_resolve":null,"internal_time_to_own":null,"waiting_duration":0,"close_delay_stat":0,"solve_delay_stat":0,"takeintoaccount_delay_stat":0,"actiontime":0,"is_deleted":0,"locations_id":0,"validation_percent":0,"date_creation":"2026-07-07 11:23:15"},
+                  returned_itemtypes: ["User","Group","Supplier"],
+                  page: params.page || 1
+               };
+            },
+         }
+      }).on('select2:open', () => {
+          // Close popovers
+          $('.popover').popover('hide');
+      });
+
+      $(function () {
+         actor_select.parent().popover({
+            selector: '[data-glpi-popover-source]',
+            container: actor_select.parent(),
+            html: true,
+            sanitize: false,
+            trigger: 'hover',
+            delay: {
+               hide: 300
+            },
+            template: '<' + 'div class="popover shadow" role="tooltip"><' + 'div class="popover-arrow"><' + '/div><' + 'h3 class="popover-header"><' + '/h3><' + 'div class="popover-body"><' + '/div><' + '/div>',
+            content: function() {
+               // Close other popovers
+               $('.popover').popover('hide');
+               return $('#' + $(this).attr('data-glpi-popover-source')).html();
+            }
+         }).on('hide.bs.popover', function () {
+            // prevent closing popover when user card is hover
+            if ($('.user-info-card:hover').length > 0) {
+               return false;
+            }
+            // prevent closing popover when group card is hover
+            if ($('.group-info-card:hover').length > 0) {
+               return false;
+            }
+            // prevent closing popover when supplier card is hover
+            if ($('.supplier-info-card:hover').length > 0) {
+               return false;
+            }
+         });
+      });
+
+        // when the mouse leave the user card in the popover, close it
+        $(document).on('mouseleave', '.user-info-card', function() {
+            setTimeout(() => {
+                $('.popover').popover('hide');
+            }, 300);
+        });
+
+        // when the mouse leave the group card in the popover, close it
+        $(document).on('mouseleave', '.group-info-card', function() {
+            setTimeout(() => {
+                $('.popover').popover('hide');
+            }, 300);
+        });
+
+      // manage actors change
+      var updateActors556301741 = function() {
+         var data = $("#actor_556301741").select2('data');
+
+         var new_actors = [];
+         data.forEach(function(selection) {
+            var element = $(selection.element);
+
+            var itemtype  = selection.itemtype ?? element.data('itemtype');
+            var items_id  = selection.items_id ?? element.data('items-id');
+            var use_notif = selection.use_notification  ?? element.data('use-notification')  ?? false;
+            var def_email = selection.default_email ?? element.data('default-email') ?? '';
+            var alt_email = selection.alternative_email ?? element.data('alternative-email') ?? '';
+
+            if (itemtype == "Email") {
+               itemtype  = "User";
+               use_notif = true;
+               alt_email = selection.id;
+            }
+
+            new_actors.push({
+               itemtype: itemtype,
+               items_id: items_id,
+               use_notification: use_notif,
+               default_email: def_email,
+               alternative_email: alt_email,
+            });
+         });
+
+         actors[actorytype] = new_actors;
+
+         saveActorsToDom();
+      };
+      $("#actor_556301741").on('select2:select', function () {
+         updateActors556301741();
+         
+      });
+      $("#actor_556301741").on('select2:unselect', function () {
+         updateActors556301741();
+         
+      });
+
+      // intercept event for edit notification button
+      document.addEventListener('click', event => {
+         if (event.target.closest("#actor_556301741 + .select2 .edit-notify-user")) {
+            return openNotifyModal(event);
+         }
+         // if a click on assign info is detected prevent opening of select2
+         if (event.target.closest("#actor_556301741 + .select2 .assign_infos")) {
+            event.stopPropagation();
+         }
+      }, {capture: true})
+      document.addEventListener('keydown', event => {
+         if (event.target.closest("#actor_556301741 + .select2 .edit-notify-user")
+            && event.key == "Enter") {
+            return openNotifyModal(event);
+         }
+      }, {capture: true})
+
+               })();
+   </script>
+
+   
+      </div>
+      
+   </div>
+
+                  
+   
+<input type="hidden" name="_actors" id="_actors" value="{&quot;requester&quot;:[{&quot;itemtype&quot;:&quot;User&quot;,&quot;items_id&quot;:&quot;10&quot;,&quot;use_notification&quot;:1,&quot;alternative_email&quot;:&quot;&quot;,&quot;default_email&quot;:&quot;dcapistrano@avalperu.com&quot;}],&quot;observer&quot;:[{&quot;itemtype&quot;:&quot;User&quot;,&quot;items_id&quot;:&quot;31&quot;,&quot;use_notification&quot;:1,&quot;alternative_email&quot;:&quot;&quot;,&quot;default_email&quot;:&quot;operadorbasededatos2@callease.com.pe&quot;},{&quot;itemtype&quot;:&quot;User&quot;,&quot;items_id&quot;:&quot;9&quot;,&quot;use_notification&quot;:1,&quot;alternative_email&quot;:&quot;&quot;,&quot;default_email&quot;:&quot;mcampos@avalperu.com&quot;},{&quot;itemtype&quot;:&quot;User&quot;,&quot;items_id&quot;:&quot;62&quot;,&quot;use_notification&quot;:1,&quot;alternative_email&quot;:&quot;&quot;,&quot;default_email&quot;:&quot;gfernandez@dextratekia.com&quot;}],&quot;assign&quot;:[]}">
+
+<div class="modal fade" id="editActorNotifySettings" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+         <h5 class="modal-title">
+            <i class="fas fa-envelope"></i>
+            &nbsp;Editar la configuración de las notificaciones
+         </h5>
+         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+         <div class="mb-3">
+            <label class="form-label" for="actorname">Actor</label>
+            <input type="text" class="form-control" id="actorname" name="_notifications_actorname">
+            <input type="hidden" name="_notifications_actortype" value="">
+            <input type="hidden" name="_notifications_actorindex" value="">
+         </div>
+         <div class="mb-3">
+            <label for="alternative_email" class="form-label">Email</label>
+            <div class="form-check form-switch">
+               <input class="form-check-input" type="checkbox" id="use_notification" name="_notifications_use_notification">
+               <label class="form-check-label" for="use_notification">Seguimiento por email</label>
+            </div>
+            <input type="email" class="form-control" id="alternative_email" name="_notifications_alternative_email">
+         </div>
+      </div>
+      <div class="modal-footer">
+         <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">
+            <i class="ti ti-x"></i>
+            <span>Cerrar<span>
+         </span></span></button>
+         <button type="button" class="btn btn-primary" id="saveActorNotifySettings">
+            <i class="far fa-save"></i>
+            <span>Guardar</span>
+         </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<script type="text/javascript">
+   /* global bootstrap */
+   var editActorNotifySettings_modal = null;
+   $(function () {
+      editActorNotifySettings_modal = new bootstrap.Modal(document.getElementById('editActorNotifySettings'), {});
+   });
+
+   var actors = {
+               requester: [
+                        {
+               itemtype: "User",
+               items_id: "10",
+               use_notification: 1,
+               alternative_email: "",
+               default_email: "dcapistrano@avalperu.com",
+            },
+                     ],
+               observer: [
+                        {
+               itemtype: "User",
+               items_id: "31",
+               use_notification: 1,
+               alternative_email: "",
+               default_email: "operadorbasededatos2@callease.com.pe",
+            },
+                        {
+               itemtype: "User",
+               items_id: "9",
+               use_notification: 1,
+               alternative_email: "",
+               default_email: "mcampos@avalperu.com",
+            },
+                        {
+               itemtype: "User",
+               items_id: "62",
+               use_notification: 1,
+               alternative_email: "",
+               default_email: "gfernandez@dextratekia.com",
+            },
+                     ],
+               assign: [
+                     ],
+         };
+
+   // edit email preference when .edit-notify-user button is activated
+   function openNotifyModal(event) {
+      event.stopPropagation();
+
+      var element = $(event.target).closest('.actor_entry');
+      var itemtype  = element.data('itemtype');
+      var items_id  = element.data('items-id');
+      var actortype = element.data('actortype');
+      var text      = element.find('.actor_text').text().trim();
+
+      actorIndex = actors[actortype].findIndex(element =>
+         element.itemtype == itemtype &&
+         (items_id === 0 ? element.alternative_email == text : element.items_id == items_id)
+      );
+      var actor = actors[actortype][actorIndex];
+
+      var modal = $('#editActorNotifySettings');
+      modal.find("input[name=_notifications_actortype]").val(actortype);
+      modal.find("input[name=_notifications_actorindex]").val(actorIndex);
+      modal.find("input[name=_notifications_actorname]").removeAttr('readonly').val(text).attr('readonly', 'true');
+      modal.find("input[name=_notifications_use_notification]").prop('checked', parseInt(actor.use_notification));
+      modal.find("input[name=_notifications_alternative_email]").attr('placeholder', actor.default_email);
+      modal.find("input[name=_notifications_alternative_email]").val(actor.alternative_email);
+
+      editActorNotifySettings_modal.show();
+   }
+
+   // save edited actor when clicking on save button
+   $(document).on('click', '#saveActorNotifySettings', function(event) {
+      saveNotificationSettings();
+   });
+
+   // prevent submit on enter key in modal (but save notification settings)
+   $(document).on('keyup keypress', '#editActorNotifySettings input', function(event) {
+      var keyCode = event.keyCode || event.which;
+      if (keyCode === 13) {
+         event.preventDefault();
+         saveNotificationSettings();
+         return false;
+      }
+   });
+
+   // save settings from modal (get modal data, and serialize them into input hidden)
+   function saveNotificationSettings() {
+      var modal = $('#editActorNotifySettings');
+      var actortype  = modal.find("input[name=_notifications_actortype]").val();
+      var actorIndex = modal.find("input[name=_notifications_actorindex]").val();
+      var use_notif  = (modal.find("input[name=_notifications_use_notification]").is(":checked") ? 1 : 0);
+      var alt_email  = modal.find("input[name=_notifications_alternative_email]").val();
+
+      var actor = actors[actortype][actorIndex];
+      actor.use_notification = use_notif;
+      actor.alternative_email = alt_email;
+
+      // update notif setting icon for actor
+      var fa_class = "far";
+      if (use_notif) {
+         fa_class = "fas";
+      }
+
+      var actor_entry = $('.actor_entry[data-itemtype='+actor.itemtype+'][data-items-id='+actor.items_id+'][data-actortype='+actortype+']')
+         .filter(function() {
+            if(actor.items_id == 0 && actor.itemtype == "User") {
+               return $(this).text().trim() === actor.alternative_email;
+            }
+            return $(this).text()
+         });
+
+      // toggle notify icon
+      actor_entry.find('.notify-icon')
+         .removeClass('fas far')
+         .addClass(fa_class);
+
+      // toggle text for direct email
+      if (actor.itemtype == "User" && parseInt(actor.items_id) == 0) {
+         actor_entry.find('.actor_text').html(alt_email);
+      }
+
+
+      editActorNotifySettings_modal.hide();
+      saveActorsToDom();
+   }
+
+   // save actors object to dom
+   function saveActorsToDom() {
+      $('#_actors').val(JSON.stringify(actors));
+   }
+   saveActorsToDom();
+</script>
+
+         </div>
+      </div>
+   </div>
+
+               <div class="accordion-item">
+         <h2 class="accordion-header" id="items-heading" title="" data-bs-toggle="tooltip" data-bs-original-title="Elementos">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#items" aria-expanded="true" aria-controls="items">
+               <i class="ti ti-package me-1"></i>
+               <span class="item-title">
+                    Elementos
+                </span>
+               <span class="item-counter badge bg-secondary ms-2">0</span>
+                           </button>
+         </h2>
+         <div id="items" class="accordion-collapse collapse " aria-labelledby="items-heading">
+            <div class="accordion-body accordion-items row m-0 mt-n2">
+               
+<div id="itemAddForm334066782">
+         <div id="tracking_my_devices" class="input-group mb-1"><span class="input-group-text">Mis dispositivos</span><select name="my_items" id="dropdown_my_items334066782" class="form-select select2-hidden-accessible" size="1" data-select2-id="dropdown_my_items334066782" tabindex="-1" aria-hidden="true"><option value="" selected="" data-select2-id="62">-----</option></select><span class="select2 select2-container select2-container--default" dir="ltr" data-select2-id="61"><span class="selection"><span class="select2-selection select2-selection--single" role="combobox" aria-haspopup="true" aria-expanded="false" tabindex="0" aria-disabled="false" aria-labelledby="select2-dropdown_my_items334066782-container"><span class="select2-selection__rendered" id="select2-dropdown_my_items334066782-container" role="textbox" aria-readonly="true" title="-----"><span>-----</span></span><span class="select2-selection__arrow" role="presentation"><b role="presentation"></b></span></span></span><span class="dropdown-wrapper" aria-hidden="true"></span></span><script type="text/javascript">
+//<![CDATA[
+
+$(function() {
+         const select2_el = $('#dropdown_my_items334066782').select2({
+            
+            width: '',
+            dropdownAutoWidth: true,
+            dropdownParent: $('#dropdown_my_items334066782').closest('div.modal, div.dropdown-menu, body'),
+            quietMillis: 100,
+            minimumResultsForSearch: 10,
+            matcher: function(params, data) {
+               // store last search in the global var
+               query = params;
+
+               // If there are no search terms, return all of the data
+               if ($.trim(params.term) === '') {
+                  return data;
+               }
+
+               var searched_term = getTextWithoutDiacriticalMarks(params.term);
+               var data_text = typeof(data.text) === 'string'
+                  ? getTextWithoutDiacriticalMarks(data.text)
+                  : '';
+               var select2_fuzzy_opts = {
+                  pre: '<span class="select2-rendered__match">',
+                  post: '</span>',
+               };
+
+               if (data_text.indexOf('>') !== -1 || data_text.indexOf('<') !== -1) {
+                  // escape text, if it contains chevrons (can already be escaped prior to this point :/)
+                  data_text = jQuery.fn.select2.defaults.defaults.escapeMarkup(data_text);
+               }
+
+               // Skip if there is no 'children' property
+               if (typeof data.children === 'undefined') {
+                  var match  = fuzzy.match(searched_term, data_text, select2_fuzzy_opts);
+                  if (match == null) {
+                     return false;
+                  }
+                  data.rendered_text = match.rendered_text;
+                  data.score = match.score;
+                  return data;
+               }
+
+               // `data.children` contains the actual options that we are matching against
+               // also check in `data.text` (optgroup title)
+               var filteredChildren = [];
+
+               $.each(data.children, function (idx, child) {
+                  var child_text = typeof(child.text) === 'string'
+                     ? getTextWithoutDiacriticalMarks(child.text)
+                     : '';
+
+                  if (child_text.indexOf('>') !== -1 || child_text.indexOf('<') !== -1) {
+                     // escape text, if it contains chevrons (can already be escaped prior to this point :/)
+                     child_text = jQuery.fn.select2.defaults.defaults.escapeMarkup(child_text);
+                  }
+
+                  var match_child = fuzzy.match(searched_term, child_text, select2_fuzzy_opts);
+                  var match_text  = fuzzy.match(searched_term, data_text, select2_fuzzy_opts);
+                  if (match_child !== null || match_text !== null) {
+                     if (match_text !== null) {
+                        data.score         = match_text.score;
+                        data.rendered_text = match_text.rendered;
+                     }
+
+                     if (match_child !== null) {
+                        child.score         = match_child.score;
+                        child.rendered_text = match_child.rendered;
+                     }
+                     filteredChildren.push(child);
+                  }
+               });
+
+               // If we matched any of the group's children, then set the matched children on the group
+               // and return the group object
+               if (filteredChildren.length) {
+                  var modifiedData = $.extend({}, data, true);
+                  modifiedData.children = filteredChildren;
+
+                  // You can return modified objects from here
+                  // This includes matching the `children` how you want in nested data sets
+                  return modifiedData;
+               }
+
+               // Return `null` if the term should not be displayed
+               return null;
+            },
+            templateResult: templateResult,
+            templateSelection: templateSelection,
+         })
+         .bind('setValue', function(e, value) {
+            $('#dropdown_my_items334066782').val(value).trigger('change');
+         })
+         $('label[for=dropdown_my_items334066782]').on('click', function(){ $('#dropdown_my_items334066782').select2('open'); });
+         $('#dropdown_my_items334066782').on('select2:open', function(e){
+            const search_input = document.querySelector(`.select2-search__field[aria-controls='select2-${e.target.id}-results']`);
+            if (search_input) {
+               search_input.focus();
+            }
+         });
+      });
+
+//]]>
+</script><span id="item_ticket_selection_information334066782" class="ms-1"></span></div><script type="text/javascript">$(function() {$('#dropdown_my_items334066782').on(
+               'change',
+               function(event) {$('#item_ticket_selection_information334066782').load('/glpi/ajax/ticketiteminformation.php'
+,{my_items:$('#dropdown_my_items334066782').val()}
+)
+});
+});</script>
+      <div id="tracking_all_devices334066782" class="input-group mb-1"><span class="input-group-text">O búsqueda completa</span><select name="itemtype" id="dropdown_itemtype334066782" class="form-select select2-hidden-accessible" size="1" data-select2-id="dropdown_itemtype334066782" tabindex="-1" aria-hidden="true"><option value="0" data-select2-id="64">-----</option><option value="Database">Base de datos</option><option value="Rack">Bastidor</option><option value="Computer">Computadora</option><option value="DCRoom">Cuarto de servidor</option><option value="NetworkEquipment">Dispositivo de red</option><option value="Printer">Impresora</option><option value="Monitor">Monitor</option><option value="Peripheral">Peripheral</option><option value="Software">Programa</option><option value="Enclosure">Recinto</option><option value="Phone">Teléfono</option></select><span class="select2 select2-container select2-container--default" dir="ltr" data-select2-id="63"><span class="selection"><span class="select2-selection select2-selection--single" role="combobox" aria-haspopup="true" aria-expanded="false" tabindex="0" aria-disabled="false" aria-labelledby="select2-dropdown_itemtype334066782-container"><span class="select2-selection__rendered" id="select2-dropdown_itemtype334066782-container" role="textbox" aria-readonly="true" title="-----"><span>-----</span></span><span class="select2-selection__arrow" role="presentation"><b role="presentation"></b></span></span></span><span class="dropdown-wrapper" aria-hidden="true"></span></span><script type="text/javascript">
+//<![CDATA[
+
+$(function() {
+         const select2_el = $('#dropdown_itemtype334066782').select2({
+            
+            width: '',
+            dropdownAutoWidth: true,
+            dropdownParent: $('#dropdown_itemtype334066782').closest('div.modal, div.dropdown-menu, body'),
+            quietMillis: 100,
+            minimumResultsForSearch: 10,
+            matcher: function(params, data) {
+               // store last search in the global var
+               query = params;
+
+               // If there are no search terms, return all of the data
+               if ($.trim(params.term) === '') {
+                  return data;
+               }
+
+               var searched_term = getTextWithoutDiacriticalMarks(params.term);
+               var data_text = typeof(data.text) === 'string'
+                  ? getTextWithoutDiacriticalMarks(data.text)
+                  : '';
+               var select2_fuzzy_opts = {
+                  pre: '<span class="select2-rendered__match">',
+                  post: '</span>',
+               };
+
+               if (data_text.indexOf('>') !== -1 || data_text.indexOf('<') !== -1) {
+                  // escape text, if it contains chevrons (can already be escaped prior to this point :/)
+                  data_text = jQuery.fn.select2.defaults.defaults.escapeMarkup(data_text);
+               }
+
+               // Skip if there is no 'children' property
+               if (typeof data.children === 'undefined') {
+                  var match  = fuzzy.match(searched_term, data_text, select2_fuzzy_opts);
+                  if (match == null) {
+                     return false;
+                  }
+                  data.rendered_text = match.rendered_text;
+                  data.score = match.score;
+                  return data;
+               }
+
+               // `data.children` contains the actual options that we are matching against
+               // also check in `data.text` (optgroup title)
+               var filteredChildren = [];
+
+               $.each(data.children, function (idx, child) {
+                  var child_text = typeof(child.text) === 'string'
+                     ? getTextWithoutDiacriticalMarks(child.text)
+                     : '';
+
+                  if (child_text.indexOf('>') !== -1 || child_text.indexOf('<') !== -1) {
+                     // escape text, if it contains chevrons (can already be escaped prior to this point :/)
+                     child_text = jQuery.fn.select2.defaults.defaults.escapeMarkup(child_text);
+                  }
+
+                  var match_child = fuzzy.match(searched_term, child_text, select2_fuzzy_opts);
+                  var match_text  = fuzzy.match(searched_term, data_text, select2_fuzzy_opts);
+                  if (match_child !== null || match_text !== null) {
+                     if (match_text !== null) {
+                        data.score         = match_text.score;
+                        data.rendered_text = match_text.rendered;
+                     }
+
+                     if (match_child !== null) {
+                        child.score         = match_child.score;
+                        child.rendered_text = match_child.rendered;
+                     }
+                     filteredChildren.push(child);
+                  }
+               });
+
+               // If we matched any of the group's children, then set the matched children on the group
+               // and return the group object
+               if (filteredChildren.length) {
+                  var modifiedData = $.extend({}, data, true);
+                  modifiedData.children = filteredChildren;
+
+                  // You can return modified objects from here
+                  // This includes matching the `children` how you want in nested data sets
+                  return modifiedData;
+               }
+
+               // Return `null` if the term should not be displayed
+               return null;
+            },
+            templateResult: templateResult,
+            templateSelection: templateSelection,
+         })
+         .bind('setValue', function(e, value) {
+            $('#dropdown_itemtype334066782').val(value).trigger('change');
+         })
+         $('label[for=dropdown_itemtype334066782]').on('click', function(){ $('#dropdown_itemtype334066782').select2('open'); });
+         $('#dropdown_itemtype334066782').on('select2:open', function(e){
+            const search_input = document.querySelector(`.select2-search__field[aria-controls='select2-${e.target.id}-results']`);
+            if (search_input) {
+               search_input.focus();
+            }
+         });
+      });
+
+//]]>
+</script><script type="text/javascript">$(function() {$('#dropdown_itemtype334066782').on(
+               'change',
+               function(event) {$('#results_itemtype334066782').load('/glpi/ajax/dropdownTrackingDeviceType.php'
+,{itemtype:$('#dropdown_itemtype334066782').val(),entity_restrict:2,admin:1,used:[],multiple:0,rand:334066782,myname:"add_items_id"}
+)
+});
+});</script><span id="results_itemtype334066782">
+</span>
+</div>
+      <a href="javascript:itemAction334066782('add');" class="btn btn-sm btn-outline-secondary">
+         <i class="fas fa-plus"></i>
+         <span>Añadir</span>
+      </a>
+   
+   
+         <input type="hidden" value="0" name="items_id">
+   
+         <script>
+      function refreshItemCounter334066782() {
+         const item_form = $("#itemAddForm334066782");
+         let item_count = item_form.find('input[type="hidden"][name^="items_id["]').length;
+         item_form.closest('.accordion-item').find('.item-counter').text(item_count);
+      }
+
+      function itemAction334066782(action, itemtype, items_id) {
+          if (itemtype === undefined && items_id === undefined) {
+              const my_items_dropdown = $('#dropdown_my_items334066782');
+              if (my_items_dropdown.length > 0) {
+                 const val = my_items_dropdown.val();
+                 if (val && val.includes('_')) {
+                    itemtype = val.split('_')[0];
+                    items_id = val.split('_')[1];
+                 }
+              }
+              if (itemtype === undefined && items_id === undefined) {
+                  const dropdown_itemtype = $('#dropdown_itemtype334066782');
+                  const dropdown_items_id = $('#dropdown_add_items_id334066782');
+                  if (dropdown_itemtype.length > 0 && dropdown_items_id.length > 0) {
+                      itemtype = dropdown_itemtype.val();
+                      items_id = dropdown_items_id.val();
+                  }
+              }
+          }
+         if (!itemtype || !items_id) {
+            glpi_toast_error("Please select an item to add");
+            return;
+         }
+         $.ajax({
+            method: 'POST',
+            url: CFG_GLPI.root_doc + '/ajax/itemTicket.php',
+            dataType: 'html',
+            data: {
+               'action': action,
+               'rand': 334066782,
+               'params': {"id":7362,"_users_id_requester":10,"items_id":[],"itemtype":"","_canupdate":2,"entities_id":2},
+               'my_items': $('#dropdown_my_items334066782').val(),
+               'itemtype': itemtype,
+               'items_id': items_id,
+            },
+            success: function(response) {
+               $("#itemAddForm334066782").replaceWith(response);
+            }
+         });
+      }
+      refreshItemCounter334066782();
+   </script>
+</div>
+
+            </div>
+         </div>
+      </div>
+   
+         
+                                 <div class="accordion-item">
+            <h2 class="accordion-header" id="service-levels-heading" title="" data-bs-toggle="tooltip" data-bs-original-title="Niveles de servicio">
+               <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#service-levels" aria-expanded="true" aria-controls="service-levels">
+                  <i class="ti ti-alarm me-1"></i>
+                  <span class="item-title">
+                     Niveles de servicio
+                  </span>
+                                 </button>
+            </h2>
+            <div id="service-levels" class="accordion-collapse collapse " aria-labelledby="service-levels-heading">
+               <div class="accordion-body row m-0 mt-n2">
+                           
+
+
+
+
+
+         
+                  
+   
+                     
+                              
+            
+            
+   <div class="form-field col-12  mb-2">
+          
+      
+               
+      
+   <label class="col-form-label col-auto" for="slas_id_tto_915282215">
+      TTO
+      
+      
+               <span class="form-help" data-bs-toggle="popover" data-bs-placement="top" data-bs-html="true" data-bs-content="Tiempo en adueñarse" data-bs-original-title="" title="">
+            ?
+         </span>
+      
+   </label>
+
+      <div class=" field-container">
+                              <div class="d-flex align-items-center flex-wrap">
+               
+                                 <div class="la_datefield">
+                              
+   
+      
+   
+                  
+                              
+   <div class="input-group flex-grow-1 flatpickr" id="date_assign_la_167840837">
+                  <input type="hidden" class="form-control rounded-start ps-2 flatpickr-input" data-input="" name="time_to_own" value=""><input class="form-control rounded-start ps-2   form-control input" placeholder="" tabindex="0" type="text">
+               <i class="input-group-text far fa-calendar-alt" data-toggle="" role="button"></i>
+         </div>
+
+      <script>
+      $(function() {
+         $('#date_assign_la_167840837').flatpickr({
+            altInput: true,
+            dateFormat: 'Y-m-d H:i:S',
+            altFormat: 'd-m-Y H:i:S',
+            enableTime: true,
+            wrap: true,
+            enableSeconds: true,
+            weekNumbers: true,
+            time_24hr: true,
+            allowInput: true,
+            clickOpens: true,
+            locale: getFlatPickerLocale('es', '419'),
+            onClose(dates, currentdatestring, picker) {
+               picker.setDate(picker.altInput.value, true, picker.config.altFormat)
+            },
+            plugins: [
+               CustomFlatpickrButtons()
+            ]
+         });
+      });
+      </script>
+   
+   
+
+                  </div>
+               
+                                 <div class="collapsed w-100 mt-1 d-none" id="dropdown_assign_la_167840837">
+                               
+   
+   
+            
+   
+               <div class="btn-group btn-group-sm" role="group" style="width: 100%"><script type="text/javascript">
+//<![CDATA[
+
+$(function() {
+         var params_dropdown_slas_id_tto870084690 = {multiple: 0,
+values: [],
+valuesnames: [],
+display_emptychoice: 1,
+specific_tags: [],
+itemtype: "SLA",
+displaywith: [],
+emptylabel: "-----",
+condition: "4a3ce8f518dcc09ffeaa9c7bc755f38b86c7bb55",
+used: [],
+toadd: [],
+entity_restrict: 2,
+permit_select_parent: 0,
+class: "form-select",
+_idor_token: "4cdb54cc91cb401cfb3b49aeee1e9990a81490c396a0f35ea05b27876bceae30",
+order: null,
+};
+
+         const select2_el = $('#dropdown_slas_id_tto870084690').select2({
+            width: 'calc(100% - ((1 * 0.9em) + (18px * 1)))',
+            multiple: '',
+            placeholder: "",
+            allowClear: false,
+            minimumInputLength: 0,
+            quietMillis: 100,
+            dropdownAutoWidth: true,
+            dropdownParent: $('#dropdown_slas_id_tto870084690').closest('div.modal, div.dropdown-menu, body'),
+            minimumResultsForSearch: 10,
+            ajax: {
+               url: '/glpi/ajax/getDropdownValue.php',
+               dataType: 'json',
+               type: 'POST',
+               data: function (params) {
+                  query = params;
+                  return $.extend({}, params_dropdown_slas_id_tto870084690, {
+                     searchText: params.term,
+                     page_limit: 100, // page size
+                     page: params.page || 1, // page number
+                  });
+               },
+               processResults: function (data, params) {
+                  params.page = params.page || 1;
+                  var more = (data.count >= 100);
+
+                  return {
+                     results: data.results,
+                     pagination: {
+                           more: more
+                     }
+                  };
+               }
+            },
+            templateResult: templateResult,
+            templateSelection: templateSelection
+         })
+         .bind('setValue', function(e, value) {
+            $.ajax('/glpi/ajax/getDropdownValue.php', {
+               data: $.extend({}, params_dropdown_slas_id_tto870084690, {
+                  _one_id: value,
+               }),
+               dataType: 'json',
+               type: 'POST',
+            }).done(function(data) {
+
+               var iterate_options = function(options, value) {
+                  var to_return = false;
+                  $.each(options, function(index, option) {
+                     if (option.hasOwnProperty('id')
+                         && option.id == value) {
+                        to_return = option;
+                        return false; // act as break;
+                     }
+
+                     if (option.hasOwnProperty('children')) {
+                        to_return = iterate_options(option.children, value);
+                     }
+                  });
+
+                  return to_return;
+               };
+
+               var option = iterate_options(data.results, value);
+               if (option !== false) {
+                  var newOption = new Option(option.text, option.id, true, true);
+                   $('#dropdown_slas_id_tto870084690').append(newOption).trigger('change');
+               }
+            });
+         });
+          $('label[for=dropdown_slas_id_tto870084690]').on('click', function(){ $('#dropdown_slas_id_tto870084690').select2('open'); }); $('#dropdown_slas_id_tto870084690').on('select2:open', function(e){    const search_input = document.querySelector(`.select2-search__field[aria-controls='select2-${e.target.id}-results']`);    if (search_input) {       search_input.focus();    } });});
+
+//]]>
+</script><select name="slas_id_tto" id="dropdown_slas_id_tto870084690" class="form-select select2-hidden-accessible" data-select2-id="dropdown_slas_id_tto870084690" tabindex="-1" aria-hidden="true"><option value="0" data-select2-id="66">-----</option></select><span class="select2 select2-container select2-container--default" dir="ltr" data-select2-id="65" style="width: calc(100% - 0.9em - 18px);"><span class="selection"><span class="select2-selection select2-selection--single" role="combobox" aria-haspopup="true" aria-expanded="false" tabindex="0" aria-disabled="false" aria-labelledby="select2-dropdown_slas_id_tto870084690-container"><span class="select2-selection__rendered" id="select2-dropdown_slas_id_tto870084690-container" role="textbox" aria-readonly="true" title="-----"><span>-----</span></span><span class="select2-selection__arrow" role="presentation"><b role="presentation"></b></span></span></span><span class="dropdown-wrapper" aria-hidden="true"></span></span> <script type="text/javascript">$(function() {$('#dropdown_slas_id_tto870084690').on(
+               'change',
+               function(event) {$('#comment_slas_id_tto870084690').load('/glpi/ajax/comments.php'
+,{withlink:"comment_link_slas_id_tto870084690"}
+)
+});
+});</script><a id="comment_link_slas_id_tto870084690" class="dropdown_tooltip btn btn-outline-secondary" target="_top" href="/glpi/front/sla.php" data-hasqtip="13"><span id="tooltip557956635" class="fas fa-info fa-fw"></span></a><div id="comment_slas_id_tto870084690" class="tooltip-invisible">Mostrar SLA</div><script type="text/javascript">
+//<![CDATA[
+
+$(function(){$('#comment_link_slas_id_tto870084690').qtip({
+         position: { viewport: $(window) },
+         content: {text: $('#comment_slas_id_tto870084690')}, style: { classes: 'qtip-shadow qtip-bootstrap'}, hide: {
+                  fixed: true,
+                  delay: 200,
+                  leave: false,
+                  when: { event: 'unfocus' }
+                }});});
+
+//]]>
+</script></div>
+   
+   
+   
+                  </div>
+
+                                       <button class="btn btn-sm btn-ghost-secondary ms-1" type="button" id="button_assign_la_167840837" data-bs-toggle="modal" data-bs-target="#assign_la_167840837" aria-expanded="false" aria-controls="assign_la_167840837">
+                        <i class="fas fa-stopwatch slt pointer" title="" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-original-title="Asignar una SLA" aria-label="Asignar una SLA"></i>
+                     </button>
+
+                        
+         
+   <div class="modal fade " id="assign_la_167840837" tabindex="-1" role="dialog" aria-hidden="true">
+      <div class="modal-dialog" role="document">
+         <div class="modal-content">
+            <div class="modal-header">
+               <h5 class="modal-title">Advertencia</h5>
+               <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+            </div>
+            <div class="modal-body overflow-auto">
+               La asignación de un SLA a un caso ocasiona el recálculo de la fecha.<br>Las escalaciones definidas en la SLA serán activadas bajo esta nueva fecha.
+            </div>
+            <div class="modal-footer">
+                                 <button type="button" class="btn btn-outline-secondary " id="assign_la_167840837_btn_0" data-bs-dismiss="modal">
+                     Cancelar
+                  </button>
+                                 <button type="button" class="btn btn-outline-secondary ms-auto" id="assign_la_167840837_btn_1" data-bs-dismiss="modal">
+                     <i class="fas fa-stopwatch me-1"></i>Asignar
+                  </button>
+                           </div>
+         </div>
+      </div>
+   </div>
+   <script>
+      $(function () {
+                  $('#assign_la_167840837').on('click', '#assign_la_167840837_btn_0', function (event) {
+            return true;
+         });
+                  $('#assign_la_167840837').on('click', '#assign_la_167840837_btn_1', function (event) {
+            toggleAssignLA_167840837()
+         });
+               });
+   </script>
+
+
+
+                     <script type="text/javascript">
+                        function toggleAssignLA_167840837() {
+                           // hide button clicked
+                           $("#button_assign_la_167840837").hide();
+
+                           // hide date field
+                           $("#date_assign_la_167840837").closest('.la_datefield').hide();
+
+                           // show dropdown field
+                           $('#dropdown_assign_la_167840837').removeClass('d-none');
+
+                           // show level agreement dropdown
+                           var myCollapse = new bootstrap.Collapse(document.getElementById('dropdown_assign_la_167840837'));
+                           myCollapse.show();
+                        }
+                     </script>
+
+                                                                  </div>
+               
+      </div>
+      
+   </div>
+
+                  
+            
+                  
+   
+                     
+                              
+            
+            
+   <div class="form-field col-12  mb-2">
+          
+      
+               
+      
+   <label class="col-form-label col-auto" for="slas_id_ttr_1774440740">
+      TTR
+      
+      
+               <span class="form-help" data-bs-toggle="popover" data-bs-placement="top" data-bs-html="true" data-bs-content="Tiempo en resolver" data-bs-original-title="" title="">
+            ?
+         </span>
+      
+   </label>
+
+      <div class=" field-container">
+                              <div class="d-flex align-items-center flex-wrap">
+               
+                                 <div class="la_datefield">
+                              
+   
+      
+   
+                  
+                              
+   <div class="input-group flex-grow-1 flatpickr" id="date_assign_la_1451821467">
+                  <input type="hidden" class="form-control rounded-start ps-2 flatpickr-input" data-input="" name="time_to_resolve" value=""><input class="form-control rounded-start ps-2   form-control input" placeholder="" tabindex="0" type="text">
+               <i class="input-group-text far fa-calendar-alt" data-toggle="" role="button"></i>
+         </div>
+
+      <script>
+      $(function() {
+         $('#date_assign_la_1451821467').flatpickr({
+            altInput: true,
+            dateFormat: 'Y-m-d H:i:S',
+            altFormat: 'd-m-Y H:i:S',
+            enableTime: true,
+            wrap: true,
+            enableSeconds: true,
+            weekNumbers: true,
+            time_24hr: true,
+            allowInput: true,
+            clickOpens: true,
+            locale: getFlatPickerLocale('es', '419'),
+            onClose(dates, currentdatestring, picker) {
+               picker.setDate(picker.altInput.value, true, picker.config.altFormat)
+            },
+            plugins: [
+               CustomFlatpickrButtons()
+            ]
+         });
+      });
+      </script>
+   
+   
+
+                  </div>
+               
+                                 <div class="collapsed w-100 mt-1 d-none" id="dropdown_assign_la_1451821467">
+                               
+   
+   
+            
+   
+               <div class="btn-group btn-group-sm" role="group" style="width: 100%"><script type="text/javascript">
+//<![CDATA[
+
+$(function() {
+         var params_dropdown_slas_id_ttr676357985 = {multiple: 0,
+values: [],
+valuesnames: [],
+display_emptychoice: 1,
+specific_tags: [],
+itemtype: "SLA",
+displaywith: [],
+emptylabel: "-----",
+condition: "a7921efafc10a966d005d760fc7e85ff365a4f07",
+used: [],
+toadd: [],
+entity_restrict: 2,
+permit_select_parent: 0,
+class: "form-select",
+_idor_token: "e23b21478f76077601b36de069dedf4ca55d843f825fc3c7e770114a4f2613bd",
+order: null,
+};
+
+         const select2_el = $('#dropdown_slas_id_ttr676357985').select2({
+            width: 'calc(100% - ((1 * 0.9em) + (18px * 1)))',
+            multiple: '',
+            placeholder: "",
+            allowClear: false,
+            minimumInputLength: 0,
+            quietMillis: 100,
+            dropdownAutoWidth: true,
+            dropdownParent: $('#dropdown_slas_id_ttr676357985').closest('div.modal, div.dropdown-menu, body'),
+            minimumResultsForSearch: 10,
+            ajax: {
+               url: '/glpi/ajax/getDropdownValue.php',
+               dataType: 'json',
+               type: 'POST',
+               data: function (params) {
+                  query = params;
+                  return $.extend({}, params_dropdown_slas_id_ttr676357985, {
+                     searchText: params.term,
+                     page_limit: 100, // page size
+                     page: params.page || 1, // page number
+                  });
+               },
+               processResults: function (data, params) {
+                  params.page = params.page || 1;
+                  var more = (data.count >= 100);
+
+                  return {
+                     results: data.results,
+                     pagination: {
+                           more: more
+                     }
+                  };
+               }
+            },
+            templateResult: templateResult,
+            templateSelection: templateSelection
+         })
+         .bind('setValue', function(e, value) {
+            $.ajax('/glpi/ajax/getDropdownValue.php', {
+               data: $.extend({}, params_dropdown_slas_id_ttr676357985, {
+                  _one_id: value,
+               }),
+               dataType: 'json',
+               type: 'POST',
+            }).done(function(data) {
+
+               var iterate_options = function(options, value) {
+                  var to_return = false;
+                  $.each(options, function(index, option) {
+                     if (option.hasOwnProperty('id')
+                         && option.id == value) {
+                        to_return = option;
+                        return false; // act as break;
+                     }
+
+                     if (option.hasOwnProperty('children')) {
+                        to_return = iterate_options(option.children, value);
+                     }
+                  });
+
+                  return to_return;
+               };
+
+               var option = iterate_options(data.results, value);
+               if (option !== false) {
+                  var newOption = new Option(option.text, option.id, true, true);
+                   $('#dropdown_slas_id_ttr676357985').append(newOption).trigger('change');
+               }
+            });
+         });
+          $('label[for=dropdown_slas_id_ttr676357985]').on('click', function(){ $('#dropdown_slas_id_ttr676357985').select2('open'); }); $('#dropdown_slas_id_ttr676357985').on('select2:open', function(e){    const search_input = document.querySelector(`.select2-search__field[aria-controls='select2-${e.target.id}-results']`);    if (search_input) {       search_input.focus();    } });});
+
+//]]>
+</script><select name="slas_id_ttr" id="dropdown_slas_id_ttr676357985" class="form-select select2-hidden-accessible" data-select2-id="dropdown_slas_id_ttr676357985" tabindex="-1" aria-hidden="true"><option value="0" data-select2-id="68">-----</option></select><span class="select2 select2-container select2-container--default" dir="ltr" data-select2-id="67" style="width: calc(100% - 0.9em - 18px);"><span class="selection"><span class="select2-selection select2-selection--single" role="combobox" aria-haspopup="true" aria-expanded="false" tabindex="0" aria-disabled="false" aria-labelledby="select2-dropdown_slas_id_ttr676357985-container"><span class="select2-selection__rendered" id="select2-dropdown_slas_id_ttr676357985-container" role="textbox" aria-readonly="true" title="-----"><span>-----</span></span><span class="select2-selection__arrow" role="presentation"><b role="presentation"></b></span></span></span><span class="dropdown-wrapper" aria-hidden="true"></span></span> <script type="text/javascript">$(function() {$('#dropdown_slas_id_ttr676357985').on(
+               'change',
+               function(event) {$('#comment_slas_id_ttr676357985').load('/glpi/ajax/comments.php'
+,{withlink:"comment_link_slas_id_ttr676357985"}
+)
+});
+});</script><a id="comment_link_slas_id_ttr676357985" class="dropdown_tooltip btn btn-outline-secondary" target="_top" href="/glpi/front/sla.php" data-hasqtip="14"><span id="tooltip1810192201" class="fas fa-info fa-fw"></span></a><div id="comment_slas_id_ttr676357985" class="tooltip-invisible">Mostrar SLA</div><script type="text/javascript">
+//<![CDATA[
+
+$(function(){$('#comment_link_slas_id_ttr676357985').qtip({
+         position: { viewport: $(window) },
+         content: {text: $('#comment_slas_id_ttr676357985')}, style: { classes: 'qtip-shadow qtip-bootstrap'}, hide: {
+                  fixed: true,
+                  delay: 200,
+                  leave: false,
+                  when: { event: 'unfocus' }
+                }});});
+
+//]]>
+</script></div>
+   
+   
+   
+                  </div>
+
+                                       <button class="btn btn-sm btn-ghost-secondary ms-1" type="button" id="button_assign_la_1451821467" data-bs-toggle="modal" data-bs-target="#assign_la_1451821467" aria-expanded="false" aria-controls="assign_la_1451821467">
+                        <i class="fas fa-stopwatch slt pointer" title="" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-original-title="Asignar una SLA" aria-label="Asignar una SLA"></i>
+                     </button>
+
+                        
+         
+   <div class="modal fade " id="assign_la_1451821467" tabindex="-1" role="dialog" aria-hidden="true">
+      <div class="modal-dialog" role="document">
+         <div class="modal-content">
+            <div class="modal-header">
+               <h5 class="modal-title">Advertencia</h5>
+               <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+            </div>
+            <div class="modal-body overflow-auto">
+               La asignación de un SLA a un caso ocasiona el recálculo de la fecha.<br>Las escalaciones definidas en la SLA serán activadas bajo esta nueva fecha.
+            </div>
+            <div class="modal-footer">
+                                 <button type="button" class="btn btn-outline-secondary " id="assign_la_1451821467_btn_0" data-bs-dismiss="modal">
+                     Cancelar
+                  </button>
+                                 <button type="button" class="btn btn-outline-secondary ms-auto" id="assign_la_1451821467_btn_1" data-bs-dismiss="modal">
+                     <i class="fas fa-stopwatch me-1"></i>Asignar
+                  </button>
+                           </div>
+         </div>
+      </div>
+   </div>
+   <script>
+      $(function () {
+                  $('#assign_la_1451821467').on('click', '#assign_la_1451821467_btn_0', function (event) {
+            return true;
+         });
+                  $('#assign_la_1451821467').on('click', '#assign_la_1451821467_btn_1', function (event) {
+            toggleAssignLA_1451821467()
+         });
+               });
+   </script>
+
+
+
+                     <script type="text/javascript">
+                        function toggleAssignLA_1451821467() {
+                           // hide button clicked
+                           $("#button_assign_la_1451821467").hide();
+
+                           // hide date field
+                           $("#date_assign_la_1451821467").closest('.la_datefield').hide();
+
+                           // show dropdown field
+                           $('#dropdown_assign_la_1451821467').removeClass('d-none');
+
+                           // show level agreement dropdown
+                           var myCollapse = new bootstrap.Collapse(document.getElementById('dropdown_assign_la_1451821467'));
+                           myCollapse.show();
+                        }
+                     </script>
+
+                                                                  </div>
+               
+      </div>
+      
+   </div>
+
+                  
+            
+            
+   
+      
+               </div>
+            </div>
+         </div>
+         
+   
+   
+               <div class="accordion-item">
+         <h2 class="accordion-header" id="linked_tickets-heading" title="" data-bs-toggle="tooltip" data-bs-original-title="Casos vinculados">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#linked_tickets" aria-expanded="true" aria-controls="linked_tickets">
+               <i class="ti ti-link me-1"></i>
+                                                            <span class="item-title">
+                    Casos vinculados
+               </span>
+                           </button>
+         </h2>
+         <div id="linked_tickets" class="accordion-collapse collapse " aria-labelledby="linked_tickets-heading">
+            <div class="accordion-body">
+               
+<input type="hidden" name="_link[tickets_id_1]" value="7362">
+
+
+      <div class="mt-2">
+      <button class="btn btn-sm btn-ghost-secondary " type="button" data-bs-toggle="collapse" data-bs-target="#link_ticket_dropdowns" aria-expanded="false" aria-controls="link_ticket_dropdowns" onclick="$(this).hide();">
+         <i class="fas fa-plus"></i>
+         <span>Añadir</span>
+      </button>
+
+      <span class="collapse " id="link_ticket_dropdowns">
+         <select name="_link[link]" id="dropdown__link_link_1412871065" class="form-select select2-hidden-accessible" size="1" data-select2-id="dropdown__link_link_1412871065" tabindex="-1" aria-hidden="true"><option value="1" data-select2-id="70">Enlazado a</option><option value="2">Duplicados</option><option value="3">Hijo de</option><option value="4">Padre de</option></select><span class="select2 select2-container select2-container--default" dir="ltr" data-select2-id="69"><span class="selection"><span class="select2-selection select2-selection--single" role="combobox" aria-haspopup="true" aria-expanded="false" tabindex="0" aria-disabled="false" aria-labelledby="select2-dropdown__link_link_1412871065-container"><span class="select2-selection__rendered" id="select2-dropdown__link_link_1412871065-container" role="textbox" aria-readonly="true" title="Enlazado a"><span>Enlazado a</span></span><span class="select2-selection__arrow" role="presentation"><b role="presentation"></b></span></span></span><span class="dropdown-wrapper" aria-hidden="true"></span></span><script type="text/javascript">
+//<![CDATA[
+
+$(function() {
+         const select2_el = $('#dropdown__link_link_1412871065').select2({
+            
+            width: '',
+            dropdownAutoWidth: true,
+            dropdownParent: $('#dropdown__link_link_1412871065').closest('div.modal, div.dropdown-menu, body'),
+            quietMillis: 100,
+            minimumResultsForSearch: 10,
+            matcher: function(params, data) {
+               // store last search in the global var
+               query = params;
+
+               // If there are no search terms, return all of the data
+               if ($.trim(params.term) === '') {
+                  return data;
+               }
+
+               var searched_term = getTextWithoutDiacriticalMarks(params.term);
+               var data_text = typeof(data.text) === 'string'
+                  ? getTextWithoutDiacriticalMarks(data.text)
+                  : '';
+               var select2_fuzzy_opts = {
+                  pre: '<span class="select2-rendered__match">',
+                  post: '</span>',
+               };
+
+               if (data_text.indexOf('>') !== -1 || data_text.indexOf('<') !== -1) {
+                  // escape text, if it contains chevrons (can already be escaped prior to this point :/)
+                  data_text = jQuery.fn.select2.defaults.defaults.escapeMarkup(data_text);
+               }
+
+               // Skip if there is no 'children' property
+               if (typeof data.children === 'undefined') {
+                  var match  = fuzzy.match(searched_term, data_text, select2_fuzzy_opts);
+                  if (match == null) {
+                     return false;
+                  }
+                  data.rendered_text = match.rendered_text;
+                  data.score = match.score;
+                  return data;
+               }
+
+               // `data.children` contains the actual options that we are matching against
+               // also check in `data.text` (optgroup title)
+               var filteredChildren = [];
+
+               $.each(data.children, function (idx, child) {
+                  var child_text = typeof(child.text) === 'string'
+                     ? getTextWithoutDiacriticalMarks(child.text)
+                     : '';
+
+                  if (child_text.indexOf('>') !== -1 || child_text.indexOf('<') !== -1) {
+                     // escape text, if it contains chevrons (can already be escaped prior to this point :/)
+                     child_text = jQuery.fn.select2.defaults.defaults.escapeMarkup(child_text);
+                  }
+
+                  var match_child = fuzzy.match(searched_term, child_text, select2_fuzzy_opts);
+                  var match_text  = fuzzy.match(searched_term, data_text, select2_fuzzy_opts);
+                  if (match_child !== null || match_text !== null) {
+                     if (match_text !== null) {
+                        data.score         = match_text.score;
+                        data.rendered_text = match_text.rendered;
+                     }
+
+                     if (match_child !== null) {
+                        child.score         = match_child.score;
+                        child.rendered_text = match_child.rendered;
+                     }
+                     filteredChildren.push(child);
+                  }
+               });
+
+               // If we matched any of the group's children, then set the matched children on the group
+               // and return the group object
+               if (filteredChildren.length) {
+                  var modifiedData = $.extend({}, data, true);
+                  modifiedData.children = filteredChildren;
+
+                  // You can return modified objects from here
+                  // This includes matching the `children` how you want in nested data sets
+                  return modifiedData;
+               }
+
+               // Return `null` if the term should not be displayed
+               return null;
+            },
+            templateResult: templateResult,
+            templateSelection: templateSelection,
+         })
+         .bind('setValue', function(e, value) {
+            $('#dropdown__link_link_1412871065').val(value).trigger('change');
+         })
+         $('label[for=dropdown__link_link_1412871065]').on('click', function(){ $('#dropdown__link_link_1412871065').select2('open'); });
+         $('#dropdown__link_link_1412871065').on('select2:open', function(e){
+            const search_input = document.querySelector(`.select2-search__field[aria-controls='select2-${e.target.id}-results']`);
+            if (search_input) {
+               search_input.focus();
+            }
+         });
+      });
+
+//]]>
+</script>
+
+         <div class="btn-group btn-group-sm" role="group" style="width: "><script type="text/javascript">
+//<![CDATA[
+
+$(function() {
+         var params_dropdown__link_tickets_id_2_341750829 = {multiple: 0,
+values: [],
+valuesnames: [],
+display_emptychoice: 1,
+specific_tags: [],
+itemtype: "Ticket",
+displaywith: ["id"],
+emptylabel: "-----",
+condition: [],
+used: [7362],
+toadd: [],
+entity_restrict: -1,
+permit_select_parent: 0,
+class: "form-select",
+_idor_token: "9df4008e6883483f7d77ff45bb15e312fd3eebaf2426dceba6bc71ca388a93b6",
+order: null,
+};
+
+         const select2_el = $('#dropdown__link_tickets_id_2_341750829').select2({
+            width: '',
+            multiple: '',
+            placeholder: "",
+            allowClear: false,
+            minimumInputLength: 0,
+            quietMillis: 100,
+            dropdownAutoWidth: true,
+            dropdownParent: $('#dropdown__link_tickets_id_2_341750829').closest('div.modal, div.dropdown-menu, body'),
+            minimumResultsForSearch: 10,
+            ajax: {
+               url: '/glpi/ajax/getDropdownValue.php',
+               dataType: 'json',
+               type: 'POST',
+               data: function (params) {
+                  query = params;
+                  return $.extend({}, params_dropdown__link_tickets_id_2_341750829, {
+                     searchText: params.term,
+                     page_limit: 100, // page size
+                     page: params.page || 1, // page number
+                  });
+               },
+               processResults: function (data, params) {
+                  params.page = params.page || 1;
+                  var more = (data.count >= 100);
+
+                  return {
+                     results: data.results,
+                     pagination: {
+                           more: more
+                     }
+                  };
+               }
+            },
+            templateResult: templateResult,
+            templateSelection: templateSelection
+         })
+         .bind('setValue', function(e, value) {
+            $.ajax('/glpi/ajax/getDropdownValue.php', {
+               data: $.extend({}, params_dropdown__link_tickets_id_2_341750829, {
+                  _one_id: value,
+               }),
+               dataType: 'json',
+               type: 'POST',
+            }).done(function(data) {
+
+               var iterate_options = function(options, value) {
+                  var to_return = false;
+                  $.each(options, function(index, option) {
+                     if (option.hasOwnProperty('id')
+                         && option.id == value) {
+                        to_return = option;
+                        return false; // act as break;
+                     }
+
+                     if (option.hasOwnProperty('children')) {
+                        to_return = iterate_options(option.children, value);
+                     }
+                  });
+
+                  return to_return;
+               };
+
+               var option = iterate_options(data.results, value);
+               if (option !== false) {
+                  var newOption = new Option(option.text, option.id, true, true);
+                   $('#dropdown__link_tickets_id_2_341750829').append(newOption).trigger('change');
+               }
+            });
+         });
+          $('label[for=dropdown__link_tickets_id_2_341750829]').on('click', function(){ $('#dropdown__link_tickets_id_2_341750829').select2('open'); }); $('#dropdown__link_tickets_id_2_341750829').on('select2:open', function(e){    const search_input = document.querySelector(`.select2-search__field[aria-controls='select2-${e.target.id}-results']`);    if (search_input) {       search_input.focus();    } });});
+
+//]]>
+</script><select name="_link[tickets_id_2]" id="dropdown__link_tickets_id_2_341750829" class="form-select select2-hidden-accessible" data-select2-id="dropdown__link_tickets_id_2_341750829" tabindex="-1" aria-hidden="true"><option value="0" data-select2-id="72">-----</option></select><span class="select2 select2-container select2-container--default" dir="ltr" data-select2-id="71"><span class="selection"><span class="select2-selection select2-selection--single" role="combobox" aria-haspopup="true" aria-expanded="false" tabindex="0" aria-disabled="false" aria-labelledby="select2-dropdown__link_tickets_id_2_341750829-container"><span class="select2-selection__rendered" id="select2-dropdown__link_tickets_id_2_341750829-container" role="textbox" aria-readonly="true" title="-----"><span>-----</span></span><span class="select2-selection__arrow" role="presentation"><b role="presentation"></b></span></span></span><span class="dropdown-wrapper" aria-hidden="true"></span></span> <script type="text/javascript">$(function() {$('#dropdown__link_tickets_id_2_341750829').on(
+               'change',
+               function(event) {$('#comment__link_tickets_id_2_341750829').load('/glpi/ajax/comments.php'
+,{withlink:"comment_link__link_tickets_id_2_341750829"}
+)
+});
+});</script><a id="comment_link__link_tickets_id_2_341750829" class="dropdown_tooltip btn btn-outline-secondary" target="_top" href="/glpi/front/ticket.php" data-hasqtip="15"><span id="tooltip304879752" class="fas fa-info fa-fw"></span></a><div id="comment__link_tickets_id_2_341750829" class="tooltip-invisible">Mostrar Casos</div><script type="text/javascript">
+//<![CDATA[
+
+$(function(){$('#comment_link__link_tickets_id_2_341750829').qtip({
+         position: { viewport: $(window) },
+         content: {text: $('#comment__link_tickets_id_2_341750829')}, style: { classes: 'qtip-shadow qtip-bootstrap'}, hide: {
+                  fixed: true,
+                  delay: 200,
+                  leave: false,
+                  when: { event: 'unfocus' }
+                }});});
+
+//]]>
+</script></div>
+      </span>
+   </div>
+
+            </div>
+         </div>
+      </div>
+   
+    <span class="d-none d-md-block">
+        <button type="button" class="switch-panel-width btn btn-icon btn-ghost-secondary position-absolute bottom-0 start-0 mb-2">
+            <i class="fas fa-caret-left"></i>
+        </button>
+    </span>
+</div>
+
+<script type="text/javascript">
+$(function() {
+   if ($(window).width() < 768) { // medium breakpoint (Todo check if it's possible to get bootstrap breakpoints withint javascript)
+      $('#itil-data .accordion-collapse').each(function() {
+         $(this).removeClass('show');
+      })
+   }
+});
+
+var reloadCategory = function() {
+    var type = $('[name=type]').val();
+
+    $('#category_block_1258748415 .field-container').load(
+        '/glpi/ajax/dropdownTicketCategories.php',
+        {
+            'type': type,
+            'entity_restrict': 2,
+            'value': 27,
+        }
+    );
+};
+</script>
+
+                     
+</form>
+
+               </div>

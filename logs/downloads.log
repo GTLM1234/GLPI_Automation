@@ -1,0 +1,111 @@
+2026-07-10 11:04:28 | INFO     | [GLPI_Downloads] Carpeta destino de descarga para el ticket 7464: downloads\2026\07\7464
+2026-07-10 11:04:28 | INFO     | [GLPI_Downloads] Iniciando descarga: ivrVERICANCE_load_09.07-2026.csv
+2026-07-10 11:04:28 | INFO     | [GLPI_Downloads] Descarga exitosa: ivrVERICANCE_load_09.07-2026.csv | Ruta: downloads\2026\07\7464\ivrVERICANCE_load_09.07-2026.csv | Tamaño: 227253 bytes | Tiempo: 0.78 segundos
+2026-07-10 11:04:30 | INFO     | [GLPI_Downloads] Carpeta destino de descarga para el ticket 7463: downloads\2026\07\7463
+2026-07-10 11:04:30 | INFO     | [GLPI_Downloads] Iniciando descarga: PAGOS AVAL AL 0907.xlsx
+2026-07-10 11:04:32 | INFO     | [GLPI_Downloads] Descarga exitosa: PAGOS AVAL AL 0907.xlsx | Ruta: downloads\2026\07\7463\PAGOS AVAL AL 0907.xlsx | Tamaño: 9912 bytes | Tiempo: 1.55 segundos
+2026-07-10 11:04:34 | INFO     | [GLPI_Downloads] Carpeta destino de descarga para el ticket 7461: downloads\2026\07\7461
+2026-07-10 11:04:34 | INFO     | [GLPI_Downloads] Iniciando descarga: CARTERA SEMANAL AVAL 09.07.26.xlsx
+2026-07-10 11:04:34 | INFO     | [GLPI_Downloads] Descarga exitosa: CARTERA SEMANAL AVAL 09.07.26.xlsx | Ruta: downloads\2026\07\7461\CARTERA SEMANAL AVAL 09.07.26.xlsx | Tamaño: 64430 bytes | Tiempo: 0.46 segundos
+2026-07-10 11:04:34 | INFO     | [GLPI_Downloads] Iniciando descarga: Pagos Aval 10.07.26.xlsx
+2026-07-10 11:04:35 | INFO     | [GLPI_Downloads] Descarga exitosa: Pagos Aval 10.07.26.xlsx | Ruta: downloads\2026\07\7461\Pagos Aval 10.07.26.xlsx | Tamaño: 28926 bytes | Tiempo: 0.55 segundos
+2026-07-10 11:04:37 | INFO     | [GLPI_Downloads] El ticket 7460 no contiene adjuntos para descargar.
+2026-07-10 11:04:39 | INFO     | [GLPI_Downloads] Carpeta destino de descarga para el ticket 7456: downloads\2026\07\7456
+2026-07-10 11:04:39 | INFO     | [GLPI_Downloads] Iniciando descarga: PAGOS_ACT_AVALPERU_202607010.xlsx
+2026-07-10 11:04:39 | INFO     | [GLPI_Downloads] Descarga exitosa: PAGOS_ACT_AVALPERU_202607010.xlsx | Ruta: downloads\2026\07\7456\PAGOS_ACT_AVALPERU_202607010.xlsx | Tamaño: 34708 bytes | Tiempo: 0.75 segundos
+2026-07-10 11:04:39 | INFO     | [GLPI_Downloads] Iniciando descarga: SALDOS_ACT_AVALPERU_202607010.xlsx
+2026-07-10 11:04:40 | INFO     | [GLPI_Downloads] Descarga exitosa: SALDOS_ACT_AVALPERU_202607010.xlsx | Ruta: downloads\2026\07\7456\SALDOS_ACT_AVALPERU_202607010.xlsx | Tamaño: 712006 bytes | Tiempo: 0.63 segundos
+2026-07-10 11:04:42 | INFO     | [GLPI_Downloads] Carpeta destino de descarga para el ticket 7454: downloads\2026\07\7454
+2026-07-10 11:04:42 | INFO     | [GLPI_Downloads] Iniciando descarga: ReportePagos_AVAL_20260710.xlsx
+2026-07-10 11:04:43 | INFO     | [GLPI_Downloads] Descarga exitosa: ReportePagos_AVAL_20260710.xlsx | Ruta: downloads\2026\07\7454\ReportePagos_AVAL_20260710.xlsx | Tamaño: 315237 bytes | Tiempo: 0.45 segundos
+2026-07-10 11:51:55 | INFO     | [GLPI_Downloads] Carpeta destino de descarga para el ticket 7175: downloads\2026\06\7175
+2026-07-10 11:51:55 | INFO     | [GLPI_Downloads] Iniciando descarga: REPORTE 1071 T1.xlsx
+2026-07-10 11:51:57 | INFO     | [GLPI_Downloads] Descarga exitosa: REPORTE 1071 T1.xlsx | Ruta: downloads\2026\06\7175\REPORTE 1071 T1.xlsx | Tamaño: 2973861 bytes | Tiempo: 1.87 segundos
+2026-07-10 11:51:57 | INFO     | [GLPI_Downloads] Iniciando descarga: REPORTE 1071 PREV.xlsx
+2026-07-10 11:51:58 | INFO     | [GLPI_Downloads] Descarga exitosa: REPORTE 1071 PREV.xlsx | Ruta: downloads\2026\06\7175\REPORTE 1071 PREV.xlsx | Tamaño: 1132219 bytes | Tiempo: 0.74 segundos
+2026-07-10 11:51:58 | INFO     | [GLPI_Downloads] Iniciando descarga: REPORTE 640 (Prev + T1).xlsx
+2026-07-10 11:51:59 | INFO     | [GLPI_Downloads] Descarga exitosa: REPORTE 640 (Prev + T1).xlsx | Ruta: downloads\2026\06\7175\REPORTE 640 (Prev + T1).xlsx | Tamaño: 1616266 bytes | Tiempo: 1.03 segundos
+2026-07-10 12:34:28 | INFO     | [GLPI_Downloads] Carpeta destino de descarga para el ticket 7463: downloads\2026\07\7463
+2026-07-10 12:34:28 | INFO     | [GLPI_Downloads] Iniciando descarga: PAGOS AVAL AL 0907.xlsx
+2026-07-10 12:34:29 | INFO     | [GLPI_Downloads] Descarga exitosa: PAGOS AVAL AL 0907.xlsx | Ruta: downloads\2026\07\7463\PAGOS AVAL AL 0907.xlsx | Tamaño: 9912 bytes | Tiempo: 0.87 segundos
+2026-07-10 12:38:43 | INFO     | [GLPI_Downloads] Carpeta destino de descarga para el ticket 7175: downloads\2026\06\7175
+2026-07-10 12:38:43 | INFO     | [GLPI_Downloads] Iniciando descarga: REPORTE 1071 T1.xlsx
+2026-07-10 12:38:44 | INFO     | [GLPI_Downloads] Descarga exitosa: REPORTE 1071 T1.xlsx | Ruta: downloads\2026\06\7175\REPORTE 1071 T1.xlsx | Tamaño: 2973861 bytes | Tiempo: 0.84 segundos
+2026-07-10 12:38:44 | INFO     | [GLPI_Downloads] Iniciando descarga: REPORTE 1071 PREV.xlsx
+2026-07-10 12:38:45 | INFO     | [GLPI_Downloads] Descarga exitosa: REPORTE 1071 PREV.xlsx | Ruta: downloads\2026\06\7175\REPORTE 1071 PREV.xlsx | Tamaño: 1132219 bytes | Tiempo: 0.52 segundos
+2026-07-10 12:38:45 | INFO     | [GLPI_Downloads] Iniciando descarga: REPORTE 640 (Prev + T1).xlsx
+2026-07-10 12:38:45 | INFO     | [GLPI_Downloads] Descarga exitosa: REPORTE 640 (Prev + T1).xlsx | Ruta: downloads\2026\06\7175\REPORTE 640 (Prev + T1).xlsx | Tamaño: 1616266 bytes | Tiempo: 0.51 segundos
+2026-07-13 12:51:18 | INFO     | [GLPI_Downloads] Carpeta destino de descarga para el ticket 7514: downloads\2026\07\7514
+2026-07-13 12:51:18 | INFO     | [GLPI_Downloads] Iniciando descarga: Equivalencia DNI buscado a RUC10.xlsx
+2026-07-13 12:51:19 | INFO     | [GLPI_Downloads] Descarga exitosa: Equivalencia DNI buscado a RUC10.xlsx | Ruta: downloads\2026\07\7514\Equivalencia DNI buscado a RUC10.xlsx | Tamaño: 9029 bytes | Tiempo: 0.59 segundos
+2026-07-13 12:51:19 | INFO     | [GLPI_Downloads] Iniciando descarga: Search Dupree Regular (09.07.2026) (RUC10) (Resultado).xlsx
+2026-07-13 12:51:19 | INFO     | [GLPI_Downloads] Descarga exitosa: Search Dupree Regular (09.07.2026) (RUC10) (Resultado).xlsx | Ruta: downloads\2026\07\7514\Search Dupree Regular (09.07.2026) (RUC10) (Resultado).xlsx | Tamaño: 23456 bytes | Tiempo: 0.58 segundos
+2026-07-13 12:51:19 | INFO     | [GLPI_Downloads] Iniciando descarga: Search Dupree Regular (09.07.2026) (Resultado).xlsx
+2026-07-13 12:51:21 | INFO     | [GLPI_Downloads] Descarga exitosa: Search Dupree Regular (09.07.2026) (Resultado).xlsx | Ruta: downloads\2026\07\7514\Search Dupree Regular (09.07.2026) (Resultado).xlsx | Tamaño: 2096487 bytes | Tiempo: 1.20 segundos
+2026-07-13 12:51:23 | INFO     | [GLPI_Downloads] Carpeta destino de descarga para el ticket 7513: downloads\2026\07\7513
+2026-07-13 12:51:23 | INFO     | [GLPI_Downloads] Iniciando descarga: Equivalencia de RUC10 a DNI Buscado.xlsx
+2026-07-13 12:51:23 | INFO     | [GLPI_Downloads] Descarga exitosa: Equivalencia de RUC10 a DNI Buscado.xlsx | Ruta: downloads\2026\07\7513\Equivalencia de RUC10 a DNI Buscado.xlsx | Tamaño: 9237 bytes | Tiempo: 0.45 segundos
+2026-07-13 12:51:23 | INFO     | [GLPI_Downloads] Iniciando descarga: Search Dupree Pesada (08.07.2026) (RUC10) (Resultado).xlsx
+2026-07-13 12:51:24 | INFO     | [GLPI_Downloads] Descarga exitosa: Search Dupree Pesada (08.07.2026) (RUC10) (Resultado).xlsx | Ruta: downloads\2026\07\7513\Search Dupree Pesada (08.07.2026) (RUC10) (Resultado).xlsx | Tamaño: 31795 bytes | Tiempo: 0.42 segundos
+2026-07-13 12:51:24 | INFO     | [GLPI_Downloads] Iniciando descarga: Search Dupree Pesada (08.07.2026) (Resultado).xlsx
+2026-07-13 12:51:27 | INFO     | [GLPI_Downloads] Descarga exitosa: Search Dupree Pesada (08.07.2026) (Resultado).xlsx | Ruta: downloads\2026\07\7513\Search Dupree Pesada (08.07.2026) (Resultado).xlsx | Tamaño: 8918982 bytes | Tiempo: 3.51 segundos
+2026-07-13 12:51:29 | INFO     | [GLPI_Downloads] El ticket 7512 no contiene adjuntos para descargar.
+2026-07-13 12:51:31 | INFO     | [GLPI_Downloads] Carpeta destino de descarga para el ticket 7511: downloads\2026\07\7511
+2026-07-13 12:51:31 | INFO     | [GLPI_Downloads] Iniciando descarga: NUMEROS BLOQUEADOS.xlsx
+2026-07-13 12:51:32 | INFO     | [GLPI_Downloads] Descarga exitosa: NUMEROS BLOQUEADOS.xlsx | Ruta: downloads\2026\07\7511\NUMEROS BLOQUEADOS.xlsx | Tamaño: 162664 bytes | Tiempo: 0.59 segundos
+2026-07-13 12:51:34 | INFO     | [GLPI_Downloads] Carpeta destino de descarga para el ticket 7505: downloads\2026\07\7505
+2026-07-13 12:51:34 | INFO     | [GLPI_Downloads] Iniciando descarga: Asignacion T2-T3 AVAL Act. 13.07.2026 ciclo 11 julio.xlsx
+2026-07-13 12:51:35 | INFO     | [GLPI_Downloads] Descarga exitosa: Asignacion T2-T3 AVAL Act. 13.07.2026 ciclo 11 julio.xlsx | Ruta: downloads\2026\07\7505\Asignacion T2-T3 AVAL Act. 13.07.2026 ciclo 11 julio.xlsx | Tamaño: 59052 bytes | Tiempo: 0.38 segundos
+2026-07-13 12:51:37 | INFO     | [GLPI_Downloads] Carpeta destino de descarga para el ticket 7504: downloads\2026\07\7504
+2026-07-13 12:51:37 | INFO     | [GLPI_Downloads] Iniciando descarga: Asignacion T2 AVAL Act. 13.07.2026 ciclo 4 de julio.xlsx
+2026-07-13 12:51:38 | INFO     | [GLPI_Downloads] Descarga exitosa: Asignacion T2 AVAL Act. 13.07.2026 ciclo 4 de julio.xlsx | Ruta: downloads\2026\07\7504\Asignacion T2 AVAL Act. 13.07.2026 ciclo 4 de julio.xlsx | Tamaño: 7656 bytes | Tiempo: 0.60 segundos
+2026-07-13 12:51:41 | INFO     | [GLPI_Downloads] Carpeta destino de descarga para el ticket 7503: downloads\2026\07\7503
+2026-07-13 12:51:41 | INFO     | [GLPI_Downloads] Iniciando descarga: Nuevos AVAL T1 13.07.2026 ciclo 11 de julio.xlsx
+2026-07-13 12:51:41 | INFO     | [GLPI_Downloads] Descarga exitosa: Nuevos AVAL T1 13.07.2026 ciclo 11 de julio.xlsx | Ruta: downloads\2026\07\7503\Nuevos AVAL T1 13.07.2026 ciclo 11 de julio.xlsx | Tamaño: 160120 bytes | Tiempo: 0.43 segundos
+2026-07-13 12:51:43 | INFO     | [GLPI_Downloads] Carpeta destino de descarga para el ticket 7497: downloads\2026\07\7497
+2026-07-13 12:51:43 | INFO     | [GLPI_Downloads] Iniciando descarga: PAGOS_ACT_AVALPERU_20260713.xlsx
+2026-07-13 12:51:44 | INFO     | [GLPI_Downloads] Descarga exitosa: PAGOS_ACT_AVALPERU_20260713.xlsx | Ruta: downloads\2026\07\7497\PAGOS_ACT_AVALPERU_20260713.xlsx | Tamaño: 38936 bytes | Tiempo: 0.99 segundos
+2026-07-13 12:51:44 | INFO     | [GLPI_Downloads] Iniciando descarga: SALDOS_ACT_AVALPERU_20260713.xlsx
+2026-07-13 12:51:45 | INFO     | [GLPI_Downloads] Descarga exitosa: SALDOS_ACT_AVALPERU_20260713.xlsx | Ruta: downloads\2026\07\7497\SALDOS_ACT_AVALPERU_20260713.xlsx | Tamaño: 712190 bytes | Tiempo: 0.88 segundos
+2026-07-13 12:51:47 | INFO     | [GLPI_Downloads] Carpeta destino de descarga para el ticket 7495: downloads\2026\07\7495
+2026-07-13 12:51:47 | INFO     | [GLPI_Downloads] Iniciando descarga: Nuevos AVAL 10.07.2026 ciclo 18 de julio.xlsx
+2026-07-13 12:51:48 | INFO     | [GLPI_Downloads] Descarga exitosa: Nuevos AVAL 10.07.2026 ciclo 18 de julio.xlsx | Ruta: downloads\2026\07\7495\Nuevos AVAL 10.07.2026 ciclo 18 de julio.xlsx | Tamaño: 6801 bytes | Tiempo: 0.40 segundos
+2026-07-13 13:22:48 | INFO     | [GLPI_Downloads] Carpeta destino de descarga para el ticket 7497: downloads\2026\07\7497
+2026-07-13 13:22:48 | INFO     | [GLPI_Downloads] Iniciando descarga: PAGOS_ACT_AVALPERU_20260713.xlsx
+2026-07-13 13:22:48 | INFO     | [GLPI_Downloads] Descarga exitosa: PAGOS_ACT_AVALPERU_20260713.xlsx | Ruta: downloads\2026\07\7497\PAGOS_ACT_AVALPERU_20260713.xlsx | Tamaño: 38936 bytes | Tiempo: 0.48 segundos
+2026-07-13 13:22:48 | INFO     | [GLPI_Downloads] Iniciando descarga: SALDOS_ACT_AVALPERU_20260713.xlsx
+2026-07-13 13:22:49 | INFO     | [GLPI_Downloads] Descarga exitosa: SALDOS_ACT_AVALPERU_20260713.xlsx | Ruta: downloads\2026\07\7497\SALDOS_ACT_AVALPERU_20260713.xlsx | Tamaño: 712190 bytes | Tiempo: 0.45 segundos
+2026-07-13 13:57:37 | INFO     | [GLPI_Downloads] Carpeta destino de descarga para el ticket 7514: downloads\2026\07\7514
+2026-07-13 13:57:37 | INFO     | [GLPI_Downloads] Iniciando descarga: Equivalencia DNI buscado a RUC10.xlsx
+2026-07-13 13:57:38 | INFO     | [GLPI_Downloads] Descarga exitosa: Equivalencia DNI buscado a RUC10.xlsx | Ruta: downloads\2026\07\7514\Equivalencia DNI buscado a RUC10.xlsx | Tamaño: 9029 bytes | Tiempo: 0.46 segundos
+2026-07-13 13:57:38 | INFO     | [GLPI_Downloads] Iniciando descarga: Search Dupree Regular (09.07.2026) (RUC10) (Resultado).xlsx
+2026-07-13 13:57:38 | INFO     | [GLPI_Downloads] Descarga exitosa: Search Dupree Regular (09.07.2026) (RUC10) (Resultado).xlsx | Ruta: downloads\2026\07\7514\Search Dupree Regular (09.07.2026) (RUC10) (Resultado).xlsx | Tamaño: 23456 bytes | Tiempo: 0.38 segundos
+2026-07-13 13:57:38 | INFO     | [GLPI_Downloads] Iniciando descarga: Search Dupree Regular (09.07.2026) (Resultado).xlsx
+2026-07-13 13:57:38 | INFO     | [GLPI_Downloads] Descarga exitosa: Search Dupree Regular (09.07.2026) (Resultado).xlsx | Ruta: downloads\2026\07\7514\Search Dupree Regular (09.07.2026) (Resultado).xlsx | Tamaño: 2096487 bytes | Tiempo: 0.52 segundos
+2026-07-13 13:57:40 | INFO     | [GLPI_Downloads] Carpeta destino de descarga para el ticket 7513: downloads\2026\07\7513
+2026-07-13 13:57:40 | INFO     | [GLPI_Downloads] Iniciando descarga: Equivalencia de RUC10 a DNI Buscado.xlsx
+2026-07-13 13:57:41 | INFO     | [GLPI_Downloads] Descarga exitosa: Equivalencia de RUC10 a DNI Buscado.xlsx | Ruta: downloads\2026\07\7513\Equivalencia de RUC10 a DNI Buscado.xlsx | Tamaño: 9237 bytes | Tiempo: 0.31 segundos
+2026-07-13 13:57:41 | INFO     | [GLPI_Downloads] Iniciando descarga: Search Dupree Pesada (08.07.2026) (RUC10) (Resultado).xlsx
+2026-07-13 13:57:41 | INFO     | [GLPI_Downloads] Descarga exitosa: Search Dupree Pesada (08.07.2026) (RUC10) (Resultado).xlsx | Ruta: downloads\2026\07\7513\Search Dupree Pesada (08.07.2026) (RUC10) (Resultado).xlsx | Tamaño: 31795 bytes | Tiempo: 0.34 segundos
+2026-07-13 13:57:41 | INFO     | [GLPI_Downloads] Iniciando descarga: Search Dupree Pesada (08.07.2026) (Resultado).xlsx
+2026-07-13 13:57:42 | INFO     | [GLPI_Downloads] Descarga exitosa: Search Dupree Pesada (08.07.2026) (Resultado).xlsx | Ruta: downloads\2026\07\7513\Search Dupree Pesada (08.07.2026) (Resultado).xlsx | Tamaño: 8918982 bytes | Tiempo: 1.27 segundos
+2026-07-13 14:25:59 | INFO     | [GLPI_Downloads] Carpeta destino de descarga para el ticket 7511: downloads\2026\07\7511
+2026-07-13 14:25:59 | INFO     | [GLPI_Downloads] Iniciando descarga: NUMEROS BLOQUEADOS.xlsx
+2026-07-13 14:26:00 | INFO     | [GLPI_Downloads] Descarga exitosa: NUMEROS BLOQUEADOS.xlsx | Ruta: downloads\2026\07\7511\NUMEROS BLOQUEADOS.xlsx | Tamaño: 162664 bytes | Tiempo: 0.49 segundos
+2026-07-13 14:56:18 | INFO     | [GLPI_Downloads] Carpeta destino de descarga para el ticket 7514: downloads\2026\07\7514
+2026-07-13 14:56:18 | INFO     | [GLPI_Downloads] Iniciando descarga: Equivalencia DNI buscado a RUC10.xlsx
+2026-07-13 14:56:18 | INFO     | [GLPI_Downloads] Descarga exitosa: Equivalencia DNI buscado a RUC10.xlsx | Ruta: downloads\2026\07\7514\Equivalencia DNI buscado a RUC10.xlsx | Tamaño: 9029 bytes | Tiempo: 0.52 segundos
+2026-07-13 14:56:18 | INFO     | [GLPI_Downloads] Iniciando descarga: Search Dupree Regular (09.07.2026) (RUC10) (Resultado).xlsx
+2026-07-13 14:56:19 | INFO     | [GLPI_Downloads] Descarga exitosa: Search Dupree Regular (09.07.2026) (RUC10) (Resultado).xlsx | Ruta: downloads\2026\07\7514\Search Dupree Regular (09.07.2026) (RUC10) (Resultado).xlsx | Tamaño: 23456 bytes | Tiempo: 0.44 segundos
+2026-07-13 14:56:19 | INFO     | [GLPI_Downloads] Iniciando descarga: Search Dupree Regular (09.07.2026) (Resultado).xlsx
+2026-07-13 14:56:20 | INFO     | [GLPI_Downloads] Descarga exitosa: Search Dupree Regular (09.07.2026) (Resultado).xlsx | Ruta: downloads\2026\07\7514\Search Dupree Regular (09.07.2026) (Resultado).xlsx | Tamaño: 2096487 bytes | Tiempo: 0.96 segundos
+2026-07-13 14:56:21 | INFO     | [GLPI_Downloads] Carpeta destino de descarga para el ticket 7513: downloads\2026\07\7513
+2026-07-13 14:56:21 | INFO     | [GLPI_Downloads] Iniciando descarga: Equivalencia de RUC10 a DNI Buscado.xlsx
+2026-07-13 14:56:22 | INFO     | [GLPI_Downloads] Descarga exitosa: Equivalencia de RUC10 a DNI Buscado.xlsx | Ruta: downloads\2026\07\7513\Equivalencia de RUC10 a DNI Buscado.xlsx | Tamaño: 9237 bytes | Tiempo: 0.36 segundos
+2026-07-13 14:56:22 | INFO     | [GLPI_Downloads] Iniciando descarga: Search Dupree Pesada (08.07.2026) (RUC10) (Resultado).xlsx
+2026-07-13 14:56:22 | INFO     | [GLPI_Downloads] Descarga exitosa: Search Dupree Pesada (08.07.2026) (RUC10) (Resultado).xlsx | Ruta: downloads\2026\07\7513\Search Dupree Pesada (08.07.2026) (RUC10) (Resultado).xlsx | Tamaño: 31795 bytes | Tiempo: 0.37 segundos
+2026-07-13 14:56:22 | INFO     | [GLPI_Downloads] Iniciando descarga: Search Dupree Pesada (08.07.2026) (Resultado).xlsx
+2026-07-13 14:56:25 | INFO     | [GLPI_Downloads] Descarga exitosa: Search Dupree Pesada (08.07.2026) (Resultado).xlsx | Ruta: downloads\2026\07\7513\Search Dupree Pesada (08.07.2026) (Resultado).xlsx | Tamaño: 8918982 bytes | Tiempo: 2.81 segundos
+2026-07-14 08:54:47 | INFO     | [GLPI_Downloads] Carpeta destino de descarga para el ticket 7541: downloads\2026\07\7541
+2026-07-14 08:54:47 | INFO     | [GLPI_Downloads] Iniciando descarga: Nuevos AVAL 13.07.2026 ciclo 18 de julio.xlsx
+2026-07-14 08:54:47 | INFO     | [GLPI_Downloads] Descarga exitosa: Nuevos AVAL 13.07.2026 ciclo 18 de julio.xlsx | Ruta: downloads\2026\07\7541\Nuevos AVAL 13.07.2026 ciclo 18 de julio.xlsx | Tamaño: 10779 bytes | Tiempo: 0.52 segundos

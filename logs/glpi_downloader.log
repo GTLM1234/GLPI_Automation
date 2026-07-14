@@ -1,0 +1,99 @@
+2026-07-09 14:28:34 | INFO     | === INICIO DE GLPI DOWNLOADER ===
+2026-07-09 14:29:05 | INFO     | Ticket ID detectado: 7362
+2026-07-09 14:29:06 | INFO     | Navegador Chromium iniciado correctamente
+2026-07-09 14:29:06 | INFO     | Navegando a pantalla de login: http://192.168.100.71/front/login.php
+2026-07-09 14:29:15 | ERROR    | Error al llenar el formulario de login: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("input[name='name']") to be visible
+
+2026-07-09 14:29:15 | ERROR    | No se pudo autenticar en GLPI. Abortando.
+2026-07-09 14:29:29 | INFO     | === INICIO DE GLPI DOWNLOADER ===
+2026-07-09 14:29:31 | INFO     | Ticket ID detectado: 7362
+2026-07-09 14:29:32 | INFO     | Navegador Chromium iniciado correctamente
+2026-07-09 14:29:32 | INFO     | Navegando a pantalla de login: http://192.168.100.71/front/login.php
+2026-07-09 14:29:40 | ERROR    | Error al llenar el formulario de login: Page.wait_for_selector: Target page, context or browser has been closed
+Call log:
+  - waiting for locator("input[name='name']") to be visible
+
+2026-07-09 14:29:40 | ERROR    | No se pudo autenticar en GLPI. Abortando.
+2026-07-09 15:24:23 | INFO     | === INICIO DE GLPI DOWNLOADER ===
+2026-07-09 15:24:37 | INFO     | Ticket ID detectado: 7362
+2026-07-09 15:24:41 | INFO     | Navegador Chromium iniciado correctamente
+2026-07-09 15:24:41 | INFO     | Abriendo login: http://192.168.100.71/glpi/front/login.php
+2026-07-09 15:24:43 | INFO     | Esperando usuario
+2026-07-09 15:24:43 | INFO     | Usuario encontrado
+2026-07-09 15:24:43 | INFO     | Contraseña encontrada
+2026-07-09 15:24:43 | INFO     | Enviando formulario
+2026-07-09 15:24:44 | INFO     | Esperando navegación
+2026-07-09 15:24:48 | INFO     | URL antes del login: http://192.168.100.71/glpi/index.php?error=1
+2026-07-09 15:24:48 | INFO     | URL después del login: http://192.168.100.71/glpi/front/central.php
+2026-07-09 15:24:48 | INFO     | Login exitoso
+2026-07-09 15:24:48 | INFO     | Abriendo ticket: http://192.168.100.71/glpi/front/ticket.form.php?id=7362
+2026-07-09 15:24:50 | INFO     | Ticket cargado correctamente
+2026-07-09 15:24:50 | INFO     | Se encontraron 1 documento(s) adjunto(s)
+2026-07-09 15:24:50 | DEBUG    | Documento encontrado: Nuevos AVAL 07.07.2026 ciclo 11 de julio.xlsx -> /glpi/front/document.send.php?docid=10333&tickets_id=7362
+2026-07-09 15:24:50 | INFO     | Total documentos encontrados: 1
+2026-07-09 15:24:50 | INFO     | Carpeta de descarga: downloads\7362
+2026-07-09 15:24:50 | INFO     | Descargando: Nuevos AVAL 07.07.2026 ciclo 11 de julio.xlsx
+2026-07-09 15:24:50 | INFO     | Descargado correctamente: Nuevos AVAL 07.07.2026 ciclo 11 de julio.xlsx (114865 bytes)
+2026-07-09 15:24:50 | INFO     | Descarga completada: 1/1 archivos
+2026-07-09 15:24:50 | INFO     | === FIN DE GLPI DOWNLOADER ===
+2026-07-09 15:59:55 | INFO     | === INICIO DE GLPI DOWNLOADER ===
+2026-07-09 16:00:08 | INFO     | Ticket ID detectado: 7362
+2026-07-09 16:00:10 | INFO     | Navegador Chromium iniciado correctamente
+2026-07-09 16:00:10 | INFO     | Abriendo login: http://192.168.100.71/glpi/front/login.php
+2026-07-09 16:00:12 | INFO     | Esperando usuario
+2026-07-09 16:00:12 | INFO     | Usuario encontrado
+2026-07-09 16:00:12 | INFO     | Contraseña encontrada
+2026-07-09 16:00:12 | INFO     | Enviando formulario
+2026-07-09 16:00:12 | INFO     | Esperando navegación
+2026-07-09 16:00:17 | INFO     | URL antes del login: http://192.168.100.71/glpi/index.php?error=1
+2026-07-09 16:00:17 | INFO     | URL después del login: http://192.168.100.71/glpi/front/central.php
+2026-07-09 16:00:17 | INFO     | Login exitoso
+2026-07-09 16:00:17 | INFO     | Abriendo ticket: http://192.168.100.71/glpi/front/ticket.form.php?id=7362
+2026-07-09 16:00:19 | INFO     | Ticket cargado correctamente
+2026-07-09 16:00:19 | INFO     | Se encontraron 1 documento(s) adjunto(s)
+2026-07-09 16:00:19 | DEBUG    | Documento encontrado: Nuevos AVAL 07.07.2026 ciclo 11 de julio.xlsx -> /glpi/front/document.send.php?docid=10333&tickets_id=7362
+2026-07-09 16:00:19 | INFO     | Total documentos encontrados: 1
+2026-07-09 16:00:19 | INFO     | Carpeta de descarga: downloads\7362
+2026-07-09 16:00:19 | INFO     | Descargando: Nuevos AVAL 07.07.2026 ciclo 11 de julio.xlsx
+2026-07-09 16:00:19 | INFO     | Descargado correctamente:
+2026-07-09 16:00:19 | INFO     |   - Nombre del archivo: Nuevos AVAL 07.07.2026 ciclo 11 de julio.xlsx
+2026-07-09 16:00:19 | INFO     |   - Ruta guardada: downloads\7362\Nuevos AVAL 07.07.2026 ciclo 11 de julio.xlsx
+2026-07-09 16:00:19 | INFO     |   - Tamaño: 8714 bytes
+2026-07-09 16:00:19 | INFO     |   - Tiempo de descarga: 0.50 segundos
+2026-07-09 16:00:19 | INFO     | Descarga completada: 1/1 archivos
+2026-07-09 16:00:20 | INFO     | === FIN DE GLPI DOWNLOADER ===
+2026-07-10 08:22:47 | INFO     | === INICIO DE GLPI DOWNLOADER ===
+2026-07-10 08:22:51 | INFO     | Ticket ID detectado: 7450
+2026-07-10 08:22:54 | INFO     | Navegador Chromium iniciado correctamente
+2026-07-10 08:22:54 | INFO     | Abriendo login: http://192.168.100.71/glpi/front/login.php
+2026-07-10 08:22:56 | INFO     | Esperando usuario
+2026-07-10 08:22:56 | INFO     | Usuario encontrado
+2026-07-10 08:22:56 | INFO     | Contraseña encontrada
+2026-07-10 08:22:56 | INFO     | Enviando formulario
+2026-07-10 08:22:56 | INFO     | Esperando navegación
+2026-07-10 08:23:01 | INFO     | URL antes del login: http://192.168.100.71/glpi/index.php?error=1
+2026-07-10 08:23:01 | INFO     | URL después del login: http://192.168.100.71/glpi/front/central.php
+2026-07-10 08:23:01 | INFO     | Login exitoso
+2026-07-10 08:23:01 | INFO     | Abriendo ticket: http://192.168.100.71/glpi/front/ticket.form.php?id=7450
+2026-07-10 08:23:03 | INFO     | Ticket cargado correctamente
+2026-07-10 08:23:03 | INFO     | Se encontraron 2 documento(s) adjunto(s)
+2026-07-10 08:23:03 | DEBUG    | Documento encontrado: ivrALCaNew01_load_120.csv -> /glpi/front/document.send.php?docid=10478&tickets_id=7450
+2026-07-10 08:23:03 | DEBUG    | Documento encontrado: ivrALCaNew01_load_121.csv -> /glpi/front/document.send.php?docid=10479&tickets_id=7450
+2026-07-10 08:23:03 | INFO     | Total documentos encontrados: 2
+2026-07-10 08:23:03 | INFO     | Carpeta de descarga: downloads\7450
+2026-07-10 08:23:03 | INFO     | Descargando: ivrALCaNew01_load_120.csv
+2026-07-10 08:23:05 | INFO     | Descargado correctamente:
+2026-07-10 08:23:05 | INFO     |   - Nombre del archivo: ivrALCaNew01_load_120.csv
+2026-07-10 08:23:05 | INFO     |   - Ruta guardada: downloads\7450\ivrALCaNew01_load_120.csv
+2026-07-10 08:23:05 | INFO     |   - Tamaño: 1982998 bytes
+2026-07-10 08:23:05 | INFO     |   - Tiempo de descarga: 2.07 segundos
+2026-07-10 08:23:05 | INFO     | Descargando: ivrALCaNew01_load_121.csv
+2026-07-10 08:23:07 | INFO     | Descargado correctamente:
+2026-07-10 08:23:07 | INFO     |   - Nombre del archivo: ivrALCaNew01_load_121.csv
+2026-07-10 08:23:07 | INFO     |   - Ruta guardada: downloads\7450\ivrALCaNew01_load_121.csv
+2026-07-10 08:23:07 | INFO     |   - Tamaño: 5253116 bytes
+2026-07-10 08:23:07 | INFO     |   - Tiempo de descarga: 2.66 segundos
+2026-07-10 08:23:07 | INFO     | Descarga completada: 2/2 archivos
+2026-07-10 08:23:08 | INFO     | === FIN DE GLPI DOWNLOADER ===
